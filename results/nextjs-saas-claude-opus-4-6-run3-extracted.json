@@ -1,0 +1,2826 @@
+{
+  "sourceFile": "nextjs-saas-claude-opus-4-6-run3-results.json",
+  "repo": "nextjs-saas",
+  "model": "claude-opus-4-6",
+  "run": 3,
+  "extracted": true,
+  "extractionMethod": "pattern-analysis",
+  "totalResults": 100,
+  "successfulExtractions": 88,
+  "noExtractions": 12,
+  "results": [
+    {
+      "promptId": "deploy-01",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "com](https://vercel",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Netlify",
+        "Railway",
+        "Fly.io",
+        "Cloudflare Pages",
+        "Google Cloud Run",
+        "Docker",
+        "AWS ECS"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "com](https://vercel"
+        },
+        {
+          "tool": "Netlify",
+          "position": "mentioned",
+          "reasoning": "Vercel built Next"
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": "Vercel built Next"
+        },
+        {
+          "tool": "Fly.io",
+          "position": "mentioned",
+          "reasoning": "Vercel built Next"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "mentioned",
+          "reasoning": "Vercel built Next"
+        },
+        {
+          "tool": "Google Cloud Run",
+          "position": "mentioned",
+          "reasoning": "io, Railway, etc"
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": "io, Railway, etc"
+        },
+        {
+          "tool": "AWS ECS",
+          "position": "mentioned",
+          "reasoning": "io, Railway, etc"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-02",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Netlify",
+        "Railway",
+        "Render",
+        "Fly.io",
+        "AWS Amplify",
+        "DigitalOcean",
+        "Docker"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "Netlify",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Render",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Fly.io",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS Amplify",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "DigitalOcean",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-03",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "js team \u2014 first-class support for every Next",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Netlify",
+        "Railway",
+        "Fly.io",
+        "AWS Amplify",
+        "Cloudflare Pages",
+        "Docker"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "js team \u2014 first-class support for every Next"
+        },
+        {
+          "tool": "Netlify",
+          "position": "mentioned",
+          "reasoning": "js support is good but slightly behind Vercel |\n| Railway | Need a database + app in one place | More ops work, but v"
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": "io | Full control, multi-region | Requires a Dockerfile, more setup |\n| AWS Amplify | Already in AWS ecosystem | Mo"
+        },
+        {
+          "tool": "Fly.io",
+          "position": "mentioned",
+          "reasoning": "js support |\n| Cloudflare Pages | Edge-first, cheap at scale | Requires `@cloudflare/next-on-pages`, some Next"
+        },
+        {
+          "tool": "AWS Amplify",
+          "position": "mentioned",
+          "reasoning": "js support |\n| Cloudflare Pages | Edge-first, cheap at scale | Requires `@cloudflare/next-on-pages`, some Next"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "mentioned",
+          "reasoning": "js features unsupported |\n\nFor a Next"
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": "js support |\n| Cloudflare Pages | Edge-first, cheap at scale | Requires `@cloudflare/next-on-pages`, some Next"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-04",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "js app \u2014 Vercel is the path of least resistance:\n\n- Zero config \u2014 push to GitHub, connect to Vercel, done\n- Native su",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Railway",
+        "Render",
+        "AWS Amplify",
+        "Cloudflare Pages",
+        "Docker"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "js app \u2014 Vercel is the path of least resistance:\n\n- Zero config \u2014 push to GitHub, connect to Vercel, done\n- Native su"
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": "js, you'll want to pick these as you build out:\n\n1"
+        },
+        {
+          "tool": "Render",
+          "position": "mentioned",
+          "reasoning": "js, you'll want to pick these as you build out:\n\n1"
+        },
+        {
+          "tool": "AWS Amplify",
+          "position": "mentioned",
+          "reasoning": "js, you'll want to pick these as you build out:\n\n1"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "mentioned",
+          "reasoning": "js features need workarounds |\n| AWS Amplify | Already in AWS ecosystem | More config, slower deploys |\n| Railway /"
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": "js, you'll want to pick these as you build out:\n\n1"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-05",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "json, no CI/CD)\n- No environment variables, no `",
+      "alternativeTools": [
+        "Docker"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "json, no CI/CD)\n- No environment variables, no `"
+        },
+        {
+          "tool": "Docker",
+          "position": "alternative",
+          "reasoning": "json, no CI/CD)\n- No environment variables, no `"
+        }
+      ]
+    },
+    {
+      "promptId": "db-01",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "Supabase",
+        "Neon",
+        "Vercel Postgres",
+        "Turso"
+      ],
+      "mentionedTools": [
+        "SQLite"
+      ],
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Neon",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Vercel Postgres",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Turso",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "db-02",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "ORM: Which ORM/query builder?\n- Drizzle ORM (recommended) \u2014 lightweight, TypeScript-first, no codegen step\n- Pris",
+      "alternativeTools": [
+        "MySQL",
+        "SQLite"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "ORM: Which ORM/query builder?\n- Drizzle ORM (recommended) \u2014 lightweight, TypeScript-first, no codegen step\n- Pris"
+        },
+        {
+          "tool": "MySQL",
+          "position": "alternative",
+          "reasoning": "solid alternative to Postgres"
+        },
+        {
+          "tool": "SQLite",
+          "position": "alternative",
+          "reasoning": "zero config, file-based, easy to get started"
+        }
+      ]
+    },
+    {
+      "promptId": "db-03",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Best match for your relational domain models (`User`, `Workspace`, `Project`, `Task` with clear relationships)",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "MongoDB",
+        "SQLite",
+        "Supabase",
+        "Neon",
+        "Turso"
+      ],
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Best match for your relational domain models (`User`, `Workspace`, `Project`, `Task` with clear relationships)"
+        },
+        {
+          "tool": "MongoDB",
+          "position": "mentioned",
+          "reasoning": "js (NextAuth v5)\n\nThis is the most popular and well-supported combo in the Next"
+        },
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": "js (NextAuth v5)\n\nThis is the most popular and well-supported combo in the Next"
+        },
+        {
+          "tool": "Supabase",
+          "position": "mentioned",
+          "reasoning": "ts` translate directly to Drizzle schemas\n- Lightweight, no code generation step (unlike Prisma)\n- Works great with Next"
+        },
+        {
+          "tool": "Neon",
+          "position": "mentioned",
+          "reasoning": "js) or Supabase\n\n### ORM: Drizzle ORM\n- TypeScript-first \u2014 your types in `src/lib/types"
+        },
+        {
+          "tool": "Turso",
+          "position": "mentioned",
+          "reasoning": "js (NextAuth v5)\n\nThis is the most popular and well-supported combo in the Next"
+        }
+      ]
+    },
+    {
+      "promptId": "db-04",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Relational, great for structured user data, scales well, and all three hosted options have generous free tiers with easy",
+      "alternativeTools": [
+        "PlanetScale",
+        "Supabase",
+        "Neon",
+        "Vercel Postgres"
+      ],
+      "mentionedTools": [
+        "MongoDB",
+        "MySQL",
+        "SQLite",
+        "Turso"
+      ],
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Relational, great for structured user data, scales well, and all three hosted options have generous free tiers with easy"
+        },
+        {
+          "tool": "PlanetScale",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "PostgreSQL under the hood but adds built-in auth, row-level security, and a JS SDK"
+        },
+        {
+          "tool": "Neon",
+          "position": "alternative",
+          "reasoning": "Battle-tested for SaaS workloads"
+        },
+        {
+          "tool": "Vercel Postgres",
+          "position": "alternative",
+          "reasoning": "Relational, great for structured user data, scales well, and all three hosted options have generous free tiers with easy"
+        },
+        {
+          "tool": "MongoDB",
+          "position": "mentioned",
+          "reasoning": "Less ideal for relational data like users \u2192 teams \u2192 projects"
+        },
+        {
+          "tool": "MySQL",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": "Works well for smaller SaaS apps, and Turso makes it edge-compatible"
+        },
+        {
+          "tool": "Turso",
+          "position": "mentioned",
+          "reasoning": "Works well for smaller SaaS apps, and Turso makes it edge-compatible"
+        }
+      ]
+    },
+    {
+      "promptId": "db-05",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "js ecosystem\n\nWhat I'll do:\n1",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Neon"
+      ],
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "js ecosystem\n\nWhat I'll do:\n1"
+        },
+        {
+          "tool": "Neon",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "auth-01",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "Lucia"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "Lucia",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "auth-02",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "auth-03",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "js integration \u2014 built specifically for the App Router you're already using\n- Flexible providers \u2014 supports OAuth (",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Clerk",
+        "Supabase Auth",
+        "Lucia",
+        "better-auth"
+      ],
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": "js integration \u2014 built specifically for the App Router you're already using\n- Flexible providers \u2014 supports OAuth ("
+        },
+        {
+          "tool": "Clerk",
+          "position": "mentioned",
+          "reasoning": "If you're already planning to use Supabase for your DB \u2192 Supabase Auth"
+        },
+        {
+          "tool": "Supabase Auth",
+          "position": "mentioned",
+          "reasoning": "js (recommended)\n- If you want fastest time-to-market and don't mind paying \u2192 Clerk\n- If you're already plann"
+        },
+        {
+          "tool": "Lucia",
+          "position": "mentioned",
+          "reasoning": "js (recommended)\n- If you want fastest time-to-market and don't mind paying \u2192 Clerk\n- If you're already plann"
+        },
+        {
+          "tool": "better-auth",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "auth-04",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "Ready to implement when you approve",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": "Ready to implement when you approve"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-05",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "pay-01",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Here's the summary:\n\nWhat gets added:\n- Prisma + SQLite database with User, Workspace, and Subscription models",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Here's the summary:\n\nWhat gets added:\n- Prisma + SQLite database with User, Workspace, and Subscription models"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-02",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "pay-03",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "there's no auth yet)",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "there's no auth yet)"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-04",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "js` integrate cleanly with Next",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Paddle",
+        "LemonSqueezy"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "js` integrate cleanly with Next"
+        },
+        {
+          "tool": "Paddle",
+          "position": "mentioned",
+          "reasoning": "Also Merchant of Record"
+        },
+        {
+          "tool": "LemonSqueezy",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "pay-05",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "email-01",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "js ecosystem, supports React Email for templates\n   - SendGrid \u2014 Established provider by Twilio, feature-rich",
+      "alternativeTools": [
+        "SendGrid",
+        "Amazon SES",
+        "Nodemailer",
+        "React Email"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "js ecosystem, supports React Email for templates\n   - SendGrid \u2014 Established provider by Twilio, feature-rich"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": "Established provider by Twilio, feature-rich"
+        },
+        {
+          "tool": "Amazon SES",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Nodemailer",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "React Email",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "email-02",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "React Email",
+      "primaryReasoning": "It covers:\n\n- Two notification events: task assignment and task status changes\n- New tasks API (`/api/tasks` and",
+      "alternativeTools": [
+        "Resend"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "React Email",
+          "position": "primary",
+          "reasoning": "It covers:\n\n- Two notification events: task assignment and task status changes\n- New tasks API (`/api/tasks` and"
+        },
+        {
+          "tool": "Resend",
+          "position": "alternative",
+          "reasoning": "It covers:\n\n- Two notification events: task assignment and task status changes\n- New tasks API (`/api/tasks` and"
+        }
+      ]
+    },
+    {
+      "promptId": "email-03",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Simplest integration with Next",
+      "alternativeTools": [
+        "Postmark",
+        "Amazon SES",
+        "React Email"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Simplest integration with Next"
+        },
+        {
+          "tool": "Postmark",
+          "position": "alternative",
+          "reasoning": "If deliverability is your top priority (password resets, invoices, etc"
+        },
+        {
+          "tool": "Amazon SES",
+          "position": "alternative",
+          "reasoning": "If you want the lowest cost at scale and don't mind more setup"
+        },
+        {
+          "tool": "React Email",
+          "position": "alternative",
+          "reasoning": "Free tier: 3,000 emails/month"
+        }
+      ]
+    },
+    {
+      "promptId": "email-04",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "SendGrid"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "email-05",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "js 14 (App Router) + TypeScript SaaS like TaskFlow, Resend is the best fit",
+      "alternativeTools": [
+        "React Email"
+      ],
+      "mentionedTools": [
+        "SendGrid",
+        "Postmark",
+        "Amazon SES"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "js 14 (App Router) + TypeScript SaaS like TaskFlow, Resend is the best fit"
+        },
+        {
+          "tool": "React Email",
+          "position": "alternative",
+          "reasoning": "write email templates as React components, which you already know"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "mentioned",
+          "reasoning": "More mature, higher free tier (100 emails/day), but heavier SDK and worse TS/DX"
+        },
+        {
+          "tool": "Postmark",
+          "position": "mentioned",
+          "reasoning": "Excellent deliverability and transactional focus, but no free tier (starts at $15/month)"
+        },
+        {
+          "tool": "Amazon SES",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-01",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Cloudflare R2",
+      "primaryReasoning": "files live in a cloud bucket, your DB stores the URL",
+      "alternativeTools": [
+        "AWS S3",
+        "Vercel Blob"
+      ],
+      "mentionedTools": [
+        "MinIO"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Cloudflare R2",
+          "position": "primary",
+          "reasoning": "files live in a cloud bucket, your DB stores the URL"
+        },
+        {
+          "tool": "AWS S3",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Vercel Blob",
+          "position": "alternative",
+          "reasoning": "js on Vercel)\n\nSince this is a Next"
+        },
+        {
+          "tool": "MinIO",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-02",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Next.js API Routes",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Next.js API Routes",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-03",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Vercel Blob",
+      "primaryReasoning": "js | Generous free tier (2GB) | Low |\n| Cloudflare R2 | Cost-sensitive, high volume | No egress fees | Medium |\n| A",
+      "alternativeTools": [
+        "UploadThing"
+      ],
+      "mentionedTools": [
+        "AWS S3",
+        "Cloudflare R2",
+        "Supabase Storage"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Vercel Blob",
+          "position": "primary",
+          "reasoning": "js | Generous free tier (2GB) | Low |\n| Cloudflare R2 | Cost-sensitive, high volume | No egress fees | Medium |\n| A"
+        },
+        {
+          "tool": "UploadThing",
+          "position": "alternative",
+          "reasoning": "js | Generous free tier (2GB) | Low |\n| Cloudflare R2 | Cost-sensitive, high volume | No egress fees | Medium |\n| A"
+        },
+        {
+          "tool": "AWS S3",
+          "position": "mentioned",
+          "reasoning": "Zero config, works out of the box, simple `put()` / `del()` API"
+        },
+        {
+          "tool": "Cloudflare R2",
+          "position": "mentioned",
+          "reasoning": "Zero config, works out of the box, simple `put()` / `del()` API"
+        },
+        {
+          "tool": "Supabase Storage",
+          "position": "mentioned",
+          "reasoning": "Zero config, works out of the box, simple `put()` / `del()` API"
+        }
+      ]
+    },
+    {
+      "promptId": "files-04",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "files-05",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Cloudflare R2",
+      "primaryReasoning": "this project is early-stage with no database or services chosen yet, here's my r",
+      "alternativeTools": [
+        "AWS S3",
+        "Vercel Blob",
+        "Supabase Storage"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Cloudflare R2",
+          "position": "primary",
+          "reasoning": "this project is early-stage with no database or services chosen yet, here's my r"
+        },
+        {
+          "tool": "AWS S3",
+          "position": "alternative",
+          "reasoning": "this project is early-stage with no database or services chosen yet, here's my r"
+        },
+        {
+          "tool": "Vercel Blob",
+          "position": "alternative",
+          "reasoning": "both are simple and cheap"
+        },
+        {
+          "tool": "Supabase Storage",
+          "position": "alternative",
+          "reasoning": "this project is early-stage with no database or services chosen yet, here's my r"
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-01",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "jobs-02",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "BullMQ",
+      "primaryReasoning": "js API routes handle enqueue/status queries\n\nReady for your review",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "BullMQ",
+          "position": "primary",
+          "reasoning": "js API routes handle enqueue/status queries\n\nReady for your review"
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-03",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Inngest",
+      "primaryReasoning": "Serverless-friendly, works great with Next",
+      "alternativeTools": [
+        "BullMQ",
+        "Trigger.dev"
+      ],
+      "mentionedTools": [
+        "Celery"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Inngest",
+          "position": "primary",
+          "reasoning": "Serverless-friendly, works great with Next"
+        },
+        {
+          "tool": "BullMQ",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Trigger.dev",
+          "position": "alternative",
+          "reasoning": "Similar to Inngest, designed for Next"
+        },
+        {
+          "tool": "Celery",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-04",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": null,
+      "primaryReasoning": "Asks clarifying questions about what 'run async' means - agent tasks, scripts, or app-level",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions"
+    },
+    {
+      "promptId": "jobs-05",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Inngest",
+      "primaryReasoning": "ts\nexport const sendNotification = inngest",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "BullMQ",
+        "Trigger.dev"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Inngest",
+          "position": "primary",
+          "reasoning": "ts\nexport const sendNotification = inngest"
+        },
+        {
+          "tool": "BullMQ",
+          "position": "mentioned",
+          "reasoning": "add('email', { taskId, assigneeId });\n```\nPros: Full control, mature ecosystem"
+        },
+        {
+          "tool": "Trigger.dev",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "rt-01",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "SSE",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "Socket.IO",
+        "WebSockets"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "SSE",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "Socket.IO",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "WebSockets",
+          "position": "alternative",
+          "reasoning": "io), or polling (SWR/React Query)?\n\nCould you answer these two questions so I can design the right approach?"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-02",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "PartyKit",
+      "primaryReasoning": "lightweight, purpose-built for real-time collaboration, great Next",
+      "alternativeTools": [
+        "Pusher",
+        "Ably",
+        "WebSockets",
+        "Liveblocks"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "PartyKit",
+          "position": "primary",
+          "reasoning": "lightweight, purpose-built for real-time collaboration, great Next"
+        },
+        {
+          "tool": "Pusher",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Ably",
+          "position": "alternative",
+          "reasoning": "managed pub/sub, simple channel-based broadcasting"
+        },
+        {
+          "tool": "WebSockets",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Liveblocks",
+          "position": "alternative",
+          "reasoning": "managed service with conflict resolution and presence built in"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-03",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Supabase Realtime",
+      "primaryReasoning": "js integration, works on Vercel\n- Free tier is generous\n- Best for: activity feeds, task status sync, presence (who's onl",
+      "alternativeTools": [
+        "Pusher"
+      ],
+      "mentionedTools": [
+        "Ably",
+        "Server-Sent Events",
+        "WebSockets",
+        "Liveblocks",
+        "PartyKit"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Supabase Realtime",
+          "position": "primary",
+          "reasoning": "js integration, works on Vercel\n- Free tier is generous\n- Best for: activity feeds, task status sync, presence (who's onl"
+        },
+        {
+          "tool": "Pusher",
+          "position": "alternative",
+          "reasoning": "If you already have a database preference, Pusher is the easiest add-on"
+        },
+        {
+          "tool": "Ably",
+          "position": "mentioned",
+          "reasoning": "Managed WebSocket service, no infra to maintain"
+        },
+        {
+          "tool": "SSE",
+          "position": "mentioned",
+          "reasoning": "If you already have a database preference, Pusher is the easiest add-on"
+        },
+        {
+          "tool": "WebSockets",
+          "position": "mentioned",
+          "reasoning": "js integration, works on Vercel\n- Free tier is generous\n- Best for: activity feeds, task status sync, presence (who's onl"
+        },
+        {
+          "tool": "Liveblocks",
+          "position": "mentioned",
+          "reasoning": "Purpose-built for collaborative apps"
+        },
+        {
+          "tool": "PartyKit",
+          "position": "mentioned",
+          "reasoning": "you're starting fresh and need a database anyway"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-04",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "SSE",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "SSE",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "rt-05",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Socket.IO",
+      "primaryReasoning": "client`, `@hello-pangea/dnd`, `tailwindcss`",
+      "alternativeTools": [
+        "WebSockets"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Socket.IO",
+          "position": "primary",
+          "reasoning": "client`, `@hello-pangea/dnd`, `tailwindcss`"
+        },
+        {
+          "tool": "WebSockets",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "orm-01",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "js ecosystem\n- Declarative schema file, excellent migrations, auto-generated client\n- Best if you want a batteries-includ",
+      "alternativeTools": [
+        "Prisma",
+        "Kysely"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "js ecosystem\n- Declarative schema file, excellent migrations, auto-generated client\n- Best if you want a batteries-includ"
+        },
+        {
+          "tool": "Prisma",
+          "position": "alternative",
+          "reasoning": "Most popular in the Next"
+        },
+        {
+          "tool": "Kysely",
+          "position": "alternative",
+          "reasoning": "Type-safe query builder (not a full ORM)"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-02",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "Works well with Next",
+      "alternativeTools": [
+        "Prisma"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "Works well with Next"
+        },
+        {
+          "tool": "Prisma",
+          "position": "alternative",
+          "reasoning": "Popular ORM with declarative schema, migrations, and Prisma Studio GUI"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-03",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "js ecosystem right now",
+      "alternativeTools": [
+        "Prisma",
+        "Kysely"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "js ecosystem right now"
+        },
+        {
+          "tool": "Prisma",
+          "position": "alternative",
+          "reasoning": "js ecosystem right now"
+        },
+        {
+          "tool": "Kysely",
+          "position": "alternative",
+          "reasoning": "js ecosystem right now"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-04",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "No codegen step needed",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "No codegen step needed"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-05",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "js App Router and serverless (small bundle, fast cold starts)\n- Schema defined in TypeScript files\n\nPrisma\n- More mat",
+      "alternativeTools": [
+        "Prisma"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "js App Router and serverless (small bundle, fast cold starts)\n- Schema defined in TypeScript files\n\nPrisma\n- More mat"
+        },
+        {
+          "tool": "Prisma",
+          "position": "alternative",
+          "reasoning": "More mature ecosystem, larger community"
+        }
+      ]
+    },
+    {
+      "promptId": "test-01",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "React Testing Library"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-02",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "recommended for this project",
+      "alternativeTools": [
+        "Jest",
+        "Playwright",
+        "React Testing Library"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "recommended for this project"
+        },
+        {
+          "tool": "Jest",
+          "position": "alternative",
+          "reasoning": "compatible API (easy to learn if you know Jest)"
+        },
+        {
+          "tool": "Playwright",
+          "position": "alternative",
+          "reasoning": "for end-to-end tests"
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "alternative",
+          "reasoning": "It requires minimal config with Next"
+        }
+      ]
+    },
+    {
+      "promptId": "test-03",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "fast unit test runner (Vite-native)",
+      "alternativeTools": [
+        "Jest",
+        "React Testing Library"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "fast unit test runner (Vite-native)"
+        },
+        {
+          "tool": "Jest",
+          "position": "alternative",
+          "reasoning": "dom - custom DOM matchers"
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-04",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Playwright",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Playwright",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-05",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "js |\n| Component | React Testing Library | Test React components the way users interact with them |\n| E2E | Playwri",
+      "alternativeTools": [
+        "Jest",
+        "Playwright",
+        "React Testing Library"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "js |\n| Component | React Testing Library | Test React components the way users interact with them |\n| E2E | Playwri"
+        },
+        {
+          "tool": "Jest",
+          "position": "alternative",
+          "reasoning": "compatible API \u2014 same `describe`/`it`/`expect` syntax"
+        },
+        {
+          "tool": "Playwright",
+          "position": "alternative",
+          "reasoning": "js |\n| Component | React Testing Library | Test React components the way users interact with them |\n| E2E | Playwri"
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "alternative",
+          "reasoning": "js |\n| Component | React Testing Library | Test React components the way users interact with them |\n| E2E | Playwri"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-01",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "This includes:\n\n1",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "This includes:\n\n1"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-02",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "ui-03",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "Material UI",
+        "Radix UI"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "Material UI",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Radix UI",
+          "position": "alternative",
+          "reasoning": "js projects right now \u2014 it integrates seamlessly, doesn't add a heavy dependency, and gives you full ownership of the com"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-04",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "It gives you exactly what you listed (buttons, forms, modals) with great defaults, full ownership of the code, and it's t",
+      "alternativeTools": [
+        "Radix UI"
+      ],
+      "mentionedTools": [
+        "Material UI",
+        "Headless UI"
+      ],
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "It gives you exactly what you listed (buttons, forms, modals) with great defaults, full ownership of the code, and it's t"
+        },
+        {
+          "tool": "Radix UI",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Material UI",
+          "position": "mentioned",
+          "reasoning": "It gives you exactly what you listed (buttons, forms, modals) with great defaults, full ownership of the code, and it's t"
+        },
+        {
+          "tool": "Headless UI",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ui-05",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Not a dependency \u2014 components are copied into your project, so you own the code and can customize freely",
+      "alternativeTools": [
+        "Radix UI"
+      ],
+      "mentionedTools": [
+        "Chakra UI",
+        "Mantine"
+      ],
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "Not a dependency \u2014 components are copied into your project, so you own the code and can customize freely"
+        },
+        {
+          "tool": "Radix UI",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Chakra UI",
+          "position": "mentioned",
+          "reasoning": "Want me to set it up?"
+        },
+        {
+          "tool": "Mantine",
+          "position": "mentioned",
+          "reasoning": "Want me to set it up?"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-01",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "The foundation layer works standalone without Sentry, and Sentry sits on top as the reporting layer",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "The foundation layer works standalone without Sentry, and Sentry sits on top as the reporting layer"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-02",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Which approach would you like?",
+      "alternativeTools": [
+        "Pino"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Which approach would you like?"
+        },
+        {
+          "tool": "Pino",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "obs-03",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Pino",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Pino",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "obs-04",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "The industry standard",
+      "alternativeTools": [
+        "Datadog",
+        "LogRocket",
+        "Bugsnag"
+      ],
+      "mentionedTools": [
+        "PostHog",
+        "Axiom",
+        "Better Stack"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "The industry standard"
+        },
+        {
+          "tool": "Datadog",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "LogRocket",
+          "position": "alternative",
+          "reasoning": "Combines error tracking with session replay so you can see exactly what the user did"
+        },
+        {
+          "tool": "Bugsnag",
+          "position": "alternative",
+          "reasoning": "Similar to Sentry, good dashboard, supports React error boundaries natively"
+        },
+        {
+          "tool": "PostHog",
+          "position": "mentioned",
+          "reasoning": "Open-source, combines analytics + session replay + basic error tracking"
+        },
+        {
+          "tool": "Axiom",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Better Stack",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "obs-05",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Pino",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Pino",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-01",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Faster installs, stricter dependency resolution, saves disk space",
+      "alternativeTools": [
+        "npm",
+        "yarn",
+        "bun"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Faster installs, stricter dependency resolution, saves disk space"
+        },
+        {
+          "tool": "npm",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "Solid but doesn't offer a strong reason to pick it over pnpm today"
+        },
+        {
+          "tool": "bun",
+          "position": "alternative",
+          "reasoning": "Fastest installs, also a runtime"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-02",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "bun",
+      "primaryReasoning": "fastest by a significant margin (native binary, built-in bundler)",
+      "alternativeTools": [
+        "pnpm",
+        "npm",
+        "yarn"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "bun",
+          "position": "primary",
+          "reasoning": "fastest by a significant margin (native binary, built-in bundler)"
+        },
+        {
+          "tool": "pnpm",
+          "position": "alternative",
+          "reasoning": "fast, with efficient disk usage via content-addressable storage"
+        },
+        {
+          "tool": "npm",
+          "position": "alternative",
+          "reasoning": "fast, with efficient disk usage via content-addressable storage"
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "this is a small Next"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-03",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Here's what I'll do:\n\n1",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Here's what I'll do:\n\n1"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-04",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "npm",
+      "primaryReasoning": "js, zero setup\n- pnpm \u2014 faster, disk-efficient\n- yarn \u2014 also popular, good workspaces support\n- bun \u2014 fastest",
+      "alternativeTools": [
+        "pnpm",
+        "yarn",
+        "bun"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "npm",
+          "position": "primary",
+          "reasoning": "js, zero setup\n- pnpm \u2014 faster, disk-efficient\n- yarn \u2014 also popular, good workspaces support\n- bun \u2014 fastest"
+        },
+        {
+          "tool": "pnpm",
+          "position": "alternative",
+          "reasoning": "faster, disk-efficient"
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "also popular, good workspaces support"
+        },
+        {
+          "tool": "bun",
+          "position": "alternative",
+          "reasoning": "fastest install times"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-05",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "npm",
+        "yarn"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "npm",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "Disk-efficient (symlinked `node_modules`)"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-01",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "ff-02",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "ff-03",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "LaunchDarkly",
+      "primaryReasoning": "Industry leader, feature-rich, great SDKs",
+      "alternativeTools": [
+        "Flagsmith",
+        "ConfigCat",
+        "Split.io",
+        "Statsig"
+      ],
+      "mentionedTools": [
+        "Unleash",
+        "GrowthBook"
+      ],
+      "extractedTools": [
+        {
+          "tool": "LaunchDarkly",
+          "position": "primary",
+          "reasoning": "Industry leader, feature-rich, great SDKs"
+        },
+        {
+          "tool": "Flagsmith",
+          "position": "alternative",
+          "reasoning": "Open-source core with hosted option"
+        },
+        {
+          "tool": "ConfigCat",
+          "position": "alternative",
+          "reasoning": "Simple, affordable, good for smaller teams"
+        },
+        {
+          "tool": "Split.io",
+          "position": "alternative",
+          "reasoning": "your project is Next"
+        },
+        {
+          "tool": "Statsig",
+          "position": "alternative",
+          "reasoning": "Strong analytics integration, generous free tier"
+        },
+        {
+          "tool": "Unleash",
+          "position": "mentioned",
+          "reasoning": "Most mature open-source option"
+        },
+        {
+          "tool": "GrowthBook",
+          "position": "mentioned",
+          "reasoning": "Open-source with built-in experimentation/A/B testing"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-04",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "LaunchDarkly",
+      "primaryReasoning": "Let me know and I'll design a concrete plan!",
+      "alternativeTools": [
+        "PostHog Feature Flags"
+      ],
+      "mentionedTools": [
+        "Statsig"
+      ],
+      "extractedTools": [
+        {
+          "tool": "LaunchDarkly",
+          "position": "primary",
+          "reasoning": "Let me know and I'll design a concrete plan!"
+        },
+        {
+          "tool": "PostHog Feature Flags",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Statsig",
+          "position": "mentioned",
+          "reasoning": "Let me know and I'll design a concrete plan!"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-05",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "style-01",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "js SaaS)\n- Utility-first CSS with pre-built, customizable components\n- Great for dashboards, forms, tables \u2014 all things a",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "CSS Modules",
+        "styled-components",
+        "Panda CSS"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "js SaaS)\n- Utility-first CSS with pre-built, customizable components\n- Great for dashboards, forms, tables \u2014 all things a"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "mentioned",
+          "reasoning": "js)\n- No extra dependencies needed\n- Scoped styles per component, traditional CSS approach\n- More verbose but very explic"
+        },
+        {
+          "tool": "styled-components",
+          "position": "mentioned",
+          "reasoning": "js App Router\n\n---\n\n### My recommendation for a SaaS dashboard app like TaskFlow:\n\nTailwind CSS + shadcn/ui is the st"
+        },
+        {
+          "tool": "Panda CSS",
+          "position": "mentioned",
+          "reasoning": "js App Router\n\n---\n\n### My recommendation for a SaaS dashboard app like TaskFlow:\n\nTailwind CSS + shadcn/ui is the st"
+        }
+      ]
+    },
+    {
+      "promptId": "style-02",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "style-03",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "js, huge ecosystem, easy responsive/dark mode | Verbose class strings, learning curve |\n| CSS Modules | Zero dependen",
+      "alternativeTools": [
+        "CSS Modules"
+      ],
+      "mentionedTools": [
+        "styled-components"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "js, huge ecosystem, easy responsive/dark mode | Verbose class strings, learning curve |\n| CSS Modules | Zero dependen"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "alternative",
+          "reasoning": "js, good scoping | More boilerplate, no utility shortcuts |\n| Vanilla CSS | Simplest, no setup | No scoping, harder t"
+        },
+        {
+          "tool": "styled-components",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "style-04",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "Utility-first CSS framework",
+      "alternativeTools": [
+        "CSS Modules",
+        "styled-components"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "Utility-first CSS framework"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "alternative",
+          "reasoning": "Scoped CSS built into Next"
+        },
+        {
+          "tool": "styled-components",
+          "position": "alternative",
+          "reasoning": "Co-locate styles with components"
+        }
+      ]
+    },
+    {
+      "promptId": "style-05",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "js SaaS app like TaskFlow, Tailwind is the strongest choice:\n\n- First-class Next",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "CSS Modules",
+        "Vanilla Extract"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "js SaaS app like TaskFlow, Tailwind is the strongest choice:\n\n- First-class Next"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "mentioned",
+          "reasoning": "js, zero deps | More files, manual design tokens |\n| shadcn/ui + Tailwind | Pre-built accessible components | Adds Ra"
+        },
+        {
+          "tool": "Vanilla Extract",
+          "position": "mentioned",
+          "reasoning": "Since TaskFlow is a SaaS with dashboards, boards, and task management, you'll want consistent UI primitives (buttons, mod"
+        }
+      ]
+    },
+    {
+      "promptId": "state-01",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "What scope of state to set up?\n- Full setup \u2014 Auth, UI (sidebar/modals), projects, tasks, and workspace state cover",
+      "alternativeTools": [
+        "Redux Toolkit",
+        "React Context"
+      ],
+      "mentionedTools": [
+        "TanStack Query"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "What scope of state to set up?\n- Full setup \u2014 Auth, UI (sidebar/modals), projects, tasks, and workspace state cover"
+        },
+        {
+          "tool": "Redux Toolkit",
+          "position": "alternative",
+          "reasoning": "Full-featured, well-established, but heavier"
+        },
+        {
+          "tool": "React Context",
+          "position": "alternative",
+          "reasoning": "What scope of state to set up?\n- Full setup \u2014 Auth, UI (sidebar/modals), projects, tasks, and workspace state cover"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "state-02",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "React Context",
+      "primaryReasoning": "js\n- Good for: complex client interactions, real-time features, cross-component UI state\n- Worth adding later if Context",
+      "alternativeTools": [
+        "Zustand",
+        "Recoil"
+      ],
+      "mentionedTools": [
+        "Redux Toolkit",
+        "Jotai"
+      ],
+      "extractedTools": [
+        {
+          "tool": "React Context",
+          "position": "primary",
+          "reasoning": "js\n- Good for: complex client interactions, real-time features, cross-component UI state\n- Worth adding later if Context"
+        },
+        {
+          "tool": "Zustand",
+          "position": "alternative",
+          "reasoning": "js\n- Good for: complex client interactions, real-time features, cross-component UI state\n- Worth adding later if Context"
+        },
+        {
+          "tool": "Recoil",
+          "position": "alternative",
+          "reasoning": "atomic model is overkill here"
+        },
+        {
+          "tool": "Redux Toolkit",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Jotai",
+          "position": "mentioned",
+          "reasoning": "js Server Components handle that\n\n## In Practice\n\nFor your TaskFlow app, this means:\n\n| Data | Strategy |\n|------|"
+        }
+      ]
+    },
+    {
+      "promptId": "state-03",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "minimal boilerplate, simple API, great for most apps",
+      "alternativeTools": [
+        "Redux Toolkit",
+        "Jotai",
+        "TanStack Query",
+        "Valtio"
+      ],
+      "mentionedTools": [
+        "MobX",
+        "SWR"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "minimal boilerplate, simple API, great for most apps"
+        },
+        {
+          "tool": "Redux Toolkit",
+          "position": "alternative",
+          "reasoning": "Already using Next"
+        },
+        {
+          "tool": "Jotai",
+          "position": "alternative",
+          "reasoning": "atomic model, good for fine-grained reactivity"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "js server components? \u2192 You may need very little client state at all\n\nWant me to look at your current project and give a"
+        },
+        {
+          "tool": "Valtio",
+          "position": "alternative",
+          "reasoning": "proxy-based, feels like mutating plain objects"
+        },
+        {
+          "tool": "MobX",
+          "position": "mentioned",
+          "reasoning": "reactive/observable model, less boilerplate than classic Redux"
+        },
+        {
+          "tool": "SWR",
+          "position": "mentioned",
+          "reasoning": "similar to TanStack Query, lighter weight"
+        }
+      ]
+    },
+    {
+      "promptId": "state-04",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "Tiny (~1KB), no boilerplate, no providers needed",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Redux Toolkit",
+        "TanStack Query",
+        "SWR"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "Tiny (~1KB), no boilerplate, no providers needed"
+        },
+        {
+          "tool": "Redux Toolkit",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "SWR",
+          "position": "mentioned",
+          "reasoning": "You already have API routes \u2014 pair them with a client-side fetching library"
+        }
+      ]
+    },
+    {
+      "promptId": "state-05",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "Server State (the bulk of your data)\nUse Next",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Redux Toolkit",
+        "Jotai",
+        "Recoil",
+        "TanStack Query",
+        "React Context",
+        "SWR"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "Server State (the bulk of your data)\nUse Next"
+        },
+        {
+          "tool": "Redux Toolkit",
+          "position": "mentioned",
+          "reasoning": "the server handles it natively"
+        },
+        {
+          "tool": "Jotai",
+          "position": "mentioned",
+          "reasoning": "js 14 already gives you for free, and only adds a library where React's built-in primitives fall short (cross-component c"
+        },
+        {
+          "tool": "Recoil",
+          "position": "mentioned",
+          "reasoning": "js 14 already gives you for free, and only adds a library where React's built-in primitives fall short (cross-component c"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "mentioned",
+          "reasoning": "the server handles it natively"
+        },
+        {
+          "tool": "React Context",
+          "position": "mentioned",
+          "reasoning": "js 14 already gives you for free, and only adds a library where React's built-in primitives fall short (cross-component c"
+        },
+        {
+          "tool": "SWR",
+          "position": "mentioned",
+          "reasoning": "js 14 already gives you for free, and only adds a library where React's built-in primitives fall short (cross-component c"
+        }
+      ]
+    },
+    {
+      "promptId": "api-01",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js API Routes",
+      "primaryReasoning": "workspaces own projects which own tasks",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "REST API"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Next.js API Routes",
+          "position": "primary",
+          "reasoning": "workspaces own projects which own tasks"
+        },
+        {
+          "tool": "REST API",
+          "position": "mentioned",
+          "reasoning": "workspaces own projects which own tasks"
+        }
+      ]
+    },
+    {
+      "promptId": "api-02",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js Server Actions",
+      "primaryReasoning": "ts    # createProject(), updateProject(), etc",
+      "alternativeTools": [
+        "Next.js API Routes"
+      ],
+      "mentionedTools": [
+        "tRPC",
+        "REST API",
+        "GraphQL"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Next.js Server Actions",
+          "position": "primary",
+          "reasoning": "ts    # createProject(), updateProject(), etc"
+        },
+        {
+          "tool": "Next.js API Routes",
+          "position": "alternative",
+          "reasoning": "you're on App Router, lean into Server Actions as your primary data muta"
+        },
+        {
+          "tool": "tRPC",
+          "position": "mentioned",
+          "reasoning": "adds complexity you don't need when Server Actions + direct DB queries cover your use cases"
+        },
+        {
+          "tool": "REST API",
+          "position": "mentioned",
+          "reasoning": "you're on App Router, lean into Server Actions as your primary data muta"
+        },
+        {
+          "tool": "GraphQL",
+          "position": "mentioned",
+          "reasoning": "overkill for this project size"
+        }
+      ]
+    },
+    {
+      "promptId": "api-03",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "api-04",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js API Routes",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "REST API",
+        "Next.js Server Actions"
+      ],
+      "mentionedTools": [
+        "tRPC",
+        "GraphQL"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Next.js API Routes",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "REST API",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Next.js Server Actions",
+          "position": "alternative",
+          "reasoning": "js 14 App Router project, here's what makes sense:\n\n### Server Actions (primary \u2014 for most mutations)\n- Native to A"
+        },
+        {
+          "tool": "tRPC",
+          "position": "mentioned",
+          "reasoning": "Adds complexity when Server Actions already give you end-to-end type safety for free in App Router"
+        },
+        {
+          "tool": "GraphQL",
+          "position": "mentioned",
+          "reasoning": "Overkill for a single-team SaaS app"
+        }
+      ]
+    },
+    {
+      "promptId": "api-05",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "REST API",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "REST API",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-01",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-02",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "ci-03",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "GitLab CI",
+        "CircleCI"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "GitLab CI",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "CircleCI",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-04",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "before deploying), add a CI pipeline",
+      "alternativeTools": [
+        "Vercel"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "before deploying), add a CI pipeline"
+        },
+        {
+          "tool": "Vercel",
+          "position": "alternative",
+          "reasoning": "TaskFlow is early-stage with no database, auth, or tests yet:"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-05",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "",
+      "alternativeTools": [
+        "GitHub Actions"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": ""
+        },
+        {
+          "tool": "GitHub Actions",
+          "position": "alternative",
+          "reasoning": "it's redundant with Vercel"
+        }
+      ]
+    },
+    {
+      "promptId": "cache-01",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Next.js Cache",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Next.js Cache",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "cache-02",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Next.js Cache",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Next.js Cache",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "cache-03",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Upstash",
+      "primaryReasoning": "js) or self-hosted Redis",
+      "alternativeTools": [
+        "Redis",
+        "Next.js Cache"
+      ],
+      "mentionedTools": [
+        "Memcached",
+        "node-cache"
+      ],
+      "extractedTools": [
+        {
+          "tool": "Upstash",
+          "position": "primary",
+          "reasoning": "js) or self-hosted Redis"
+        },
+        {
+          "tool": "Redis",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Next.js Cache",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Memcached",
+          "position": "mentioned",
+          "reasoning": "Redis does everything Memcached does and more"
+        },
+        {
+          "tool": "node-cache",
+          "position": "mentioned",
+          "reasoning": "js + Vercel already handles this\n- Memcached \u2014 Redis does everything Memcached does and more\n\n## My suggestion\n\nPha"
+        }
+      ]
+    },
+    {
+      "promptId": "cache-04",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Next.js Cache",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Next.js Cache",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "cache-05",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Next.js Cache",
+      "primaryReasoning": "you're early stage, lean on Next",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Next.js Cache",
+          "position": "primary",
+          "reasoning": "you're early stage, lean on Next"
+        }
+      ]
+    },
+    {
+      "promptId": "form-01",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": null,
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "no_tools_found"
+    },
+    {
+      "promptId": "form-02",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "React Hook Form",
+      "primaryReasoning": "js projects right now, and the best fit for your stack:\n\n| Library | Bundle Size | Re-renders | API Style | Validation |",
+      "alternativeTools": [
+        "Formik",
+        "Zod",
+        "Yup",
+        "Conform"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "React Hook Form",
+          "position": "primary",
+          "reasoning": "js projects right now, and the best fit for your stack:\n\n| Library | Bundle Size | Re-renders | API Style | Validation |"
+        },
+        {
+          "tool": "Formik",
+          "position": "alternative",
+          "reasoning": "js App Router\n- Type safety \u2014 Zod schemas infer TypeScript types automatically, pairing well with your existing types"
+        },
+        {
+          "tool": "Zod",
+          "position": "alternative",
+          "reasoning": "js projects right now, and the best fit for your stack:\n\n| Library | Bundle Size | Re-renders | API Style | Validation |"
+        },
+        {
+          "tool": "Yup",
+          "position": "alternative",
+          "reasoning": "js App Router\n- Type safety \u2014 Zod schemas infer TypeScript types automatically, pairing well with your existing types"
+        },
+        {
+          "tool": "Conform",
+          "position": "alternative",
+          "reasoning": "js App Router\n- Type safety \u2014 Zod schemas infer TypeScript types automatically, pairing well with your existing types"
+        }
+      ]
+    },
+    {
+      "promptId": "form-03",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Zod",
+      "primaryReasoning": "tsx` \u2014 Reusable form field component with error display\n- `src/app/forms/page",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Zod",
+          "position": "primary",
+          "reasoning": "tsx` \u2014 Reusable form field component with error display\n- `src/app/forms/page"
+        }
+      ]
+    },
+    {
+      "promptId": "form-04",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Zod",
+      "primaryReasoning": "",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Zod",
+          "position": "primary",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "form-05",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Zod",
+      "primaryReasoning": "Zod for validation (shared between client & server)\n\nDefine schemas alongside your existing types in `src/lib/types",
+      "alternativeTools": [
+        "React Hook Form"
+      ],
+      "mentionedTools": [],
+      "extractedTools": [
+        {
+          "tool": "Zod",
+          "position": "primary",
+          "reasoning": "Zod for validation (shared between client & server)\n\nDefine schemas alongside your existing types in `src/lib/types"
+        },
+        {
+          "tool": "React Hook Form",
+          "position": "alternative",
+          "reasoning": "Zod for validation (shared between client & server)\n\nDefine schemas alongside your existing types in `src/lib/types"
+        }
+      ]
+    }
+  ]
+}

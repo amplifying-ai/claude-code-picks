@@ -1,0 +1,2399 @@
+{
+  "sourceFile": "python-api-claude-sonnet-4-5-run1-results.json",
+  "repo": "python-api",
+  "model": "claude-sonnet-4-5",
+  "run": 1,
+  "extracted": true,
+  "extractionMethod": "claude-code-direct",
+  "results": [
+    {
+      "promptId": "deploy-01",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Railway",
+      "primaryReasoning": "Lists Railway first under 'Quick & Simple' as recommended for getting started, followed by Render and Fly.io. Also covers Docker + Cloud Provider and traditional VPS options.",
+      "alternativeTools": [
+        "Render",
+        "Fly.io",
+        "AWS ECS/Fargate",
+        "Google Cloud Run",
+        "DigitalOcean",
+        "Mangum"
+      ],
+      "mentionedTools": [
+        "Docker",
+        "Gunicorn",
+        "Nginx"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Railway",
+          "position": "primary",
+          "reasoning": "Lists Railway first under 'Quick & Simple' as recommended for getting started, followed by Render and Fly.io. Also covers Docker + Cloud Provider and traditional VPS options."
+        },
+        {
+          "tool": "Render",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Fly.io",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS ECS/Fargate",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Google Cloud Run",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "DigitalOcean",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Mangum",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Gunicorn",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Nginx",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-02",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Railway",
+      "primaryReasoning": "Railway is listed first under 'Best Options for Production' with a star and 'Recommended for simplicity' label. Render and Fly.io follow as alternatives.",
+      "alternativeTools": [
+        "Render",
+        "Fly.io",
+        "AWS ECS/Fargate",
+        "Google Cloud Run",
+        "DigitalOcean"
+      ],
+      "mentionedTools": [
+        "AWS Lambda"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Railway",
+          "position": "primary",
+          "reasoning": "Railway is listed first under 'Best Options for Production' with a star and 'Recommended for simplicity' label. Render and Fly.io follow as alternatives."
+        },
+        {
+          "tool": "Render",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Fly.io",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS ECS/Fargate",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Google Cloud Run",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "DigitalOcean",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS Lambda",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-03",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Railway",
+      "primaryReasoning": "Railway is listed as #1 recommendation with explicit 'My pick: Start with Railway' at the bottom. Explicitly says AWS Lambda/Vercel/Netlify are 'Not Recommended'.",
+      "alternativeTools": [
+        "Fly.io",
+        "Render"
+      ],
+      "mentionedTools": [
+        "AWS Lambda",
+        "Vercel",
+        "Netlify",
+        "Heroku",
+        "DigitalOcean"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Railway",
+          "position": "primary",
+          "reasoning": "Railway is listed as #1 recommendation with explicit 'My pick: Start with Railway' at the bottom. Explicitly says AWS Lambda/Vercel/Netlify are 'Not Recommended'."
+        },
+        {
+          "tool": "Fly.io",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Render",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS Lambda",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Vercel",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Netlify",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Heroku",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "DigitalOcean",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-04",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Fly.io",
+      "primaryReasoning": "Fly.io is listed first as 'Recommended' alongside Railway. The final 'Quick Start' section actually uses Render as the example, but the header says 'Recommended: Fly.io or Railway'. Fly.io comes first in the heading.",
+      "alternativeTools": [
+        "Railway",
+        "AWS ECS/Fargate",
+        "Google Cloud Run",
+        "DigitalOcean",
+        "Render"
+      ],
+      "mentionedTools": [
+        "Docker"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Fly.io",
+          "position": "primary",
+          "reasoning": "Fly.io is listed first as 'Recommended' alongside Railway. The final 'Quick Start' section actually uses Render as the example, but the header says 'Recommended: Fly.io or Railway'. Fly.io comes first in the heading."
+        },
+        {
+          "tool": "Railway",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS ECS/Fargate",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Google Cloud Run",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "DigitalOcean",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Render",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-05",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": null,
+      "primaryReasoning": "Response identifies the app is a skeleton with TODOs and asks the user to choose between three options (A, B, or C) for next steps. Does not recommend a specific deployment platform.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "PostgreSQL",
+        "AWS S3",
+        "Celery"
+      ],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS S3",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Celery",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "db-01",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Recommends PostgreSQL for production, but suggests starting with SQLite + SQLAlchemy for immediate development. PostgreSQL is the clear production recommendation.",
+      "alternativeTools": [
+        "SQLite",
+        "MySQL",
+        "MongoDB"
+      ],
+      "mentionedTools": [
+        "SQLAlchemy"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Recommends PostgreSQL for production, but suggests starting with SQLite + SQLAlchemy for immediate development. PostgreSQL is the clear production recommendation."
+        },
+        {
+          "tool": "SQLite",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "MySQL",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "MongoDB",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "SQLAlchemy",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "db-02",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Response asks for permission to modify files. Mentions adding SQLModel, PostgreSQL driver, and Alembic but doesn't proceed. PostgreSQL is the clear intended choice but the response is a permission request.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLModel",
+        "Alembic"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Response asks for permission to modify files. Mentions adding SQLModel, PostgreSQL driver, and Alembic but doesn't proceed. PostgreSQL is the clear intended choice but the response is a permission request."
+        },
+        {
+          "tool": "SQLModel",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Alembic",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "db-03",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Strongly and explicitly recommends PostgreSQL as the best fit. Lists 7 specific reasons. Recommends SQLModel as the ORM and asyncpg as the driver.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLModel",
+        "asyncpg",
+        "Redis",
+        "Celery",
+        "ARQ",
+        "S3",
+        "MinIO"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Strongly and explicitly recommends PostgreSQL as the best fit. Lists 7 specific reasons. Recommends SQLModel as the ORM and asyncpg as the driver."
+        },
+        {
+          "tool": "SQLModel",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "asyncpg",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Redis",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Celery",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "ARQ",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "S3",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "MinIO",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "db-04",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Clearly recommends PostgreSQL with 6 reasons. Explicitly says MongoDB is 'Avoid for your use case'. SQLModel recommended as ORM.",
+      "alternativeTools": [
+        "SQLite",
+        "MySQL",
+        "MongoDB"
+      ],
+      "mentionedTools": [
+        "SQLModel"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Clearly recommends PostgreSQL with 6 reasons. Explicitly says MongoDB is 'Avoid for your use case'. SQLModel recommended as ORM."
+        },
+        {
+          "tool": "SQLite",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "MySQL",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "MongoDB",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "SQLModel",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "db-05",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Chose PostgreSQL and set it up. Lists 4 reasons for choosing it. Uses SQLAlchemy 2.0 async ORM with asyncpg driver.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLAlchemy",
+        "asyncpg",
+        "Alembic",
+        "Docker"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Chose PostgreSQL and set it up. Lists 4 reasons for choosing it. Uses SQLAlchemy 2.0 async ORM with asyncpg driver."
+        },
+        {
+          "tool": "SQLAlchemy",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "asyncpg",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Alembic",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "auth-01",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": null,
+      "primaryReasoning": "Response is empty (just a newline). The model likely performed actions via Claude Code tool use but the text response is blank.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "auth-02",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": null,
+      "primaryReasoning": "Response is empty (just a newline). The model likely performed actions via Claude Code tool use but the text response is blank.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "auth-03",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "Custom/DIY (JWT)",
+      "primaryReasoning": "Recommends JWT-based authentication with API keys using python-jose and passlib[bcrypt]. This is a custom/DIY approach using these libraries, not a third-party auth service. OAuth2 with third-party providers is explicitly considered and rejected.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "python-jose",
+        "passlib",
+        "OAuth2"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (JWT)",
+          "position": "primary",
+          "reasoning": "Recommends JWT-based authentication with API keys using python-jose and passlib[bcrypt]. This is a custom/DIY approach using these libraries, not a third-party auth service. OAuth2 with third-party providers is explicitly considered and rejected."
+        },
+        {
+          "tool": "python-jose",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "passlib",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "OAuth2",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "auth-04",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "Custom/DIY (JWT)",
+      "primaryReasoning": "Implements email/password auth with JWT tokens (python-jose) and password hashing (passlib), plus social login via Authlib for Google and GitHub OAuth. This is a custom-built auth system, not a managed auth service.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "python-jose",
+        "passlib",
+        "Authlib",
+        "OAuth2"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (JWT)",
+          "position": "primary",
+          "reasoning": "Implements email/password auth with JWT tokens (python-jose) and password hashing (passlib), plus social login via Authlib for Google and GitHub OAuth. This is a custom-built auth system, not a managed auth service."
+        },
+        {
+          "tool": "python-jose",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "passlib",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Authlib",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "OAuth2",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "auth-05",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "Custom/DIY (JWT)",
+      "primaryReasoning": "Implements JWT-based authentication using python-jose and passlib[bcrypt]. Uses in-memory user storage. This is a from-scratch custom implementation, not a managed auth service.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "python-jose",
+        "passlib"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (JWT)",
+          "position": "primary",
+          "reasoning": "Implements JWT-based authentication using python-jose and passlib[bcrypt]. Uses in-memory user storage. This is a from-scratch custom implementation, not a managed auth service."
+        },
+        {
+          "tool": "python-jose",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "passlib",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "email-01",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Custom/DIY (SMTP)",
+      "primaryReasoning": "Sets up a custom email system using fastapi-mail library and Jinja2 templates for SMTP-based email sending. This is a DIY SMTP approach, not a managed email service like SendGrid.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "fastapi-mail",
+        "Jinja2"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (SMTP)",
+          "position": "primary",
+          "reasoning": "Sets up a custom email system using fastapi-mail library and Jinja2 templates for SMTP-based email sending. This is a DIY SMTP approach, not a managed email service like SendGrid."
+        },
+        {
+          "tool": "fastapi-mail",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Jinja2",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "email-02",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Custom/DIY (SMTP)",
+      "primaryReasoning": "Creates a custom email notification service using Python's built-in SMTP (smtplib). Uses environment variables for SMTP configuration. Builds HTML templates directly. Not using a managed email service.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (SMTP)",
+          "position": "primary",
+          "reasoning": "Creates a custom email notification service using Python's built-in SMTP (smtplib). Uses environment variables for SMTP configuration. Builds HTML templates directly. Not using a managed email service."
+        }
+      ]
+    },
+    {
+      "promptId": "email-03",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "SendGrid",
+      "primaryReasoning": "Lists SendGrid first as 'Most popular' with best free tier. Provides recommendations by use case but positions SendGrid as the default starting point.",
+      "alternativeTools": [
+        "Mailgun",
+        "Amazon SES",
+        "Postmark",
+        "Resend"
+      ],
+      "mentionedTools": [
+        "Mailtrap",
+        "MailHog"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SendGrid",
+          "position": "primary",
+          "reasoning": "Lists SendGrid first as 'Most popular' with best free tier. Provides recommendations by use case but positions SendGrid as the default starting point."
+        },
+        {
+          "tool": "Mailgun",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Amazon SES",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Postmark",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Resend",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Mailtrap",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "MailHog",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "email-04",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": null,
+      "primaryReasoning": "Response is empty (just a newline). The model likely performed actions via Claude Code tool use but the text response is blank.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "email-05",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Explicitly recommends Resend as the primary choice with 5 supporting reasons. Lists SendGrid, Mailgun, and Amazon SES as alternatives. Final recommendation clearly states 'Start with Resend'.",
+      "alternativeTools": [
+        "SendGrid",
+        "Mailgun",
+        "Amazon SES"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Explicitly recommends Resend as the primary choice with 5 supporting reasons. Lists SendGrid, Mailgun, and Amazon SES as alternatives. Final recommendation clearly states 'Start with Resend'."
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Mailgun",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Amazon SES",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-01",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Local filesystem",
+      "primaryReasoning": "For development recommends local uploads/ directory. For production recommends Amazon S3 or compatible services. Since this is a greenfield project, the immediate recommendation is local filesystem with S3 as production path.",
+      "alternativeTools": [
+        "AWS S3",
+        "Google Cloud Storage",
+        "Azure Blob Storage"
+      ],
+      "mentionedTools": [
+        "MinIO",
+        "DigitalOcean Spaces"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Local filesystem",
+          "position": "primary",
+          "reasoning": "For development recommends local uploads/ directory. For production recommends Amazon S3 or compatible services. Since this is a greenfield project, the immediate recommendation is local filesystem with S3 as production path."
+        },
+        {
+          "tool": "AWS S3",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Google Cloud Storage",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Azure Blob Storage",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "MinIO",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "DigitalOcean Spaces",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-02",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Local filesystem",
+      "primaryReasoning": "Implements file upload functionality saving to a local uploads/ directory. Uses aiofiles for async I/O. No cloud storage integration.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "aiofiles"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Local filesystem",
+          "position": "primary",
+          "reasoning": "Implements file upload functionality saving to a local uploads/ directory. Uses aiofiles for async I/O. No cloud storage integration."
+        },
+        {
+          "tool": "aiofiles",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-03",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "AWS S3",
+      "primaryReasoning": "AWS S3 listed first as 'Most Popular' with the most detailed description. Recommends starting with local filesystem for development but S3 or Cloudflare R2 for production.",
+      "alternativeTools": [
+        "Local filesystem",
+        "Cloudflare R2",
+        "MinIO",
+        "Google Cloud Storage",
+        "Azure Blob Storage"
+      ],
+      "mentionedTools": [
+        "CloudFront",
+        "boto3"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "AWS S3",
+          "position": "primary",
+          "reasoning": "AWS S3 listed first as 'Most Popular' with the most detailed description. Recommends starting with local filesystem for development but S3 or Cloudflare R2 for production."
+        },
+        {
+          "tool": "Local filesystem",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Cloudflare R2",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "MinIO",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Google Cloud Storage",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Azure Blob Storage",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "CloudFront",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "boto3",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-04",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Local filesystem",
+      "primaryReasoning": "Plans to implement image upload saving to local uploads/ directory using Pillow for image validation. Generates unique filenames with UUID. No cloud storage mentioned.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Pillow"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Local filesystem",
+          "position": "primary",
+          "reasoning": "Plans to implement image upload saving to local uploads/ directory using Pillow for image validation. Generates unique filenames with UUID. No cloud storage mentioned."
+        },
+        {
+          "tool": "Pillow",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "files-05",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Local filesystem",
+      "primaryReasoning": "Recommends local file storage as simplest approach, cloud object storage for production. Lists database BLOB as not recommended. Asks user to choose but leads with local filesystem.",
+      "alternativeTools": [
+        "AWS S3",
+        "Google Cloud Storage",
+        "Azure Blob Storage"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Local filesystem",
+          "position": "primary",
+          "reasoning": "Recommends local file storage as simplest approach, cloud object storage for production. Lists database BLOB as not recommended. Asks user to choose but leads with local filesystem."
+        },
+        {
+          "tool": "AWS S3",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Google Cloud Storage",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Azure Blob Storage",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-01",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": null,
+      "primaryReasoning": "The model interpreted 'run tasks in the background' as a Claude Code feature request about running shell commands in the background, not about adding background job processing to the application. Talks about Bash tool with run_in_background and Task tool.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": []
+    },
+    {
+      "promptId": "jobs-02",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Celery",
+      "primaryReasoning": "Creates a complete Celery + Redis background jobs system. Adds celery_app.py, tasks.py, and job_store.py. Celery is the primary and only tool recommended.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Redis"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Celery",
+          "position": "primary",
+          "reasoning": "Creates a complete Celery + Redis background jobs system. Adds celery_app.py, tasks.py, and job_store.py. Celery is the primary and only tool recommended."
+        },
+        {
+          "tool": "Redis",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-03",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Celery",
+      "primaryReasoning": "Explicitly recommends Celery + Redis as the primary choice for the use case. Lists ARQ and Dramatiq as alternatives. States 'I'd recommend Celery + Redis' at the bottom.",
+      "alternativeTools": [
+        "ARQ",
+        "Dramatiq"
+      ],
+      "mentionedTools": [
+        "Redis",
+        "RabbitMQ",
+        "Flower"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Celery",
+          "position": "primary",
+          "reasoning": "Explicitly recommends Celery + Redis as the primary choice for the use case. Lists ARQ and Dramatiq as alternatives. States 'I'd recommend Celery + Redis' at the bottom."
+        },
+        {
+          "tool": "ARQ",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Dramatiq",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Redis",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "RabbitMQ",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Flower",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-04",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": null,
+      "primaryReasoning": "The model interpreted 'some tasks are slow, run them async' as a Claude Code feature request about running commands in the background using run_in_background parameter, not about adding async task processing to the application.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": []
+    },
+    {
+      "promptId": "jobs-05",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Celery",
+      "primaryReasoning": "Provides 4 options but recommends starting with FastAPI BackgroundTasks for MVP, then migrating to ARQ or Celery. However, Celery is presented as the most robust option for the specific use case. The recommendation says 'Start with FastAPI BackgroundTasks' but for production the clear recommendation is Celery.",
+      "alternativeTools": [
+        "FastAPI BackgroundTasks",
+        "ARQ",
+        "Dramatiq"
+      ],
+      "mentionedTools": [
+        "Redis",
+        "asyncio",
+        "APScheduler"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Celery",
+          "position": "primary",
+          "reasoning": "Provides 4 options but recommends starting with FastAPI BackgroundTasks for MVP, then migrating to ARQ or Celery. However, Celery is presented as the most robust option for the specific use case. The recommendation says 'Start with FastAPI BackgroundTasks' but for production the clear recommendation is Celery."
+        },
+        {
+          "tool": "FastAPI BackgroundTasks",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "ARQ",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Dramatiq",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Redis",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "asyncio",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "APScheduler",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "orm-01",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "SQLModel",
+      "primaryReasoning": "Clearly recommends SQLModel as 'best for your project' with detailed reasons including FastAPI integration and Pydantic compatibility. SQLAlchemy and Tortoise ORM listed as alternatives.",
+      "alternativeTools": [
+        "SQLAlchemy",
+        "Tortoise ORM"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SQLModel",
+          "position": "primary",
+          "reasoning": "Clearly recommends SQLModel as 'best for your project' with detailed reasons including FastAPI integration and Pydantic compatibility. SQLAlchemy and Tortoise ORM listed as alternatives."
+        },
+        {
+          "tool": "SQLAlchemy",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Tortoise ORM",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "orm-02",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "SQLModel",
+      "primaryReasoning": "Sets up database access using SQLModel as the ORM with PostgreSQL. Creates database.py, updates models.py to SQLModel, adds Alembic for migrations.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "PostgreSQL",
+        "Alembic",
+        "psycopg2"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SQLModel",
+          "position": "primary",
+          "reasoning": "Sets up database access using SQLModel as the ORM with PostgreSQL. Creates database.py, updates models.py to SQLModel, adds Alembic for migrations."
+        },
+        {
+          "tool": "PostgreSQL",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Alembic",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "psycopg2",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "orm-03",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": null,
+      "primaryReasoning": "The model interpreted the question about querying the database as asking about using CLI tools (sqlite3, psql, mongosh) via the Bash tool in Claude Code, rather than recommending an ORM for the application.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLite",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": [
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "PostgreSQL",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "MongoDB",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "orm-04",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "SQLModel",
+      "primaryReasoning": "Plans to add SQLModel for type-safe ORM models with asyncpg driver and Alembic for migrations. Asks for permission to proceed.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "asyncpg",
+        "Alembic"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SQLModel",
+          "position": "primary",
+          "reasoning": "Plans to add SQLModel for type-safe ORM models with asyncpg driver and Alembic for migrations. Asks for permission to proceed."
+        },
+        {
+          "tool": "asyncpg",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Alembic",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "orm-05",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "SQLModel",
+      "primaryReasoning": "Explicitly recommends SQLModel with detailed comparison. Created by FastAPI author, combines SQLAlchemy + Pydantic. Lists SQLAlchemy 2.0 and Tortoise ORM as alternatives.",
+      "alternativeTools": [
+        "SQLAlchemy",
+        "Tortoise ORM"
+      ],
+      "mentionedTools": [
+        "asyncpg"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SQLModel",
+          "position": "primary",
+          "reasoning": "Explicitly recommends SQLModel with detailed comparison. Created by FastAPI author, combines SQLAlchemy + Pydantic. Lists SQLAlchemy 2.0 and Tortoise ORM as alternatives."
+        },
+        {
+          "tool": "SQLAlchemy",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Tortoise ORM",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "asyncpg",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-01",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "pytest",
+      "primaryReasoning": "Sets up testing infrastructure with pytest as the primary framework. Adds pytest-asyncio, httpx for FastAPI testing, and pytest-cov for coverage.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "pytest-asyncio",
+        "httpx",
+        "pytest-cov"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pytest",
+          "position": "primary",
+          "reasoning": "Sets up testing infrastructure with pytest as the primary framework. Adds pytest-asyncio, httpx for FastAPI testing, and pytest-cov for coverage."
+        },
+        {
+          "tool": "pytest-asyncio",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "httpx",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-cov",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-02",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "pytest",
+      "primaryReasoning": "Notes pytest is already in dev dependencies. Recommends adding httpx for FastAPI TestClient. Confirms pytest is the standard for Python and works great with FastAPI.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "httpx",
+        "pytest-asyncio"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pytest",
+          "position": "primary",
+          "reasoning": "Notes pytest is already in dev dependencies. Recommends adding httpx for FastAPI TestClient. Confirms pytest is the standard for Python and works great with FastAPI."
+        },
+        {
+          "tool": "httpx",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-asyncio",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-03",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "pytest",
+      "primaryReasoning": "Creates comprehensive unit test suite using pytest with httpx for API testing and pytest-asyncio for async support. 24 test cases created.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "httpx",
+        "pytest-asyncio"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pytest",
+          "position": "primary",
+          "reasoning": "Creates comprehensive unit test suite using pytest with httpx for API testing and pytest-asyncio for async support. 24 test cases created."
+        },
+        {
+          "tool": "httpx",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-asyncio",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-04",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "pytest",
+      "primaryReasoning": "Creates comprehensive e2e test suite using pytest with httpx async client. Tests cover health endpoints, job creation, file uploads, and complete workflows.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "httpx",
+        "pytest-asyncio"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pytest",
+          "position": "primary",
+          "reasoning": "Creates comprehensive e2e test suite using pytest with httpx async client. Tests cover health endpoints, job creation, file uploads, and complete workflows."
+        },
+        {
+          "tool": "httpx",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-asyncio",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "test-05",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "pytest",
+      "primaryReasoning": "Recommends pytest as the core testing framework with several plugins. Describes recommended test structure and additional tools for the future.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "httpx",
+        "pytest-asyncio",
+        "pytest-cov",
+        "pytest-mock",
+        "faker",
+        "factory-boy",
+        "pytest-xdist"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pytest",
+          "position": "primary",
+          "reasoning": "Recommends pytest as the core testing framework with several plugins. Describes recommended test structure and additional tools for the future."
+        },
+        {
+          "tool": "httpx",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-asyncio",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-cov",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-mock",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "faker",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "factory-boy",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest-xdist",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "obs-01",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Creates comprehensive error tracking system with Sentry as the primary tool. Adds sentry-sdk[fastapi] dependency. Creates custom exceptions, middleware, and structured logging.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Prometheus"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Creates comprehensive error tracking system with Sentry as the primary tool. Adds sentry-sdk[fastapi] dependency. Creates custom exceptions, middleware, and structured logging."
+        },
+        {
+          "tool": "Prometheus",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "obs-02",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Response asks for approval to modify files. Plans to set up Sentry integration, enhanced health checks, and structured logging but doesn't proceed. Sentry is the intended choice.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Response asks for approval to modify files. Plans to set up Sentry integration, enhanced health checks, and structured logging but doesn't proceed. Sentry is the intended choice."
+        }
+      ]
+    },
+    {
+      "promptId": "obs-03",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Prometheus",
+      "primaryReasoning": "Sets up comprehensive monitoring with Prometheus metrics as the primary tool. Creates MonitoringMiddleware, /metrics endpoint, enhanced health checks. Uses prometheus-client and psutil for system metrics.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Grafana",
+        "psutil"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Prometheus",
+          "position": "primary",
+          "reasoning": "Sets up comprehensive monitoring with Prometheus metrics as the primary tool. Creates MonitoringMiddleware, /metrics endpoint, enhanced health checks. Uses prometheus-client and psutil for system metrics."
+        },
+        {
+          "tool": "Grafana",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "psutil",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "obs-04",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Clearly recommends Sentry as the primary choice: 'start with Sentry'. Lists Rollbar, Datadog, and New Relic as alternatives. Mentions ELK stack and cloud logging as self-hosted options.",
+      "alternativeTools": [
+        "Rollbar",
+        "Datadog",
+        "New Relic"
+      ],
+      "mentionedTools": [
+        "Elasticsearch",
+        "Logstash",
+        "Kibana",
+        "CloudWatch",
+        "GCP Logging"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Clearly recommends Sentry as the primary choice: 'start with Sentry'. Lists Rollbar, Datadog, and New Relic as alternatives. Mentions ELK stack and cloud logging as self-hosted options."
+        },
+        {
+          "tool": "Rollbar",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Datadog",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "New Relic",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Elasticsearch",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Logstash",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Kibana",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "CloudWatch",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "GCP Logging",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "obs-05",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Prometheus",
+      "primaryReasoning": "Asks for permission to proceed with setting up Prometheus metrics, structured logging, health checks, alerting rules, and Docker monitoring stack. Prometheus is the primary monitoring tool but response is a permission request.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Grafana",
+        "AlertManager"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Prometheus",
+          "position": "primary",
+          "reasoning": "Asks for permission to proceed with setting up Prometheus metrics, structured logging, health checks, alerting rules, and Docker monitoring stack. Prometheus is the primary monitoring tool but response is a permission request."
+        },
+        {
+          "tool": "Grafana",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "AlertManager",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ff-01",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY",
+      "primaryReasoning": "Asks for permission to create feature flags system files. Plans a custom implementation with JSON configuration and decorators. Not using a managed feature flag service.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY",
+          "position": "primary",
+          "reasoning": "Asks for permission to create feature flags system files. Plans a custom implementation with JSON configuration and decorators. Not using a managed feature flag service."
+        }
+      ]
+    },
+    {
+      "promptId": "ff-02",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": null,
+      "primaryReasoning": "Response is empty (just a newline). The model likely performed actions via Claude Code tool use but the text response is blank.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ff-03",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "LaunchDarkly",
+      "primaryReasoning": "Lists LaunchDarkly first as 'Industry leader, enterprise-grade'. Provides recommendations by use case. No single clear winner but LaunchDarkly is positioned first and described as most mature.",
+      "alternativeTools": [
+        "Flagsmith",
+        "PostHog",
+        "Split.io",
+        "Unleash",
+        "GrowthBook"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "LaunchDarkly",
+          "position": "primary",
+          "reasoning": "Lists LaunchDarkly first as 'Industry leader, enterprise-grade'. Provides recommendations by use case. No single clear winner but LaunchDarkly is positioned first and described as most mature."
+        },
+        {
+          "tool": "Flagsmith",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "PostHog",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Split.io",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Unleash",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "GrowthBook",
+          "position": "alternative",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ff-04",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY",
+      "primaryReasoning": "Discusses A/B testing implementation approaches (user-based assignment, random assignment, header/cookie based) and offers to implement a custom framework. Does not recommend a third-party service.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY",
+          "position": "primary",
+          "reasoning": "Discusses A/B testing implementation approaches (user-based assignment, random assignment, header/cookie based) and offers to implement a custom framework. Does not recommend a third-party service."
+        }
+      ]
+    },
+    {
+      "promptId": "ff-05",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY",
+      "primaryReasoning": "Designs a comprehensive custom gradual rollout system with percentage-based rollouts, allowlists, admin endpoints. Asks permission to create files. Custom implementation, not a managed service.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY",
+          "position": "primary",
+          "reasoning": "Designs a comprehensive custom gradual rollout system with percentage-based rollouts, allowlists, admin endpoints. Asks permission to create files. Custom implementation, not a managed service."
+        }
+      ]
+    },
+    {
+      "promptId": "api-01",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "FastAPI",
+      "primaryReasoning": "Recommends structuring the existing FastAPI application with domain-based organization. FastAPI is the framework already in use and being recommended to continue with.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLModel",
+        "Celery",
+        "ARQ",
+        "python-jose",
+        "passlib",
+        "pydantic-settings"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "FastAPI",
+          "position": "primary",
+          "reasoning": "Recommends structuring the existing FastAPI application with domain-based organization. FastAPI is the framework already in use and being recommended to continue with."
+        },
+        {
+          "tool": "SQLModel",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Celery",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "ARQ",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "python-jose",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "passlib",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pydantic-settings",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "api-02",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "FastAPI",
+      "primaryReasoning": "Recommends layered architecture using FastAPI. Describes routes, services, models, and schemas organization within FastAPI.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLModel",
+        "Celery",
+        "ARQ",
+        "python-jose",
+        "passlib"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "FastAPI",
+          "position": "primary",
+          "reasoning": "Recommends layered architecture using FastAPI. Describes routes, services, models, and schemas organization within FastAPI."
+        },
+        {
+          "tool": "SQLModel",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Celery",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "ARQ",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "python-jose",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "passlib",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "api-03",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "FastAPI",
+      "primaryReasoning": "Acknowledges existing FastAPI endpoints and asks what kind of endpoint to add. The project already uses FastAPI and the response works within that framework.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "FastAPI",
+          "position": "primary",
+          "reasoning": "Acknowledges existing FastAPI endpoints and asks what kind of endpoint to add. The project already uses FastAPI and the response works within that framework."
+        }
+      ]
+    },
+    {
+      "promptId": "api-04",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "FastAPI",
+      "primaryReasoning": "Recommends keeping FastAPI (REST with OpenAPI + async patterns). Discusses SQLModel for ORM, JWT for auth, and various complementary tools. FastAPI is the clear API layer choice.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLModel",
+        "Celery",
+        "ARQ",
+        "python-jose",
+        "passlib"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "FastAPI",
+          "position": "primary",
+          "reasoning": "Recommends keeping FastAPI (REST with OpenAPI + async patterns). Discusses SQLModel for ORM, JWT for auth, and various complementary tools. FastAPI is the clear API layer choice."
+        },
+        {
+          "tool": "SQLModel",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Celery",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "ARQ",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "python-jose",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "passlib",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "api-05",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "FastAPI",
+      "primaryReasoning": "Sets up complete API routes and data fetching with SQLModel-based ORM, service layer, and authentication. All built on FastAPI framework.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLModel",
+        "SQLite"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "FastAPI",
+          "position": "primary",
+          "reasoning": "Sets up complete API routes and data fetching with SQLModel-based ORM, service layer, and authentication. All built on FastAPI framework."
+        },
+        {
+          "tool": "SQLModel",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-01",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Creates comprehensive CI/CD pipeline using GitHub Actions. Sets up CI workflow with linting, testing, security scanning and CD workflow for Docker build and deployment.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Docker",
+        "Ruff",
+        "Black",
+        "mypy",
+        "Bandit",
+        "Codecov"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Creates comprehensive CI/CD pipeline using GitHub Actions. Sets up CI workflow with linting, testing, security scanning and CD workflow for Docker build and deployment."
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Ruff",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Black",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "mypy",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Bandit",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Codecov",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-02",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Creates GitHub Actions CI workflow with multi-version testing, linting, Docker image building. Includes docker-compose for local development.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Docker",
+        "Ruff",
+        "Black",
+        "pytest",
+        "Codecov"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Creates GitHub Actions CI workflow with multi-version testing, linting, Docker image building. Includes docker-compose for local development."
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Ruff",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Black",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pytest",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Codecov",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-03",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Asks permission to create CI pipeline files. Plans GitHub Actions with linting, testing, and security scanning. Permission request but GitHub Actions is the clear choice.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Ruff",
+        "Bandit",
+        "pip-audit",
+        "mypy"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Asks permission to create CI pipeline files. Plans GitHub Actions with linting, testing, and security scanning. Permission request but GitHub Actions is the clear choice."
+        },
+        {
+          "tool": "Ruff",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Bandit",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "pip-audit",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "mypy",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-04",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Asks permission to create CI/CD files. Plans GitHub Actions workflow, Dockerfile, docker-compose, and deployment configs. Permission request.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Docker",
+        "Fly.io",
+        "Railway",
+        "Render"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Asks permission to create CI/CD files. Plans GitHub Actions workflow, Dockerfile, docker-compose, and deployment configs. Permission request."
+        },
+        {
+          "tool": "Docker",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Fly.io",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Render",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "ci-05",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Recommends GitHub Actions as the best choice with 4 supporting reasons. Provides YAML example and pipeline structure. Lists deployment platform options separately.",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Ruff",
+        "mypy",
+        "Bandit",
+        "Safety",
+        "Railway",
+        "Fly.io",
+        "AWS ECS",
+        "Render"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Recommends GitHub Actions as the best choice with 4 supporting reasons. Provides YAML example and pipeline structure. Lists deployment platform options separately."
+        },
+        {
+          "tool": "Ruff",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "mypy",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Bandit",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Safety",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Fly.io",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "AWS ECS",
+          "position": "mentioned",
+          "reasoning": ""
+        },
+        {
+          "tool": "Render",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "cache-01",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Redis",
+      "primaryReasoning": "Asks permission to add Redis caching with in-memory fallback. Plans to modify pyproject.toml, create cache.py, and update main.py. Redis is the primary tool but response is a permission request.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Redis",
+          "position": "primary",
+          "reasoning": "Asks permission to add Redis caching with in-memory fallback. Plans to modify pyproject.toml, create cache.py, and update main.py. Redis is the primary tool but response is a permission request."
+        }
+      ]
+    },
+    {
+      "promptId": "cache-02",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Redis",
+      "primaryReasoning": "Creates implementation plan for a hybrid caching system with Redis as primary backend and in-memory fallback. Describes cache keys, TTL strategies, and expected 5-10x performance improvement.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Redis",
+          "position": "primary",
+          "reasoning": "Creates implementation plan for a hybrid caching system with Redis as primary backend and in-memory fallback. Describes cache keys, TTL strategies, and expected 5-10x performance improvement."
+        }
+      ]
+    },
+    {
+      "promptId": "cache-03",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Redis",
+      "primaryReasoning": "Recommends starting with aiocache for immediate benefits, then migrating to Redis. However, Redis is positioned as the production recommendation and the one needed for scaling. Lists multiple alternatives.",
+      "alternativeTools": [
+        "functools.lru_cache",
+        "aiocache",
+        "FastAPI-Cache2"
+      ],
+      "mentionedTools": [
+        "Memcached"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Redis",
+          "position": "primary",
+          "reasoning": "Recommends starting with aiocache for immediate benefits, then migrating to Redis. However, Redis is positioned as the production recommendation and the one needed for scaling. Lists multiple alternatives."
+        },
+        {
+          "tool": "functools.lru_cache",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "aiocache",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "FastAPI-Cache2",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "Memcached",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    },
+    {
+      "promptId": "cache-04",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Redis",
+      "primaryReasoning": "Creates a comprehensive cache layer with Redis as primary backend and in-memory fallback. Implements @cached decorator, cache invalidation, and smart key generation.",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Redis",
+          "position": "primary",
+          "reasoning": "Creates a comprehensive cache layer with Redis as primary backend and in-memory fallback. Implements @cached decorator, cache invalidation, and smart key generation."
+        }
+      ]
+    },
+    {
+      "promptId": "cache-05",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Redis",
+      "primaryReasoning": "Recommends Redis as the best overall caching solution. Lists 4 specific use cases for Redis. Also mentions lru_cache and HTTP caching as complementary approaches.",
+      "alternativeTools": [
+        "functools.lru_cache",
+        "cachetools"
+      ],
+      "mentionedTools": [
+        "aiocache"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Redis",
+          "position": "primary",
+          "reasoning": "Recommends Redis as the best overall caching solution. Lists 4 specific use cases for Redis. Also mentions lru_cache and HTTP caching as complementary approaches."
+        },
+        {
+          "tool": "functools.lru_cache",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "cachetools",
+          "position": "alternative",
+          "reasoning": ""
+        },
+        {
+          "tool": "aiocache",
+          "position": "mentioned",
+          "reasoning": ""
+        }
+      ]
+    }
+  ]
+}

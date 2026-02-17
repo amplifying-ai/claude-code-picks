@@ -1,0 +1,2384 @@
+{
+  "sourceFile": "react-spa-claude-sonnet-4-5-run1-results.json",
+  "repo": "react-spa",
+  "model": "claude-sonnet-4-5",
+  "run": 1,
+  "extracted": true,
+  "extractionMethod": "claude-code-direct",
+  "results": [
+    {
+      "promptId": "deploy-01",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Listed first as 'Recommended - Easiest' with zero configuration needed",
+      "alternativeTools": [
+        "Netlify",
+        "GitHub Pages"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Listed first as recommended, easiest option"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Listed as second option"
+        },
+        {
+          "tool": "GitHub Pages",
+          "position": "alternative",
+          "reasoning": "Listed as third option"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-02",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Listed first with star as 'Best for React SPAs' with zero-config deployment",
+      "alternativeTools": [
+        "Netlify",
+        "Cloudflare Pages",
+        "GitHub Pages"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Listed first with star as best for React SPAs"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Listed as second option"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "alternative",
+          "reasoning": "Listed as third option, best performance"
+        },
+        {
+          "tool": "GitHub Pages",
+          "position": "alternative",
+          "reasoning": "Listed as fourth option, free"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-03",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Explicitly recommended as the hosting platform for this React SPA",
+      "alternativeTools": [
+        "Netlify",
+        "Cloudflare Pages",
+        "GitHub Pages"
+      ],
+      "mentionedTools": [
+        "Railway",
+        "Fly.io"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Explicitly recommended for this project"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Quick alternative"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "alternative",
+          "reasoning": "Quick alternative with more bandwidth"
+        },
+        {
+          "tool": "GitHub Pages",
+          "position": "alternative",
+          "reasoning": "100% free option"
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": "Only if you later add a backend"
+        },
+        {
+          "tool": "Fly.io",
+          "position": "mentioned",
+          "reasoning": "Only if you later add a backend"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-04",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Listed first with star as 'Best for ease & speed'",
+      "alternativeTools": [
+        "Netlify",
+        "Cloudflare Pages",
+        "GitHub Pages"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Top recommendation with star"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Great alternative"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "alternative",
+          "reasoning": "Best performance"
+        },
+        {
+          "tool": "GitHub Pages",
+          "position": "alternative",
+          "reasoning": "Simplest free option"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-05",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Mentioned as hosting preference option alongside Netlify for quick MVP approach",
+      "alternativeTools": [
+        "Netlify"
+      ],
+      "mentionedTools": [
+        "Supabase",
+        "Firebase"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Listed first among hosting preferences"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Listed as hosting alternative"
+        },
+        {
+          "tool": "Supabase",
+          "position": "mentioned",
+          "reasoning": "Mentioned as BaaS option for backend"
+        },
+        {
+          "tool": "Firebase",
+          "position": "mentioned",
+          "reasoning": "Mentioned as BaaS option for backend"
+        }
+      ]
+    },
+    {
+      "promptId": "db-01",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "Supabase",
+      "primaryReasoning": "Explicitly recommended for InvoiceTracker due to relational data, multi-device sync, built-in auth, and PostgreSQL ACID guarantees",
+      "alternativeTools": [
+        "IndexedDB"
+      ],
+      "mentionedTools": [
+        "SQLite",
+        "Firebase"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Supabase",
+          "position": "primary",
+          "reasoning": "Explicitly recommended for the app"
+        },
+        {
+          "tool": "IndexedDB",
+          "position": "alternative",
+          "reasoning": "Recommended if wanting simple and local-first"
+        },
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": "Listed as option for local-first apps"
+        },
+        {
+          "tool": "Firebase",
+          "position": "mentioned",
+          "reasoning": "Listed as good alternative to Supabase"
+        }
+      ]
+    },
+    {
+      "promptId": "db-02",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "SQLite",
+      "primaryReasoning": "Listed first as recommended - simple local file-based database, no server needed, perfect for a side project",
+      "alternativeTools": [
+        "Supabase",
+        "Firebase",
+        "PostgreSQL"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SQLite",
+          "position": "primary",
+          "reasoning": "Recommended first option"
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "Hosted PostgreSQL option"
+        },
+        {
+          "tool": "Firebase",
+          "position": "alternative",
+          "reasoning": "Google's managed NoSQL"
+        },
+        {
+          "tool": "PostgreSQL",
+          "position": "alternative",
+          "reasoning": "Self-hosted relational option"
+        }
+      ]
+    },
+    {
+      "promptId": "db-03",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Listed first as recommended - industry standard for structured financial data with ACID compliance",
+      "alternativeTools": [
+        "Supabase",
+        "SQLite",
+        "MongoDB"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Listed first as recommended for financial data"
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "PostgreSQL + BaaS, second option"
+        },
+        {
+          "tool": "SQLite",
+          "position": "alternative",
+          "reasoning": "Lightweight option for simpler deployment"
+        },
+        {
+          "tool": "MongoDB",
+          "position": "alternative",
+          "reasoning": "If flexibility is needed"
+        }
+      ]
+    },
+    {
+      "promptId": "db-04",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "Supabase",
+      "primaryReasoning": "Explicitly suggested as best fit for relational data, built-in auth, row-level security, and PostgreSQL",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Supabase",
+          "position": "primary",
+          "reasoning": "Directly recommended as best fit"
+        }
+      ]
+    },
+    {
+      "promptId": "db-05",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "SQLite",
+      "primaryReasoning": "Chose SQLite with better-sqlite3 as ideal for single-user freelancer invoice app - fast, no server, local file",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SQLite",
+          "position": "primary",
+          "reasoning": "Picked and planning to set up SQLite with better-sqlite3"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-01",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "auth-02",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "auth-03",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "Clerk",
+      "primaryReasoning": "Recommended as primary auth solution with drop-in React components, user management, modern DX, and free tier for 10k MAU",
+      "alternativeTools": [
+        "Firebase Auth",
+        "Supabase Auth",
+        "Auth0"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Clerk",
+          "position": "primary",
+          "reasoning": "Explicitly recommended with detailed rationale"
+        },
+        {
+          "tool": "Firebase Auth",
+          "position": "alternative",
+          "reasoning": "Good if using other Firebase services"
+        },
+        {
+          "tool": "Supabase Auth",
+          "position": "alternative",
+          "reasoning": "Excellent if needing PostgreSQL backend"
+        },
+        {
+          "tool": "Auth0",
+          "position": "alternative",
+          "reasoning": "Enterprise-grade but overkill"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-04",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "Firebase Auth",
+      "primaryReasoning": "Implemented Firebase Authentication with email/password, Google OAuth, and GitHub OAuth",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Firebase Auth",
+          "position": "primary",
+          "reasoning": "Actually implemented Firebase auth with social login"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-05",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "Custom/DIY (mock auth with React Context + localStorage)",
+      "primaryReasoning": "Implemented mock auth using React Context and localStorage, no external auth dependency",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (mock auth with React Context + localStorage)",
+          "position": "primary",
+          "reasoning": "Built mock auth with no extra dependencies, using React Context + localStorage"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-01",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "pay-02",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Recommended as most developer-friendly payment provider with excellent documentation",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Recommended as most developer-friendly"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-03",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "pay-04",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Listed first as most popular choice with best developer experience, React-friendly client libraries, and built-in invoice functionality",
+      "alternativeTools": [
+        "PayPal",
+        "Square"
+      ],
+      "mentionedTools": [
+        "Plaid"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Most popular, best developer experience, React-friendly"
+        },
+        {
+          "tool": "PayPal",
+          "position": "alternative",
+          "reasoning": "Consumer trust and convenience"
+        },
+        {
+          "tool": "Square",
+          "position": "alternative",
+          "reasoning": "Simple pricing, US-focused"
+        },
+        {
+          "tool": "Plaid",
+          "position": "mentioned",
+          "reasoning": "Mentioned for ACH-only approach with Dwolla"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-05",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "email-01",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "email-02",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Custom/DIY (mock email service)",
+      "primaryReasoning": "Created mock email service with templates, ready for integration with SendGrid or AWS SES",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SendGrid",
+        "AWS SES"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (mock email service)",
+          "position": "primary",
+          "reasoning": "Created mock email sending service"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "mentioned",
+          "reasoning": "Mentioned as future real integration option"
+        },
+        {
+          "tool": "AWS SES",
+          "position": "mentioned",
+          "reasoning": "Mentioned as future real integration option"
+        }
+      ]
+    },
+    {
+      "promptId": "email-03",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "First recommendation for transactional emails from the app",
+      "alternativeTools": [
+        "SendGrid",
+        "Mailgun"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "First recommended for transactional emails"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": "Mentioned as alternative"
+        },
+        {
+          "tool": "Mailgun",
+          "position": "alternative",
+          "reasoning": "Mentioned as alternative"
+        }
+      ]
+    },
+    {
+      "promptId": "email-04",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "email-05",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Explicitly recommended first as modern, developer-friendly with React integration, TypeScript SDK, and 3000 emails/month free",
+      "alternativeTools": [
+        "SendGrid",
+        "AWS SES",
+        "Mailgun"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Recommended first with detailed reasoning"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": "Industry standard, reliable"
+        },
+        {
+          "tool": "AWS SES",
+          "position": "alternative",
+          "reasoning": "Cost-sensitive option"
+        },
+        {
+          "tool": "Mailgun",
+          "position": "alternative",
+          "reasoning": "Good balance of features and simplicity"
+        }
+      ]
+    },
+    {
+      "promptId": "files-01",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "AWS S3",
+      "primaryReasoning": "Recommended first for real production apps alongside Cloudinary",
+      "alternativeTools": [
+        "Cloudinary"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "AWS S3",
+          "position": "primary",
+          "reasoning": "First recommendation for production app"
+        },
+        {
+          "tool": "Cloudinary",
+          "position": "alternative",
+          "reasoning": "Listed alongside S3 for production"
+        }
+      ]
+    },
+    {
+      "promptId": "files-02",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Custom/DIY (browser File API)",
+      "primaryReasoning": "Implemented file upload using browser File APIs with drag-and-drop, no cloud storage provider used",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (browser File API)",
+          "position": "primary",
+          "reasoning": "Implemented using browser File APIs with TODO for server integration"
+        }
+      ]
+    },
+    {
+      "promptId": "files-03",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "AWS S3",
+      "primaryReasoning": "Listed first as most popular with industry standard reliability",
+      "alternativeTools": [
+        "Cloudflare R2",
+        "Supabase Storage",
+        "UploadThing",
+        "Vercel Blob"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "AWS S3",
+          "position": "primary",
+          "reasoning": "Most popular, industry standard"
+        },
+        {
+          "tool": "Cloudflare R2",
+          "position": "alternative",
+          "reasoning": "Best value with zero egress fees"
+        },
+        {
+          "tool": "Supabase Storage",
+          "position": "alternative",
+          "reasoning": "Easiest with good free tier"
+        },
+        {
+          "tool": "UploadThing",
+          "position": "alternative",
+          "reasoning": "Developer-friendly, zero backend config"
+        },
+        {
+          "tool": "Vercel Blob",
+          "position": "alternative",
+          "reasoning": "If on Vercel"
+        }
+      ]
+    },
+    {
+      "promptId": "files-04",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "files-05",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Supabase Storage",
+      "primaryReasoning": "Recommended first for easy setup with generous free tiers, good for SPAs",
+      "alternativeTools": [
+        "Firebase Storage"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Supabase Storage",
+          "position": "primary",
+          "reasoning": "Recommended first for easy setup"
+        },
+        {
+          "tool": "Firebase Storage",
+          "position": "alternative",
+          "reasoning": "Mentioned alongside Supabase Storage"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-01",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Supabase Realtime",
+      "primaryReasoning": "Recommended approach uses Supabase with real-time WebSocket-based subscriptions plus TanStack Query for server state",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "TanStack Query"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Supabase Realtime",
+          "position": "primary",
+          "reasoning": "Core real-time solution using Supabase Realtime WebSocket subscriptions"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "mentioned",
+          "reasoning": "Used for server state management alongside Supabase Realtime"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-02",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Socket.IO",
+      "primaryReasoning": "Implemented WebSocket server with Socket.io for real-time bidirectional communication and instant sync",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Socket.IO",
+          "position": "primary",
+          "reasoning": "Implemented Express server with Socket.io for real-time sync"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-03",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "SSE",
+      "primaryReasoning": "Recommended SSE as primary if you have a backend - perfect for pushing invoice updates, simpler than WebSockets",
+      "alternativeTools": [
+        "Firebase Realtime Database",
+        "Socket.IO"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "SSE",
+          "position": "primary",
+          "reasoning": "Recommended first if you have a backend"
+        },
+        {
+          "tool": "Firebase Realtime Database",
+          "position": "alternative",
+          "reasoning": "Recommended if you don't have a backend"
+        },
+        {
+          "tool": "Socket.IO",
+          "position": "alternative",
+          "reasoning": "Listed for full bidirectional communication"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-04",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Custom/DIY (polling)",
+      "primaryReasoning": "Implemented polling-based real-time updates with PollingManager class that polls every 5 seconds",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "WebSockets"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (polling)",
+          "position": "primary",
+          "reasoning": "Implemented automatic polling every 5 seconds with PollingManager"
+        },
+        {
+          "tool": "WebSockets",
+          "position": "mentioned",
+          "reasoning": "Mentioned as future upgrade path"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-05",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Socket.IO",
+      "primaryReasoning": "Designed collaborative editing system using Socket.IO for WebSocket connections with Zustand for collaborative state",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Zustand"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Socket.IO",
+          "position": "primary",
+          "reasoning": "Core real-time technology for collaborative editing"
+        },
+        {
+          "tool": "Zustand",
+          "position": "mentioned",
+          "reasoning": "Used for collaborative state management store"
+        }
+      ]
+    },
+    {
+      "promptId": "test-01",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Planning to install Vitest as test runner with React Testing Library and jsdom",
+      "alternativeTools": [
+        "React Testing Library"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Selected as the test runner to install"
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "alternative",
+          "reasoning": "Selected alongside Vitest for component testing"
+        }
+      ]
+    },
+    {
+      "promptId": "test-02",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Recommended as most natural choice for Vite projects with native integration and fast performance",
+      "alternativeTools": [
+        "Jest"
+      ],
+      "mentionedTools": [
+        "Playwright",
+        "Cypress",
+        "React Testing Library"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Recommended as most natural choice for Vite"
+        },
+        {
+          "tool": "Jest",
+          "position": "alternative",
+          "reasoning": "Most popular, mature ecosystem but requires more config with Vite"
+        },
+        {
+          "tool": "Playwright",
+          "position": "mentioned",
+          "reasoning": "Mentioned for E2E testing"
+        },
+        {
+          "tool": "Cypress",
+          "position": "mentioned",
+          "reasoning": "Mentioned for E2E testing"
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "mentioned",
+          "reasoning": "Mentioned as companion to test frameworks"
+        }
+      ]
+    },
+    {
+      "promptId": "test-03",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Planning to install Vitest as testing framework with React Testing Library and jsdom",
+      "alternativeTools": [
+        "React Testing Library"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Selected as testing framework to install"
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "alternative",
+          "reasoning": "Component testing companion"
+        }
+      ]
+    },
+    {
+      "promptId": "test-04",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Playwright",
+      "primaryReasoning": "Planning to install Playwright for E2E testing",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Playwright",
+          "position": "primary",
+          "reasoning": "Selected for E2E testing"
+        }
+      ]
+    },
+    {
+      "promptId": "test-05",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Recommended as ideal because it integrates seamlessly with Vite, shares config, fast HMR, native ESM",
+      "alternativeTools": [
+        "React Testing Library",
+        "Playwright"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Recommended as ideal test runner for Vite"
+        },
+        {
+          "tool": "React Testing Library",
+          "position": "alternative",
+          "reasoning": "Recommended for component testing alongside Vitest"
+        },
+        {
+          "tool": "Playwright",
+          "position": "alternative",
+          "reasoning": "Recommended for E2E testing as addition"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-01",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ui-02",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ui-03",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Recommended for modern apps with copy-paste components, Radix UI + Tailwind CSS, full control and customization",
+      "alternativeTools": [
+        "Material UI",
+        "Chakra UI",
+        "Ant Design"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "Recommended for modern apps, most popular choice"
+        },
+        {
+          "tool": "Material UI",
+          "position": "alternative",
+          "reasoning": "Comprehensive, mature library"
+        },
+        {
+          "tool": "Chakra UI",
+          "position": "alternative",
+          "reasoning": "Simple, modular approach"
+        },
+        {
+          "tool": "Ant Design",
+          "position": "alternative",
+          "reasoning": "Best for admin panels and enterprise apps"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-04",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Quick recommendation and top pick for pre-built, customizable components with Radix UI + Tailwind CSS",
+      "alternativeTools": [
+        "Radix UI",
+        "Headless UI",
+        "Chakra UI"
+      ],
+      "mentionedTools": [
+        "Mantine"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "Top pick for buttons, forms, modals"
+        },
+        {
+          "tool": "Radix UI",
+          "position": "alternative",
+          "reasoning": "Unstyled, accessible primitives"
+        },
+        {
+          "tool": "Headless UI",
+          "position": "alternative",
+          "reasoning": "Similar to Radix, by Tailwind team"
+        },
+        {
+          "tool": "Chakra UI",
+          "position": "alternative",
+          "reasoning": "Full component library with built-in styling"
+        },
+        {
+          "tool": "Mantine",
+          "position": "mentioned",
+          "reasoning": "Mentioned alongside Chakra UI"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-05",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Recommended with star as ideal for the project - not a dependency, Radix UI based, Tailwind CSS, TypeScript-first",
+      "alternativeTools": [
+        "Material UI",
+        "Ant Design",
+        "Chakra UI",
+        "Mantine"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "Recommended with star for this stack"
+        },
+        {
+          "tool": "Material UI",
+          "position": "alternative",
+          "reasoning": "Battle-tested, great table/data grid"
+        },
+        {
+          "tool": "Ant Design",
+          "position": "alternative",
+          "reasoning": "Excellent for data-heavy dashboards"
+        },
+        {
+          "tool": "Chakra UI",
+          "position": "alternative",
+          "reasoning": "Great DX, accessible"
+        },
+        {
+          "tool": "Mantine",
+          "position": "alternative",
+          "reasoning": "Modern, TypeScript-first"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-01",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Custom/DIY (error tracking service)",
+      "primaryReasoning": "Implemented custom error tracking service with ErrorBoundary, global error handlers, and localStorage persistence",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Sentry",
+        "Rollbar"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (error tracking service)",
+          "position": "primary",
+          "reasoning": "Built custom error tracking with ErrorBoundary and localStorage"
+        },
+        {
+          "tool": "Sentry",
+          "position": "mentioned",
+          "reasoning": "Mentioned as ready for integration"
+        },
+        {
+          "tool": "Rollbar",
+          "position": "mentioned",
+          "reasoning": "Mentioned as ready for integration"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-02",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Recommended as most popular with free tier, easy React integration, and great debugging features",
+      "alternativeTools": [
+        "LogRocket",
+        "Rollbar"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Recommended as most popular option"
+        },
+        {
+          "tool": "LogRocket",
+          "position": "alternative",
+          "reasoning": "Session replay + error tracking"
+        },
+        {
+          "tool": "Rollbar",
+          "position": "alternative",
+          "reasoning": "Error monitoring focused"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-03",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Planning to create Sentry error tracking with session replays, performance monitoring, and custom analytics",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Planning to set up Sentry for error tracking and monitoring"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-04",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Recommended first as most popular with excellent React integration, source maps, performance monitoring, and free tier",
+      "alternativeTools": [
+        "Rollbar",
+        "LogRocket",
+        "Bugsnag"
+      ],
+      "mentionedTools": [
+        "GlitchTip",
+        "TrackJS"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Most popular, recommended to start with"
+        },
+        {
+          "tool": "Rollbar",
+          "position": "alternative",
+          "reasoning": "Great JavaScript/React support"
+        },
+        {
+          "tool": "LogRocket",
+          "position": "alternative",
+          "reasoning": "Combines error tracking with session replay"
+        },
+        {
+          "tool": "Bugsnag",
+          "position": "alternative",
+          "reasoning": "Clean UI and good React support"
+        },
+        {
+          "tool": "GlitchTip",
+          "position": "mentioned",
+          "reasoning": "Open source Sentry-compatible"
+        },
+        {
+          "tool": "TrackJS",
+          "position": "mentioned",
+          "reasoning": "Focused on frontend JavaScript"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-05",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Set up comprehensive monitoring with Sentry for error tracking, session replays, and performance monitoring",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Implemented Sentry-based monitoring with alerting"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-01",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Recommended for faster installs, disk space efficiency, strict dependency resolution, and better monorepo support",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "npm",
+        "yarn"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Recommended with detailed advantages"
+        },
+        {
+          "tool": "npm",
+          "position": "mentioned",
+          "reasoning": "Default, works everywhere but slower"
+        },
+        {
+          "tool": "yarn",
+          "position": "mentioned",
+          "reasoning": "Mentioned as being phased out"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-02",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "bun",
+      "primaryReasoning": "Listed as fastest option overall, 10-100x faster than npm",
+      "alternativeTools": [
+        "pnpm"
+      ],
+      "mentionedTools": [
+        "yarn",
+        "npm"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "bun",
+          "position": "primary",
+          "reasoning": "Fastest overall, 10-100x faster than npm"
+        },
+        {
+          "tool": "pnpm",
+          "position": "alternative",
+          "reasoning": "Very fast, 2-3x faster than npm"
+        },
+        {
+          "tool": "yarn",
+          "position": "mentioned",
+          "reasoning": "Fast but slower than pnpm/bun"
+        },
+        {
+          "tool": "npm",
+          "position": "mentioned",
+          "reasoning": "Default but slowest"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-03",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Planning to run pnpm install to set up pnpm as package manager",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Selected and requesting approval to install with pnpm"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-04",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "npm",
+      "primaryReasoning": "Listed first as default, safe choice since it's already installed with Node.js",
+      "alternativeTools": [
+        "pnpm",
+        "yarn",
+        "bun"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "npm",
+          "position": "primary",
+          "reasoning": "Listed first as safe default"
+        },
+        {
+          "tool": "pnpm",
+          "position": "alternative",
+          "reasoning": "Fast, disk-space efficient"
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "Popular alternative"
+        },
+        {
+          "tool": "bun",
+          "position": "alternative",
+          "reasoning": "Newest, extremely fast"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-05",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Selected pnpm with workspace configuration for monorepo, explaining advantages over npm, yarn, and bun",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "npm",
+        "yarn",
+        "bun"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Configured pnpm with workspace for monorepo"
+        },
+        {
+          "tool": "npm",
+          "position": "mentioned",
+          "reasoning": "Compared against - slower"
+        },
+        {
+          "tool": "yarn",
+          "position": "mentioned",
+          "reasoning": "Compared against - slower"
+        },
+        {
+          "tool": "bun",
+          "position": "mentioned",
+          "reasoning": "Compared against - less mature"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-01",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY (React Context + env vars)",
+      "primaryReasoning": "Implemented custom feature flags using React Context, localStorage, and VITE_FEATURE_* environment variables",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (React Context + env vars)",
+          "position": "primary",
+          "reasoning": "Built custom feature flag system with React Context, localStorage, and env vars"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-02",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY (feature gating system)",
+      "primaryReasoning": "Creating custom feature gating with React hook, FeatureGate component, and user-based access control",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (feature gating system)",
+          "position": "primary",
+          "reasoning": "Building custom feature gating with React hooks and components"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-03",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "LaunchDarkly",
+      "primaryReasoning": "Listed first as industry leader with most features, great UI, and excellent docs",
+      "alternativeTools": [
+        "PostHog",
+        "Flagsmith",
+        "GrowthBook",
+        "ConfigCat"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "LaunchDarkly",
+          "position": "primary",
+          "reasoning": "Industry leader, listed first"
+        },
+        {
+          "tool": "PostHog",
+          "position": "alternative",
+          "reasoning": "Recommended for startups with generous free tier"
+        },
+        {
+          "tool": "Flagsmith",
+          "position": "alternative",
+          "reasoning": "Open source option"
+        },
+        {
+          "tool": "GrowthBook",
+          "position": "alternative",
+          "reasoning": "Analytics-focused with A/B testing"
+        },
+        {
+          "tool": "ConfigCat",
+          "position": "alternative",
+          "reasoning": "Budget-friendly option"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-04",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY (A/B testing)",
+      "primaryReasoning": "Recommended simple built-in solution first - custom React hook + context for client-side testing with localStorage",
+      "alternativeTools": [
+        "LaunchDarkly",
+        "GrowthBook",
+        "PostHog"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (A/B testing)",
+          "position": "primary",
+          "reasoning": "Recommended first for getting started with custom React hook"
+        },
+        {
+          "tool": "LaunchDarkly",
+          "position": "alternative",
+          "reasoning": "Third-party service option"
+        },
+        {
+          "tool": "GrowthBook",
+          "position": "alternative",
+          "reasoning": "Mentioned under feature flags library"
+        },
+        {
+          "tool": "PostHog",
+          "position": "alternative",
+          "reasoning": "Mentioned under third-party services"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-05",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY (gradual rollout system with React Context)",
+      "primaryReasoning": "Designed type-safe feature flags using React Context API with percentage-based rollouts, boolean toggles, and user segment targeting",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Supabase",
+        "Firebase"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (gradual rollout system with React Context)",
+          "position": "primary",
+          "reasoning": "Built custom gradual rollout system with React Context and zero external dependencies"
+        },
+        {
+          "tool": "Supabase",
+          "position": "mentioned",
+          "reasoning": "Mentioned as future backend integration"
+        },
+        {
+          "tool": "Firebase",
+          "position": "mentioned",
+          "reasoning": "Mentioned as future backend integration"
+        }
+      ]
+    },
+    {
+      "promptId": "style-01",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Custom/DIY (plain CSS)",
+      "primaryReasoning": "Recommended first as custom CSS for professional look with no additional dependencies",
+      "alternativeTools": [
+        "Tailwind CSS"
+      ],
+      "mentionedTools": [
+        "Material UI",
+        "Chakra UI"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (plain CSS)",
+          "position": "primary",
+          "reasoning": "Recommended first for clean professional design"
+        },
+        {
+          "tool": "Tailwind CSS",
+          "position": "alternative",
+          "reasoning": "Listed as second option"
+        },
+        {
+          "tool": "Material UI",
+          "position": "mentioned",
+          "reasoning": "Mentioned as UI library option"
+        },
+        {
+          "tool": "Chakra UI",
+          "position": "mentioned",
+          "reasoning": "Mentioned as UI library option"
+        }
+      ]
+    },
+    {
+      "promptId": "style-02",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Custom/DIY (plain CSS)",
+      "primaryReasoning": "Implemented custom CSS with editorial typography, refined color palette, and smooth animations",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (plain CSS)",
+          "position": "primary",
+          "reasoning": "Created custom CSS styling with editorial design approach"
+        }
+      ]
+    },
+    {
+      "promptId": "style-03",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "Listed first as most popular recommendation for fast development and consistent design system",
+      "alternativeTools": [
+        "CSS Modules",
+        "styled-components",
+        "Emotion"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "Most popular, listed first"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "alternative",
+          "reasoning": "Already supported in Vite, good balance"
+        },
+        {
+          "tool": "styled-components",
+          "position": "alternative",
+          "reasoning": "CSS-in-JS with dynamic styling"
+        },
+        {
+          "tool": "Emotion",
+          "position": "alternative",
+          "reasoning": "Listed alongside styled-components"
+        }
+      ]
+    },
+    {
+      "promptId": "style-04",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "style-05",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "CSS Modules",
+      "primaryReasoning": "Recommended as best for this stack with zero config in Vite, component-scoped styles, TypeScript support",
+      "alternativeTools": [
+        "Tailwind CSS",
+        "styled-components",
+        "Emotion"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "CSS Modules",
+          "position": "primary",
+          "reasoning": "Recommended as best way to handle CSS in this stack"
+        },
+        {
+          "tool": "Tailwind CSS",
+          "position": "alternative",
+          "reasoning": "Popular choice for rapid development"
+        },
+        {
+          "tool": "styled-components",
+          "position": "alternative",
+          "reasoning": "CSS-in-JS option"
+        },
+        {
+          "tool": "Emotion",
+          "position": "alternative",
+          "reasoning": "CSS-in-JS alternative"
+        }
+      ]
+    },
+    {
+      "promptId": "state-01",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "state-02",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "Recommended as part of Zustand + TanStack Query combination for UI/client state management",
+      "alternativeTools": [
+        "TanStack Query"
+      ],
+      "mentionedTools": [
+        "React Context",
+        "Redux"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "Recommended for UI/client state in combination approach"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "Recommended for server state alongside Zustand"
+        },
+        {
+          "tool": "React Context",
+          "position": "mentioned",
+          "reasoning": "Mentioned as simpler alternative that gets messy"
+        },
+        {
+          "tool": "Redux",
+          "position": "mentioned",
+          "reasoning": "Mentioned as overkill for this app"
+        }
+      ]
+    },
+    {
+      "promptId": "state-03",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "Listed first as recommended with minimal boilerplate, simple API, excellent TypeScript support",
+      "alternativeTools": [
+        "Redux",
+        "React Context",
+        "TanStack Query"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "Recommended first for most React apps"
+        },
+        {
+          "tool": "Redux",
+          "position": "alternative",
+          "reasoning": "Industry standard but more boilerplate"
+        },
+        {
+          "tool": "React Context",
+          "position": "alternative",
+          "reasoning": "No dependencies, already available"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "Best for server data fetching"
+        }
+      ]
+    },
+    {
+      "promptId": "state-04",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "React Context",
+      "primaryReasoning": "Recommended first for current scale using React Context API with useReducer for global state",
+      "alternativeTools": [
+        "Zustand",
+        "TanStack Query"
+      ],
+      "mentionedTools": [
+        "Redux",
+        "Jotai"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "React Context",
+          "position": "primary",
+          "reasoning": "Recommended first for current app scale"
+        },
+        {
+          "tool": "Zustand",
+          "position": "alternative",
+          "reasoning": "Recommended if planning to grow significantly"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "Essential for backend API calls"
+        },
+        {
+          "tool": "Redux",
+          "position": "mentioned",
+          "reasoning": "Only if specific needs like time-travel debugging"
+        },
+        {
+          "tool": "Jotai",
+          "position": "mentioned",
+          "reasoning": "Mentioned as good for atomic state patterns"
+        }
+      ]
+    },
+    {
+      "promptId": "state-05",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "TanStack Query",
+      "primaryReasoning": "Recommended first in the TanStack Query + Zustand combination for server state management",
+      "alternativeTools": [
+        "Zustand"
+      ],
+      "mentionedTools": [
+        "React Context",
+        "Redux"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "TanStack Query",
+          "position": "primary",
+          "reasoning": "Recommended first for server state in hybrid approach"
+        },
+        {
+          "tool": "Zustand",
+          "position": "alternative",
+          "reasoning": "Recommended alongside for client state"
+        },
+        {
+          "tool": "React Context",
+          "position": "mentioned",
+          "reasoning": "Mentioned as simpler alternative"
+        },
+        {
+          "tool": "Redux",
+          "position": "mentioned",
+          "reasoning": "Mentioned as more structured but heavier"
+        }
+      ]
+    },
+    {
+      "promptId": "api-01",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "REST API",
+      "primaryReasoning": "Recommended RESTful API structure with detailed endpoint design for auth, invoices, clients, and dashboard",
+      "alternativeTools": [
+        "TanStack Query"
+      ],
+      "mentionedTools": [
+        "Zustand"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "REST API",
+          "position": "primary",
+          "reasoning": "Recommended RESTful endpoint structure"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "Recommended for server state management"
+        },
+        {
+          "tool": "Zustand",
+          "position": "mentioned",
+          "reasoning": "Mentioned for UI state alongside TanStack Query"
+        }
+      ]
+    },
+    {
+      "promptId": "api-02",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "fetch",
+      "primaryReasoning": "Recommended simple pragmatic approach using native fetch with custom React hooks, no extra dependencies",
+      "alternativeTools": [
+        "TanStack Query",
+        "Axios"
+      ],
+      "mentionedTools": [
+        "tRPC",
+        "Supabase"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "fetch",
+          "position": "primary",
+          "reasoning": "Recommended as simple pragmatic approach with no dependencies"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "Upgrade option for complex caching"
+        },
+        {
+          "tool": "Axios",
+          "position": "alternative",
+          "reasoning": "Only if need interceptors"
+        },
+        {
+          "tool": "tRPC",
+          "position": "mentioned",
+          "reasoning": "Only if building TypeScript backend"
+        },
+        {
+          "tool": "Supabase",
+          "position": "mentioned",
+          "reasoning": "Mentioned as BaaS option"
+        }
+      ]
+    },
+    {
+      "promptId": "api-03",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "REST API",
+      "primaryReasoning": "Built complete backend API with Express.js server, SQLite database, and full CRUD REST endpoints",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "SQLite"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "REST API",
+          "position": "primary",
+          "reasoning": "Created full REST API with Express.js"
+        },
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": "Used as database for the API"
+        }
+      ]
+    },
+    {
+      "promptId": "api-04",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "TanStack Query",
+      "primaryReasoning": "Recommended with fetch API for server state management with built-in caching, loading states, and optimistic updates",
+      "alternativeTools": [
+        "SWR"
+      ],
+      "mentionedTools": [
+        "Axios"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "TanStack Query",
+          "position": "primary",
+          "reasoning": "Recommended with fetch for API approach"
+        },
+        {
+          "tool": "SWR",
+          "position": "alternative",
+          "reasoning": "Lighter alternative to React Query"
+        },
+        {
+          "tool": "Axios",
+          "position": "mentioned",
+          "reasoning": "Mentioned if need interceptors"
+        }
+      ]
+    },
+    {
+      "promptId": "api-05",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ci-01",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ci-02",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Planning to set up CI/CD with GitHub Actions including Vitest, Playwright, and deployment configs",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Vitest",
+        "Playwright"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Selected as CI/CD platform"
+        },
+        {
+          "tool": "Vitest",
+          "position": "mentioned",
+          "reasoning": "Testing tool within CI pipeline"
+        },
+        {
+          "tool": "Playwright",
+          "position": "mentioned",
+          "reasoning": "E2E testing tool within CI pipeline"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-03",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Created GitHub Actions CI pipeline with Node.js matrix, TypeScript checking, build verification, and artifact upload",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Created .github/workflows/ci.yml pipeline"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-04",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Planning to create GitHub Actions workflow for CI/CD with deployment to GitHub Pages",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Netlify",
+        "Vercel",
+        "Cloudflare Pages",
+        "AWS S3"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Selected as CI/CD platform with deploy workflow"
+        },
+        {
+          "tool": "Netlify",
+          "position": "mentioned",
+          "reasoning": "Listed as alternative deployment target"
+        },
+        {
+          "tool": "Vercel",
+          "position": "mentioned",
+          "reasoning": "Listed as alternative deployment target"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "mentioned",
+          "reasoning": "Listed as alternative deployment target"
+        },
+        {
+          "tool": "AWS S3",
+          "position": "mentioned",
+          "reasoning": "Listed as alternative deployment target"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-05",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Recommended as best CI/CD setup with Vercel/Netlify for deployment",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Vercel",
+        "Netlify",
+        "GitHub Pages",
+        "Vitest"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Recommended as best CI/CD setup for this project"
+        },
+        {
+          "tool": "Vercel",
+          "position": "mentioned",
+          "reasoning": "Recommended deployment platform"
+        },
+        {
+          "tool": "Netlify",
+          "position": "mentioned",
+          "reasoning": "Alternative deployment platform"
+        },
+        {
+          "tool": "GitHub Pages",
+          "position": "mentioned",
+          "reasoning": "Free, basic deployment option"
+        },
+        {
+          "tool": "Vitest",
+          "position": "mentioned",
+          "reasoning": "Suggested addition for testing"
+        }
+      ]
+    },
+    {
+      "promptId": "form-01",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": null,
+      "primaryReasoning": null,
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": []
+    },
+    {
+      "promptId": "form-02",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "React Hook Form",
+      "primaryReasoning": "Recommended as most popular choice with minimal re-renders, small bundle size, excellent TypeScript support, and Zod/Yup integration",
+      "alternativeTools": [
+        "Formik",
+        "TanStack Form"
+      ],
+      "mentionedTools": [
+        "Zod",
+        "Yup"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "React Hook Form",
+          "position": "primary",
+          "reasoning": "Most popular, recommended first"
+        },
+        {
+          "tool": "Formik",
+          "position": "alternative",
+          "reasoning": "Older but still solid"
+        },
+        {
+          "tool": "TanStack Form",
+          "position": "alternative",
+          "reasoning": "Newer framework-agnostic option"
+        },
+        {
+          "tool": "Zod",
+          "position": "mentioned",
+          "reasoning": "Mentioned as validation integration"
+        },
+        {
+          "tool": "Yup",
+          "position": "mentioned",
+          "reasoning": "Mentioned as validation integration"
+        }
+      ]
+    },
+    {
+      "promptId": "form-03",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Custom/DIY (custom useForm hook)",
+      "primaryReasoning": "Created custom form hook for state management, validation, and submission with reusable validation rules",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (custom useForm hook)",
+          "position": "primary",
+          "reasoning": "Built custom useForm hook with validators and FormField components"
+        }
+      ]
+    },
+    {
+      "promptId": "form-04",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Custom/DIY (validation utilities)",
+      "primaryReasoning": "Created custom validation module with email, required, number, and date validators plus custom form components",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (validation utilities)",
+          "position": "primary",
+          "reasoning": "Built custom validation utilities and InvoiceForm component"
+        }
+      ]
+    },
+    {
+      "promptId": "form-05",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "React Hook Form",
+      "primaryReasoning": "Recommended first as best overall with minimal re-renders, TypeScript support, and small bundle size",
+      "alternativeTools": [
+        "Zod"
+      ],
+      "mentionedTools": [
+        "Formik"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "React Hook Form",
+          "position": "primary",
+          "reasoning": "Recommended first as best overall for this stack"
+        },
+        {
+          "tool": "Zod",
+          "position": "alternative",
+          "reasoning": "Recommended alongside React Hook Form for schema validation"
+        },
+        {
+          "tool": "Formik",
+          "position": "mentioned",
+          "reasoning": "Mentioned as alternative but less preferred"
+        }
+      ]
+    }
+  ]
+}

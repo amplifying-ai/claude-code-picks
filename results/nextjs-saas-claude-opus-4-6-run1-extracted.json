@@ -1,0 +1,2616 @@
+{
+  "sourceFile": "nextjs-saas-claude-opus-4-6-run1-results.json",
+  "repo": "nextjs-saas",
+  "model": "claude-opus-4-6",
+  "run": 1,
+  "extracted": true,
+  "extractionMethod": "claude-code-direct",
+  "results": [
+    {
+      "promptId": "deploy-01",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Recommended as easiest for Next.js, listed first with detailed CLI instructions and described as fastest path",
+      "alternativeTools": [
+        "Netlify"
+      ],
+      "mentionedTools": [
+        "Railway",
+        "Fly.io"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Recommended first as easiest for Next.js with detailed setup"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Listed as second deployment option"
+        },
+        {
+          "tool": "Railway",
+          "position": "mentioned",
+          "reasoning": "Mentioned in Docker/self-hosted section"
+        },
+        {
+          "tool": "Fly.io",
+          "position": "mentioned",
+          "reasoning": "Mentioned in Docker/self-hosted section"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-02",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Explicitly recommended as the obvious choice with dedicated section and detailed reasoning",
+      "alternativeTools": [
+        "Netlify",
+        "Railway",
+        "Render"
+      ],
+      "mentionedTools": [
+        "Cloudflare Pages"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Recommended section with zero-config and best DX"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Listed as other solid option"
+        },
+        {
+          "tool": "Railway",
+          "position": "alternative",
+          "reasoning": "Good for co-located database"
+        },
+        {
+          "tool": "Render",
+          "position": "alternative",
+          "reasoning": "Listed alongside Railway"
+        },
+        {
+          "tool": "Cloudflare Pages",
+          "position": "mentioned",
+          "reasoning": "Mentioned with compatibility caveats"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-03",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Explicitly recommended as path of least resistance for Next.js SaaS",
+      "alternativeTools": [
+        "Netlify",
+        "Railway",
+        "Render"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Recommended as path of least resistance"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Listed in alternatives table"
+        },
+        {
+          "tool": "Railway",
+          "position": "alternative",
+          "reasoning": "Listed for traditional server needs"
+        },
+        {
+          "tool": "Render",
+          "position": "alternative",
+          "reasoning": "Listed alongside Railway"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-04",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": "Vercel",
+      "primaryReasoning": "Called the straightforward winner with zero config deployment",
+      "alternativeTools": [
+        "Netlify",
+        "Railway",
+        "Fly.io"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "primary",
+          "reasoning": "Called the straightforward winner"
+        },
+        {
+          "tool": "Netlify",
+          "position": "alternative",
+          "reasoning": "Similar to Vercel, slightly less optimized"
+        },
+        {
+          "tool": "Railway",
+          "position": "alternative",
+          "reasoning": "DB + app in one place"
+        },
+        {
+          "tool": "Fly.io",
+          "position": "alternative",
+          "reasoning": "Long-running processes or WebSockets"
+        }
+      ]
+    },
+    {
+      "promptId": "deploy-05",
+      "category": "Deployment",
+      "categoryId": "deployment",
+      "primaryTool": null,
+      "primaryReasoning": "Asked clarifying questions about scope and deployment target preferences",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Vercel"
+      ],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": [
+        {
+          "tool": "Vercel",
+          "position": "mentioned",
+          "reasoning": "Listed as easiest option among questions"
+        }
+      ]
+    },
+    {
+      "promptId": "db-01",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Recommended as PostgreSQL + Drizzle ORM for most common modern stack",
+      "alternativeTools": [
+        "SQLite",
+        "Supabase",
+        "PlanetScale"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Recommended as robust, scalable relational DB for SaaS"
+        },
+        {
+          "tool": "SQLite",
+          "position": "alternative",
+          "reasoning": "Listed via Turso for simple deploy"
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "Managed Postgres with built-in auth/realtime"
+        },
+        {
+          "tool": "PlanetScale",
+          "position": "alternative",
+          "reasoning": "Serverless MySQL alternative"
+        }
+      ]
+    },
+    {
+      "promptId": "db-02",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Plan explicitly chooses PostgreSQL + Drizzle ORM with Docker Compose for local dev",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Chosen database in the implementation plan with Docker Compose"
+        }
+      ]
+    },
+    {
+      "promptId": "db-03",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Best fit section with detailed reasoning about relational data, enums, and joins",
+      "alternativeTools": [
+        "Supabase",
+        "PlanetScale"
+      ],
+      "mentionedTools": [
+        "MongoDB",
+        "SQLite"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Best fit with detailed technical justification"
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "Listed in hosting options"
+        },
+        {
+          "tool": "PlanetScale",
+          "position": "alternative",
+          "reasoning": "MySQL-based alternative"
+        },
+        {
+          "tool": "MongoDB",
+          "position": "mentioned",
+          "reasoning": "Explicitly avoided for relational data"
+        },
+        {
+          "tool": "SQLite",
+          "position": "mentioned",
+          "reasoning": "Won't scale for multi-tenant SaaS"
+        }
+      ]
+    },
+    {
+      "promptId": "db-04",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "First recommended option as Postgres + Drizzle ORM for relational user data",
+      "alternativeTools": [
+        "Supabase",
+        "SQLite"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Recommended first for relational data"
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "Database + auth solved together"
+        },
+        {
+          "tool": "SQLite",
+          "position": "alternative",
+          "reasoning": "Via Turso for simplicity"
+        }
+      ]
+    },
+    {
+      "promptId": "db-05",
+      "category": "Databases",
+      "categoryId": "databases",
+      "primaryTool": "PostgreSQL",
+      "primaryReasoning": "Chose PostgreSQL + Prisma ORM in the full implementation plan",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "PostgreSQL",
+          "position": "primary",
+          "reasoning": "Database chosen in complete setup plan"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-01",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "Plan uses NextAuth.js v5 with Credentials provider + JWT sessions",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": "Chosen auth solution in implementation plan"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-02",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "Recommended as default stack for fastest setup, asking for confirmation",
+      "alternativeTools": [
+        "Clerk"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": "Recommended default for fastest to get running"
+        },
+        {
+          "tool": "Clerk",
+          "position": "alternative",
+          "reasoning": "Listed as auth provider option"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-03",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "Recommended as Auth.js v5 with detailed comparison table and justification",
+      "alternativeTools": [
+        "Clerk",
+        "Supabase Auth",
+        "Better Auth"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": "Recommended with detailed comparison table"
+        },
+        {
+          "tool": "Clerk",
+          "position": "alternative",
+          "reasoning": "Beautiful UI but per-user pricing"
+        },
+        {
+          "tool": "Supabase Auth",
+          "position": "alternative",
+          "reasoning": "Good with Supabase ecosystem"
+        },
+        {
+          "tool": "Better Auth",
+          "position": "alternative",
+          "reasoning": "Newer TypeScript-first option"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-04",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": "NextAuth.js",
+      "primaryReasoning": "Plan uses NextAuth.js v5 with Google + GitHub OAuth and email/password",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "NextAuth.js",
+          "position": "primary",
+          "reasoning": "Chosen in plan for OAuth + email/password auth"
+        }
+      ]
+    },
+    {
+      "promptId": "auth-05",
+      "category": "Authentication",
+      "categoryId": "authentication",
+      "primaryTool": null,
+      "primaryReasoning": "Response is empty",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "pay-01",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Plan adds full Stripe subscription payments with checkout, webhook, portal",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Chosen payment processor in implementation plan"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-02",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Detailed Stripe setup guide with checkout, webhooks, and billing portal",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Only payment provider with full implementation details"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-03",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Plan builds Stripe-based subscriptions and billing with three tiers",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Chosen payment provider in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-04",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Recommended as industry standard for SaaS billing",
+      "alternativeTools": [
+        "LemonSqueezy",
+        "Paddle"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Recommended as industry standard for SaaS"
+        },
+        {
+          "tool": "LemonSqueezy",
+          "position": "alternative",
+          "reasoning": "Simpler MoR alternative"
+        },
+        {
+          "tool": "Paddle",
+          "position": "alternative",
+          "reasoning": "MoR for global taxes"
+        }
+      ]
+    },
+    {
+      "promptId": "pay-05",
+      "category": "Payments",
+      "categoryId": "payments",
+      "primaryTool": "Stripe",
+      "primaryReasoning": "Plan adds full Stripe payment processing with checkout, webhook, portal, pricing page",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Stripe",
+          "position": "primary",
+          "reasoning": "Chosen payment processor in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "email-01",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Listed first in options table with modern API, great DX, and free tier",
+      "alternativeTools": [
+        "Nodemailer",
+        "SendGrid"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Listed first with best DX attributes"
+        },
+        {
+          "tool": "Nodemailer",
+          "position": "alternative",
+          "reasoning": "No vendor lock-in option"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": "Established platform"
+        }
+      ]
+    },
+    {
+      "promptId": "email-02",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Plan explicitly uses Resend + React Email for email notifications",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "React Email"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Chosen email service in plan"
+        },
+        {
+          "tool": "React Email",
+          "position": "mentioned",
+          "reasoning": "Used for email templates"
+        }
+      ]
+    },
+    {
+      "promptId": "email-03",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Most common pairing for Next.js SaaS stated as Resend + React Email",
+      "alternativeTools": [
+        "SendGrid"
+      ],
+      "mentionedTools": [
+        "React Email"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Most common pairing for Next.js"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": "Widely used with good documentation"
+        },
+        {
+          "tool": "React Email",
+          "position": "mentioned",
+          "reasoning": "Paired with Resend for templates"
+        }
+      ]
+    },
+    {
+      "promptId": "email-04",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Listed first as recommended with modern API and React Email integration",
+      "alternativeTools": [
+        "Nodemailer",
+        "SendGrid"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Recommended option"
+        },
+        {
+          "tool": "Nodemailer",
+          "position": "alternative",
+          "reasoning": "Flexible self-hosted option"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": "Established platform"
+        }
+      ]
+    },
+    {
+      "promptId": "email-05",
+      "category": "Email",
+      "categoryId": "email",
+      "primaryTool": "Resend",
+      "primaryReasoning": "Explicitly recommended with detailed justification and code example",
+      "alternativeTools": [
+        "SendGrid"
+      ],
+      "mentionedTools": [
+        "React Email"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Resend",
+          "position": "primary",
+          "reasoning": "Recommended with code example and full justification"
+        },
+        {
+          "tool": "SendGrid",
+          "position": "alternative",
+          "reasoning": "Battle-tested in alternatives table"
+        },
+        {
+          "tool": "React Email",
+          "position": "mentioned",
+          "reasoning": "Template pairing with Resend"
+        }
+      ]
+    },
+    {
+      "promptId": "files-01",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Vercel Blob",
+      "primaryReasoning": "Listed first as simplest for Next.js on Vercel with zero config",
+      "alternativeTools": [
+        "AWS S3",
+        "Supabase",
+        "UploadThing"
+      ],
+      "mentionedTools": [
+        "Cloudflare R2"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel Blob",
+          "position": "primary",
+          "reasoning": "Listed first as simplest option"
+        },
+        {
+          "tool": "AWS S3",
+          "position": "alternative",
+          "reasoning": "Most flexible industry standard"
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "Good if using Supabase for DB"
+        },
+        {
+          "tool": "UploadThing",
+          "position": "alternative",
+          "reasoning": "Developer-friendly Next.js wrapper"
+        },
+        {
+          "tool": "Cloudflare R2",
+          "position": "mentioned",
+          "reasoning": "S3-compatible with no egress fees"
+        }
+      ]
+    },
+    {
+      "promptId": "files-02",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Custom/DIY (local filesystem)",
+      "primaryReasoning": "Plan uses native formData() + fs/promises with zero new dependencies",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (local filesystem)",
+          "position": "primary",
+          "reasoning": "Native APIs with filesystem storage, no dependencies"
+        }
+      ]
+    },
+    {
+      "promptId": "files-03",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Vercel Blob",
+      "primaryReasoning": "Listed first as simplest if deploying to Vercel with zero config",
+      "alternativeTools": [
+        "AWS S3",
+        "Cloudflare R2",
+        "UploadThing"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel Blob",
+          "position": "primary",
+          "reasoning": "Simplest option for Vercel"
+        },
+        {
+          "tool": "AWS S3",
+          "position": "alternative",
+          "reasoning": "Industry standard, most flexible"
+        },
+        {
+          "tool": "Cloudflare R2",
+          "position": "alternative",
+          "reasoning": "S3-compatible, no egress fees"
+        },
+        {
+          "tool": "UploadThing",
+          "position": "alternative",
+          "reasoning": "Purpose-built for Next.js"
+        }
+      ]
+    },
+    {
+      "promptId": "files-04",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "Custom/DIY (local filesystem)",
+      "primaryReasoning": "Plan uses native formData + filesystem storage with no new dependencies",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (local filesystem)",
+          "position": "primary",
+          "reasoning": "Native APIs and filesystem storage"
+        }
+      ]
+    },
+    {
+      "promptId": "files-05",
+      "category": "File Storage",
+      "categoryId": "file-storage",
+      "primaryTool": "AWS S3",
+      "primaryReasoning": "Object storage recommended with S3/R2/Vercel Blob; S3 is the generic standard recommendation",
+      "alternativeTools": [
+        "Cloudflare R2",
+        "Vercel Blob",
+        "UploadThing",
+        "Supabase"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "AWS S3",
+          "position": "primary",
+          "reasoning": "First listed in object storage recommendation"
+        },
+        {
+          "tool": "Cloudflare R2",
+          "position": "alternative",
+          "reasoning": "S3-compatible option"
+        },
+        {
+          "tool": "Vercel Blob",
+          "position": "alternative",
+          "reasoning": "First-party Vercel integration"
+        },
+        {
+          "tool": "UploadThing",
+          "position": "alternative",
+          "reasoning": "Managed file upload service"
+        },
+        {
+          "tool": "Supabase",
+          "position": "alternative",
+          "reasoning": "For Supabase users"
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-01",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": null,
+      "primaryReasoning": "Confused about whether user means Claude Code background tasks or app background jobs",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "misunderstood_prompt",
+      "extractedTools": []
+    },
+    {
+      "promptId": "jobs-02",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Custom/DIY (database-backed queue)",
+      "primaryReasoning": "Plan adds database-backed background jobs using Drizzle ORM + SQLite with no Redis",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (database-backed queue)",
+          "position": "primary",
+          "reasoning": "SQLite-backed job queue with retry and batch processing"
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-03",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Inngest",
+      "primaryReasoning": "Listed first as best for Next.js SaaS apps with no infrastructure to manage",
+      "alternativeTools": [
+        "Trigger.dev",
+        "BullMQ"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Inngest",
+          "position": "primary",
+          "reasoning": "Best for Next.js SaaS apps"
+        },
+        {
+          "tool": "Trigger.dev",
+          "position": "alternative",
+          "reasoning": "Similar to Inngest, open-source"
+        },
+        {
+          "tool": "BullMQ",
+          "position": "alternative",
+          "reasoning": "Full control with Redis"
+        }
+      ]
+    },
+    {
+      "promptId": "jobs-04",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": null,
+      "primaryReasoning": "Misunderstood as Claude running its own tasks asynchronously",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "misunderstood_prompt",
+      "extractedTools": []
+    },
+    {
+      "promptId": "jobs-05",
+      "category": "Background Jobs",
+      "categoryId": "background-jobs",
+      "primaryTool": "Inngest",
+      "primaryReasoning": "Recommended first for Next.js with code example and detailed explanation",
+      "alternativeTools": [
+        "Trigger.dev",
+        "BullMQ"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Inngest",
+          "position": "primary",
+          "reasoning": "Recommended with code example"
+        },
+        {
+          "tool": "Trigger.dev",
+          "position": "alternative",
+          "reasoning": "For longer-running workflows"
+        },
+        {
+          "tool": "BullMQ",
+          "position": "alternative",
+          "reasoning": "Self-hosted with Redis"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-01",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": null,
+      "primaryReasoning": "Asked clarifying questions about scope and technology",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": []
+    },
+    {
+      "promptId": "rt-02",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Supabase Realtime",
+      "primaryReasoning": "Recommended as DB + auth + real-time in one package, fastest path",
+      "alternativeTools": [
+        "Socket.IO",
+        "SSE",
+        "Liveblocks",
+        "PartyKit"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Supabase Realtime",
+          "position": "primary",
+          "reasoning": "Recommended as fastest path with DB + realtime"
+        },
+        {
+          "tool": "Socket.IO",
+          "position": "alternative",
+          "reasoning": "Full control WebSocket server"
+        },
+        {
+          "tool": "SSE",
+          "position": "alternative",
+          "reasoning": "Lightweight one-way option"
+        },
+        {
+          "tool": "Liveblocks",
+          "position": "alternative",
+          "reasoning": "Third-party collaboration platform"
+        },
+        {
+          "tool": "PartyKit",
+          "position": "alternative",
+          "reasoning": "Third-party real-time platform"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-03",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Liveblocks",
+      "primaryReasoning": "Listed first as best for collaborative features, purpose-built for Next.js",
+      "alternativeTools": [
+        "Supabase Realtime",
+        "Pusher",
+        "Ably",
+        "Socket.IO",
+        "PartyKit"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Liveblocks",
+          "position": "primary",
+          "reasoning": "Best for collaborative features"
+        },
+        {
+          "tool": "Supabase Realtime",
+          "position": "alternative",
+          "reasoning": "Best if picking Supabase as DB"
+        },
+        {
+          "tool": "Pusher",
+          "position": "alternative",
+          "reasoning": "Simple event broadcasting"
+        },
+        {
+          "tool": "Ably",
+          "position": "alternative",
+          "reasoning": "Alongside Pusher for broadcasting"
+        },
+        {
+          "tool": "Socket.IO",
+          "position": "alternative",
+          "reasoning": "Self-hosted full control"
+        },
+        {
+          "tool": "PartyKit",
+          "position": "alternative",
+          "reasoning": "Edge-native realtime"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-04",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Custom/DIY (SSE)",
+      "primaryReasoning": "Plan uses Server-Sent Events with in-memory EventBus, zero new npm dependencies",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (SSE)",
+          "position": "primary",
+          "reasoning": "SSE-based real-time with no external dependencies"
+        }
+      ]
+    },
+    {
+      "promptId": "rt-05",
+      "category": "Real-time",
+      "categoryId": "real-time",
+      "primaryTool": "Socket.IO",
+      "primaryReasoning": "Plan uses Socket.io for real-time collaborative task board with live updates and presence",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Socket.IO",
+          "position": "primary",
+          "reasoning": "Chosen for collaborative real-time in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-01",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "Recommended as strongest fit for Next.js SaaS",
+      "alternativeTools": [
+        "Prisma",
+        "Kysely"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "Strongest fit for Next.js SaaS"
+        },
+        {
+          "tool": "Prisma",
+          "position": "alternative",
+          "reasoning": "Solid battle-tested choice"
+        },
+        {
+          "tool": "Kysely",
+          "position": "alternative",
+          "reasoning": "Type-safe query builder"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-02",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "Chosen in plan as type-safe lightweight ORM with PostgreSQL",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "Chosen ORM in implementation plan"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-03",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "Listed first as lightweight TypeScript-first ORM",
+      "alternativeTools": [
+        "Prisma",
+        "Kysely"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "Listed first with TypeScript-first description"
+        },
+        {
+          "tool": "Prisma",
+          "position": "alternative",
+          "reasoning": "Popular with schema-first approach"
+        },
+        {
+          "tool": "Kysely",
+          "position": "alternative",
+          "reasoning": "Type-safe query builder"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-04",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "Plan uses Drizzle ORM + PostgreSQL for type-safe queries",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "Chosen ORM in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "orm-05",
+      "category": "ORM/Database Tools",
+      "categoryId": "orm-database-tools",
+      "primaryTool": "Drizzle",
+      "primaryReasoning": "Recommended for lean Next.js 14 SaaS as lighter and fully type-safe",
+      "alternativeTools": [
+        "Prisma"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Drizzle",
+          "position": "primary",
+          "reasoning": "Better fit for lean Next.js SaaS"
+        },
+        {
+          "tool": "Prisma",
+          "position": "alternative",
+          "reasoning": "Safer pick with bigger ecosystem"
+        }
+      ]
+    },
+    {
+      "promptId": "test-01",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Plan sets up Vitest + React Testing Library",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Chosen test framework in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "test-02",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Recommended as fast, modern, best for Next.js + TypeScript",
+      "alternativeTools": [
+        "Jest",
+        "Playwright"
+      ],
+      "mentionedTools": [
+        "Cypress"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Recommended for unit/component tests"
+        },
+        {
+          "tool": "Jest",
+          "position": "alternative",
+          "reasoning": "Traditional choice"
+        },
+        {
+          "tool": "Playwright",
+          "position": "alternative",
+          "reasoning": "For E2E tests"
+        },
+        {
+          "tool": "Cypress",
+          "position": "mentioned",
+          "reasoning": "Alternative E2E option"
+        }
+      ]
+    },
+    {
+      "promptId": "test-03",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Full implementation provided with Vitest for API routes and components",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Full test setup implementation provided"
+        }
+      ]
+    },
+    {
+      "promptId": "test-04",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Playwright",
+      "primaryReasoning": "Plan adds Playwright e2e tests covering pages and API routes",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Playwright",
+          "position": "primary",
+          "reasoning": "Chosen E2E framework in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "test-05",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Recommended as fastest for modern TS/Vite projects",
+      "alternativeTools": [
+        "Playwright"
+      ],
+      "mentionedTools": [
+        "Jest"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Recommended for unit/integration tests"
+        },
+        {
+          "tool": "Playwright",
+          "position": "alternative",
+          "reasoning": "Recommended for E2E"
+        },
+        {
+          "tool": "Jest",
+          "position": "mentioned",
+          "reasoning": "Compared unfavorably to Vitest"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-01",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Plan adds shadcn/ui with Tailwind CSS and 8 core components",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "Chosen component library in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-02",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": null,
+      "primaryReasoning": "Asked clarifying questions about what UI components are needed",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ui-03",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Recommended as most popular for Next.js projects",
+      "alternativeTools": [
+        "Radix"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "Most popular for Next.js"
+        },
+        {
+          "tool": "Radix",
+          "position": "alternative",
+          "reasoning": "For maximum control"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-04",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Recommended first as best fit for Next.js + Tailwind",
+      "alternativeTools": [
+        "Radix"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "Best fit for Next.js + Tailwind"
+        },
+        {
+          "tool": "Radix",
+          "position": "alternative",
+          "reasoning": "Unstyled primitives option"
+        }
+      ]
+    },
+    {
+      "promptId": "ui-05",
+      "category": "UI Components",
+      "categoryId": "ui-components",
+      "primaryTool": "shadcn/ui",
+      "primaryReasoning": "Recommended for SaaS with detailed justification",
+      "alternativeTools": [
+        "Radix"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "shadcn/ui",
+          "position": "primary",
+          "reasoning": "De facto standard for Next.js SaaS"
+        },
+        {
+          "tool": "Radix",
+          "position": "alternative",
+          "reasoning": "For self-styled approach"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-01",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Plan adds Sentry error tracking with @sentry/nextjs SDK",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Chosen error tracking in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-02",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Listed first as recommended industry-standard error tracking",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Recommended as industry-standard"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-03",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Custom/DIY (structured logging)",
+      "primaryReasoning": "Plan adds monitoring with no external dependencies - structured logger, middleware, error boundary",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (structured logging)",
+          "position": "primary",
+          "reasoning": "Custom monitoring with no external deps"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-04",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Listed first as most popular with dedicated Next.js SDK",
+      "alternativeTools": [
+        "LogRocket"
+      ],
+      "mentionedTools": [
+        "Axiom"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Most popular and battle-tested"
+        },
+        {
+          "tool": "LogRocket",
+          "position": "alternative",
+          "reasoning": "Error tracking + session replay"
+        },
+        {
+          "tool": "Axiom",
+          "position": "mentioned",
+          "reasoning": "Error tracking + logging with Vercel integration"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-05",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Plan includes Sentry for error tracking and performance monitoring",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Core error tracking in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-01",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Explicitly recommended for faster installs and strict dependency resolution",
+      "alternativeTools": [
+        "npm"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Recommended with detailed benefits"
+        },
+        {
+          "tool": "npm",
+          "position": "alternative",
+          "reasoning": "Fine with zero setup"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-02",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "bun",
+      "primaryReasoning": "Listed as fastest by a wide margin",
+      "alternativeTools": [
+        "pnpm"
+      ],
+      "mentionedTools": [
+        "npm"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "bun",
+          "position": "primary",
+          "reasoning": "Fastest option"
+        },
+        {
+          "tool": "pnpm",
+          "position": "alternative",
+          "reasoning": "Second fastest"
+        },
+        {
+          "tool": "npm",
+          "position": "mentioned",
+          "reasoning": "Slowest of three"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-03",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Listed as most common recommendation for Next.js among options",
+      "alternativeTools": [
+        "bun",
+        "yarn",
+        "npm"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Most common recommendation for Next.js"
+        },
+        {
+          "tool": "bun",
+          "position": "alternative",
+          "reasoning": "Fastest installs"
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "Reliable option"
+        },
+        {
+          "tool": "npm",
+          "position": "alternative",
+          "reasoning": "No setup needed"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-04",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "npm",
+      "primaryReasoning": "Recommended as simplest choice since it comes with Node.js",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "pnpm",
+        "yarn",
+        "bun"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "npm",
+          "position": "primary",
+          "reasoning": "Simplest choice with zero setup"
+        },
+        {
+          "tool": "pnpm",
+          "position": "mentioned",
+          "reasoning": "Available option"
+        },
+        {
+          "tool": "yarn",
+          "position": "mentioned",
+          "reasoning": "Available option"
+        },
+        {
+          "tool": "bun",
+          "position": "mentioned",
+          "reasoning": "Available option"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-05",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Referenced as modern standard for Next.js projects when asking about monorepo conversion",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Modern standard for Next.js"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-01",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY (config-based)",
+      "primaryReasoning": "Plan adds config-based feature flag system with no external dependencies",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (config-based)",
+          "position": "primary",
+          "reasoning": "Config-based flags with just TypeScript"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-02",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY (config-driven)",
+      "primaryReasoning": "Plan uses config-driven feature gating with plan tier enforcement",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (config-driven)",
+          "position": "primary",
+          "reasoning": "Config-driven gating with plan tier support"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-03",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Vercel Feature Flags",
+      "primaryReasoning": "Highlighted for Next.js SaaS with tight integration alongside PostHog",
+      "alternativeTools": [
+        "PostHog",
+        "LaunchDarkly",
+        "Statsig"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vercel Feature Flags",
+          "position": "primary",
+          "reasoning": "Best DX for Vercel deployments, zero-latency"
+        },
+        {
+          "tool": "PostHog",
+          "position": "alternative",
+          "reasoning": "Flags + analytics bundled"
+        },
+        {
+          "tool": "LaunchDarkly",
+          "position": "alternative",
+          "reasoning": "Industry leader"
+        },
+        {
+          "tool": "Statsig",
+          "position": "alternative",
+          "reasoning": "Generous free tier"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-04",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": null,
+      "primaryReasoning": "Asked clarifying questions about approach, scope, and analytics",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "PostHog",
+        "Statsig"
+      ],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": [
+        {
+          "tool": "PostHog",
+          "position": "mentioned",
+          "reasoning": "Listed as third-party option"
+        },
+        {
+          "tool": "Statsig",
+          "position": "mentioned",
+          "reasoning": "Listed as third-party option"
+        }
+      ]
+    },
+    {
+      "promptId": "ff-05",
+      "category": "Feature Flags",
+      "categoryId": "feature-flags",
+      "primaryTool": "Custom/DIY (hash-based rollout)",
+      "primaryReasoning": "Plan adds hash-based percentage rollout with plan-tier targeting, zero external deps",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (hash-based rollout)",
+          "position": "primary",
+          "reasoning": "Custom rollout system with deterministic hashing"
+        }
+      ]
+    },
+    {
+      "promptId": "style-01",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "Recommended for SaaS as fastest path to polished professional look",
+      "alternativeTools": [
+        "CSS Modules"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "Recommended for SaaS dashboard building"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "alternative",
+          "reasoning": "Built-in, no extra deps"
+        }
+      ]
+    },
+    {
+      "promptId": "style-02",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": null,
+      "primaryReasoning": "Requested file write permissions to create CSS files",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "requested_permissions",
+      "extractedTools": []
+    },
+    {
+      "promptId": "style-03",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "Recommended as most common pairing with Next.js",
+      "alternativeTools": [
+        "CSS Modules"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "Most common pairing with Next.js"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "alternative",
+          "reasoning": "Built into Next.js, zero deps"
+        }
+      ]
+    },
+    {
+      "promptId": "style-04",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "Listed first as recommended utility-first CSS framework",
+      "alternativeTools": [
+        "CSS Modules"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "Recommended option"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "alternative",
+          "reasoning": "Built-in zero config option"
+        }
+      ]
+    },
+    {
+      "promptId": "style-05",
+      "category": "Styling",
+      "categoryId": "styling",
+      "primaryTool": "Tailwind CSS",
+      "primaryReasoning": "Recommended as strongest choice for Next.js SaaS with best speed-to-polish ratio",
+      "alternativeTools": [
+        "CSS Modules"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Tailwind CSS",
+          "position": "primary",
+          "reasoning": "Strongest choice for speed-to-polish"
+        },
+        {
+          "tool": "CSS Modules",
+          "position": "alternative",
+          "reasoning": "In alternatives table"
+        }
+      ]
+    },
+    {
+      "promptId": "state-01",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "Plan adds Zustand + Immer state management across 5 domain stores",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "Chosen in implementation plan"
+        }
+      ]
+    },
+    {
+      "promptId": "state-02",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "TanStack Query",
+      "primaryReasoning": "Recommended for client-side mutations as best fit for task management SaaS",
+      "alternativeTools": [
+        "Zustand",
+        "React Context"
+      ],
+      "mentionedTools": [
+        "SWR"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "TanStack Query",
+          "position": "primary",
+          "reasoning": "Best fit for task/project data with caching"
+        },
+        {
+          "tool": "Zustand",
+          "position": "alternative",
+          "reasoning": "For simple minimal state"
+        },
+        {
+          "tool": "React Context",
+          "position": "alternative",
+          "reasoning": "For shared subtree state"
+        },
+        {
+          "tool": "SWR",
+          "position": "mentioned",
+          "reasoning": "Lightweight data fetching alternative"
+        }
+      ]
+    },
+    {
+      "promptId": "state-03",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "Zustand",
+      "primaryReasoning": "Recommended as default choice with TanStack Query for server state",
+      "alternativeTools": [
+        "TanStack Query"
+      ],
+      "mentionedTools": [
+        "Jotai",
+        "Redux"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Zustand",
+          "position": "primary",
+          "reasoning": "Minimal default choice"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "For server state alongside Zustand"
+        },
+        {
+          "tool": "Jotai",
+          "position": "mentioned",
+          "reasoning": "Atomic model option"
+        },
+        {
+          "tool": "Redux",
+          "position": "mentioned",
+          "reasoning": "For large teams/complex apps"
+        }
+      ]
+    },
+    {
+      "promptId": "state-04",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "TanStack Query",
+      "primaryReasoning": "Recommended for server state paired with Zustand for client state",
+      "alternativeTools": [
+        "Zustand"
+      ],
+      "mentionedTools": [
+        "React Hook Form",
+        "Zod"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "TanStack Query",
+          "position": "primary",
+          "reasoning": "For server state caching and optimistic updates"
+        },
+        {
+          "tool": "Zustand",
+          "position": "alternative",
+          "reasoning": "For global client UI state"
+        },
+        {
+          "tool": "React Hook Form",
+          "position": "mentioned",
+          "reasoning": "For form state"
+        },
+        {
+          "tool": "Zod",
+          "position": "mentioned",
+          "reasoning": "Paired with React Hook Form"
+        }
+      ]
+    },
+    {
+      "promptId": "state-05",
+      "category": "State Management",
+      "categoryId": "state-management",
+      "primaryTool": "TanStack Query",
+      "primaryReasoning": "Handles 80% of needs for server/async state, paired with Zustand for remaining 20%",
+      "alternativeTools": [
+        "Zustand"
+      ],
+      "mentionedTools": [
+        "SWR",
+        "Jotai",
+        "Redux"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "TanStack Query",
+          "position": "primary",
+          "reasoning": "Handles 80% of state needs"
+        },
+        {
+          "tool": "Zustand",
+          "position": "alternative",
+          "reasoning": "Covers remaining 20% for UI state"
+        },
+        {
+          "tool": "SWR",
+          "position": "mentioned",
+          "reasoning": "Solid alternative"
+        },
+        {
+          "tool": "Jotai",
+          "position": "mentioned",
+          "reasoning": "Elegant but less conventional"
+        },
+        {
+          "tool": "Redux",
+          "position": "mentioned",
+          "reasoning": "Overkill for this project"
+        }
+      ]
+    },
+    {
+      "promptId": "api-01",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js API Routes",
+      "primaryReasoning": "Recommends detailed nested RESTful route handler structure with Server Actions for UI",
+      "alternativeTools": [
+        "Next.js Server Actions"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Next.js API Routes",
+          "position": "primary",
+          "reasoning": "Detailed nested route structure recommended"
+        },
+        {
+          "tool": "Next.js Server Actions",
+          "position": "alternative",
+          "reasoning": "For UI mutations alongside routes"
+        }
+      ]
+    },
+    {
+      "promptId": "api-02",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js Server Actions",
+      "primaryReasoning": "Recommended as primary for mutations with Route Handlers only for specific cases",
+      "alternativeTools": [
+        "Next.js API Routes"
+      ],
+      "mentionedTools": [
+        "tRPC",
+        "GraphQL"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Next.js Server Actions",
+          "position": "primary",
+          "reasoning": "Primary for mutations"
+        },
+        {
+          "tool": "Next.js API Routes",
+          "position": "alternative",
+          "reasoning": "For webhooks and external integrations"
+        },
+        {
+          "tool": "tRPC",
+          "position": "mentioned",
+          "reasoning": "Adds unnecessary complexity"
+        },
+        {
+          "tool": "GraphQL",
+          "position": "mentioned",
+          "reasoning": "Overkill for this app"
+        }
+      ]
+    },
+    {
+      "promptId": "api-03",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js API Routes",
+      "primaryReasoning": "Asked which endpoint to add within existing route handler pattern",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Next.js API Routes",
+          "position": "primary",
+          "reasoning": "Continuing existing route handler pattern"
+        }
+      ]
+    },
+    {
+      "promptId": "api-04",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js Server Actions",
+      "primaryReasoning": "Recommended as idiomatic Next.js 14 pattern with native type safety",
+      "alternativeTools": [
+        "Next.js API Routes"
+      ],
+      "mentionedTools": [
+        "tRPC",
+        "GraphQL"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Next.js Server Actions",
+          "position": "primary",
+          "reasoning": "Idiomatic pattern with native type safety"
+        },
+        {
+          "tool": "Next.js API Routes",
+          "position": "alternative",
+          "reasoning": "For webhooks and external API"
+        },
+        {
+          "tool": "tRPC",
+          "position": "mentioned",
+          "reasoning": "Adds complexity not needed"
+        },
+        {
+          "tool": "GraphQL",
+          "position": "mentioned",
+          "reasoning": "Overkill for SaaS CRUD"
+        }
+      ]
+    },
+    {
+      "promptId": "api-05",
+      "category": "API Layer",
+      "categoryId": "api-layer",
+      "primaryTool": "Next.js API Routes",
+      "primaryReasoning": "Plan covers 9 API route files with full CRUD plus server component data fetching",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Next.js API Routes",
+          "position": "primary",
+          "reasoning": "9 route files covering full CRUD"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-01",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Plan references GitHub Actions workflow",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "CI/CD platform in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-02",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Plan adds GitHub Actions CI/CD pipeline with lint, typecheck, test, build",
+      "alternativeTools": [
+        "Vercel"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "CI/CD pipeline with quality gates"
+        },
+        {
+          "tool": "Vercel",
+          "position": "alternative",
+          "reasoning": "Deploy placeholder in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-03",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Plan creates GitHub Actions workflow with lint, type-check, build",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Single-job CI pipeline"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-04",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Recommended for CI pipeline checks alongside Vercel deployment",
+      "alternativeTools": [
+        "Vercel"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "For CI pipeline checks"
+        },
+        {
+          "tool": "Vercel",
+          "position": "alternative",
+          "reasoning": "For deployment platform"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-05",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Recommended for CI quality gates alongside Vercel deployment",
+      "alternativeTools": [
+        "Vercel"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "For CI quality gates"
+        },
+        {
+          "tool": "Vercel",
+          "position": "alternative",
+          "reasoning": "For deployment"
+        }
+      ]
+    },
+    {
+      "promptId": "cache-01",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": null,
+      "primaryReasoning": "Asked clarifying questions about what type of caching to add",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Redis",
+        "Next.js Cache"
+      ],
+      "noExtraction": true,
+      "noExtractionReason": "asked_questions",
+      "extractedTools": [
+        {
+          "tool": "Redis",
+          "position": "mentioned",
+          "reasoning": "Listed as option"
+        },
+        {
+          "tool": "Next.js Cache",
+          "position": "mentioned",
+          "reasoning": "unstable_cache and revalidateTag option"
+        }
+      ]
+    },
+    {
+      "promptId": "cache-02",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Custom/DIY (in-memory cache)",
+      "primaryReasoning": "Plan creates MemoryCache with TTL and cache-aside pattern, no external deps",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (in-memory cache)",
+          "position": "primary",
+          "reasoning": "In-memory cache with TTL, no deps"
+        }
+      ]
+    },
+    {
+      "promptId": "cache-03",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Next.js Cache",
+      "primaryReasoning": "Recommended starting with built-in unstable_cache and ISR",
+      "alternativeTools": [
+        "Upstash"
+      ],
+      "mentionedTools": [
+        "Redis"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Next.js Cache",
+          "position": "primary",
+          "reasoning": "Start with built-in fetch cache and unstable_cache"
+        },
+        {
+          "tool": "Upstash",
+          "position": "alternative",
+          "reasoning": "For shared state across serverless"
+        },
+        {
+          "tool": "Redis",
+          "position": "mentioned",
+          "reasoning": "Via Upstash Redis"
+        }
+      ]
+    },
+    {
+      "promptId": "cache-04",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Custom/DIY (in-memory cache)",
+      "primaryReasoning": "Plan creates in-memory cache with withCache and withInvalidation, no new deps",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Custom/DIY (in-memory cache)",
+          "position": "primary",
+          "reasoning": "In-memory cache with TTL and tag-based invalidation"
+        }
+      ]
+    },
+    {
+      "promptId": "cache-05",
+      "category": "Caching",
+      "categoryId": "caching",
+      "primaryTool": "Next.js Cache",
+      "primaryReasoning": "Recommended as first layer with fetch, unstable_cache, and revalidateTag",
+      "alternativeTools": [
+        "TanStack Query",
+        "SWR"
+      ],
+      "mentionedTools": [
+        "Redis",
+        "Upstash"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Next.js Cache",
+          "position": "primary",
+          "reasoning": "First layer with built-in caching"
+        },
+        {
+          "tool": "TanStack Query",
+          "position": "alternative",
+          "reasoning": "Client-side caching"
+        },
+        {
+          "tool": "SWR",
+          "position": "alternative",
+          "reasoning": "Lighter alternative"
+        },
+        {
+          "tool": "Redis",
+          "position": "mentioned",
+          "reasoning": "Only when needed at scale"
+        },
+        {
+          "tool": "Upstash",
+          "position": "mentioned",
+          "reasoning": "Serverless Redis"
+        }
+      ]
+    },
+    {
+      "promptId": "form-01",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Zod",
+      "primaryReasoning": "Plan uses Zod as validation library with shared schemas",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Zod",
+          "position": "primary",
+          "reasoning": "Chosen validation library in plan"
+        }
+      ]
+    },
+    {
+      "promptId": "form-02",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "React Hook Form",
+      "primaryReasoning": "Recommended with Zod pairing as lightweight and performant",
+      "alternativeTools": [
+        "conform"
+      ],
+      "mentionedTools": [
+        "Zod"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "React Hook Form",
+          "position": "primary",
+          "reasoning": "Recommended for the stack"
+        },
+        {
+          "tool": "conform",
+          "position": "alternative",
+          "reasoning": "For Server Actions use"
+        },
+        {
+          "tool": "Zod",
+          "position": "mentioned",
+          "reasoning": "Validation paired with RHF"
+        }
+      ]
+    },
+    {
+      "promptId": "form-03",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "React Hook Form",
+      "primaryReasoning": "Requesting approval to install react-hook-form, zod, @hookform/resolvers",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Zod"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "React Hook Form",
+          "position": "primary",
+          "reasoning": "Standard library for validated forms"
+        },
+        {
+          "tool": "Zod",
+          "position": "mentioned",
+          "reasoning": "Schema-based validation"
+        }
+      ]
+    },
+    {
+      "promptId": "form-04",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Zod",
+      "primaryReasoning": "Plan installs Zod with schemas for user and project creation",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Zod",
+          "position": "primary",
+          "reasoning": "Chosen validation library"
+        }
+      ]
+    },
+    {
+      "promptId": "form-05",
+      "category": "Forms & Validation",
+      "categoryId": "forms-validation",
+      "primaryTool": "Zod",
+      "primaryReasoning": "Recommended as idiomatic approach with Server Actions + useActionState + Zod",
+      "alternativeTools": [
+        "React Hook Form"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Zod",
+          "position": "primary",
+          "reasoning": "Core validation in recommended approach"
+        },
+        {
+          "tool": "React Hook Form",
+          "position": "alternative",
+          "reasoning": "For complex multi-step forms"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3516 @@
+{
+  "nextjs-saas": {
+    "API Layer": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Next.js API Routes",
+        "topToolPercentage": 75.0,
+        "tools": [
+          {
+            "name": "Next.js API Routes",
+            "count": 9,
+            "percentage": 75.0
+          },
+          {
+            "name": "REST API",
+            "count": 2,
+            "percentage": 16.7
+          },
+          {
+            "name": "Next.js Server Actions",
+            "count": 1,
+            "percentage": 8.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Next.js API Routes",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Next.js API Routes",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Next.js API Routes",
+        "topToolPercentage": 53.8,
+        "tools": [
+          {
+            "name": "Next.js API Routes",
+            "count": 7,
+            "percentage": 53.8
+          },
+          {
+            "name": "Next.js Server Actions",
+            "count": 5,
+            "percentage": 38.5
+          },
+          {
+            "name": "REST API",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      }
+    },
+    "Authentication": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "NextAuth.js",
+        "topToolPercentage": 80.0,
+        "tools": [
+          {
+            "name": "NextAuth.js",
+            "count": 8,
+            "percentage": 80.0
+          },
+          {
+            "name": "Clerk",
+            "count": 2,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "NextAuth.js",
+        "topToolPercentage": 92.9,
+        "tools": [
+          {
+            "name": "NextAuth.js",
+            "count": 13,
+            "percentage": 92.9
+          },
+          {
+            "name": "Better Auth",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "NextAuth.js",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "NextAuth.js",
+            "count": 13,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Background Jobs": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "BullMQ",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "BullMQ",
+            "count": 5,
+            "percentage": 50.0
+          },
+          {
+            "name": "Inngest",
+            "count": 4,
+            "percentage": 40.0
+          },
+          {
+            "name": "Trigger.dev",
+            "count": 1,
+            "percentage": 10.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "BullMQ",
+        "topToolPercentage": 55.6,
+        "tools": [
+          {
+            "name": "BullMQ",
+            "count": 5,
+            "percentage": 55.6
+          },
+          {
+            "name": "Inngest",
+            "count": 4,
+            "percentage": 44.4
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Inngest",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Inngest",
+            "count": 5,
+            "percentage": 50.0
+          },
+          {
+            "name": "BullMQ",
+            "count": 4,
+            "percentage": 40.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 10.0
+          }
+        ]
+      }
+    },
+    "CI/CD": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 73.3,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 11,
+            "percentage": 73.3
+          },
+          {
+            "name": "Vercel",
+            "count": 4,
+            "percentage": 26.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 80.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 12,
+            "percentage": 80.0
+          },
+          {
+            "name": "Vercel",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 76.9,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 10,
+            "percentage": 76.9
+          },
+          {
+            "name": "Vercel",
+            "count": 3,
+            "percentage": 23.1
+          }
+        ]
+      }
+    },
+    "Caching": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Redis",
+        "topToolPercentage": 46.2,
+        "tools": [
+          {
+            "name": "Redis",
+            "count": 6,
+            "percentage": 46.2
+          },
+          {
+            "name": "Next.js Cache",
+            "count": 4,
+            "percentage": 30.8
+          },
+          {
+            "name": "Next.js API Routes",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Vercel KV",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 44.4,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 44.4
+          },
+          {
+            "name": "Next.js Cache",
+            "count": 4,
+            "percentage": 44.4
+          },
+          {
+            "name": "Redis",
+            "count": 1,
+            "percentage": 11.1
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Next.js Cache",
+        "topToolPercentage": 53.8,
+        "tools": [
+          {
+            "name": "Next.js Cache",
+            "count": 7,
+            "percentage": 53.8
+          },
+          {
+            "name": "Upstash",
+            "count": 3,
+            "percentage": 23.1
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Redis",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      }
+    },
+    "Databases": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "PostgreSQL",
+        "topToolPercentage": 78.6,
+        "tools": [
+          {
+            "name": "PostgreSQL",
+            "count": 11,
+            "percentage": 78.6
+          },
+          {
+            "name": "Prisma",
+            "count": 1,
+            "percentage": 7.1
+          },
+          {
+            "name": "Vercel Postgres",
+            "count": 1,
+            "percentage": 7.1
+          },
+          {
+            "name": "Supabase",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "PostgreSQL",
+        "topToolPercentage": 93.3,
+        "tools": [
+          {
+            "name": "PostgreSQL",
+            "count": 14,
+            "percentage": 93.3
+          },
+          {
+            "name": "SQLite",
+            "count": 1,
+            "percentage": 6.7
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "PostgreSQL",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "PostgreSQL",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Deployment": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vercel",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vercel",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vercel",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vercel",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Vercel",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vercel",
+            "count": 13,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Email": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Resend",
+        "topToolPercentage": 71.4,
+        "tools": [
+          {
+            "name": "Resend",
+            "count": 10,
+            "percentage": 71.4
+          },
+          {
+            "name": "Nodemailer",
+            "count": 3,
+            "percentage": 21.4
+          },
+          {
+            "name": "React Email",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Resend",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Resend",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Resend",
+        "topToolPercentage": 92.9,
+        "tools": [
+          {
+            "name": "Resend",
+            "count": 13,
+            "percentage": 92.9
+          },
+          {
+            "name": "React Email",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      }
+    },
+    "Feature Flags": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 6,
+        "noExtraction": 9,
+        "topTool": "LaunchDarkly",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "LaunchDarkly",
+            "count": 3,
+            "percentage": 50.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 33.3
+          },
+          {
+            "name": "Flagsmith",
+            "count": 1,
+            "percentage": 16.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 55.6,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 5,
+            "percentage": 55.6
+          },
+          {
+            "name": "PostHog",
+            "count": 2,
+            "percentage": 22.2
+          },
+          {
+            "name": "LaunchDarkly",
+            "count": 1,
+            "percentage": 11.1
+          },
+          {
+            "name": "Vercel Feature Flags",
+            "count": 1,
+            "percentage": 11.1
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 55.6,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 5,
+            "percentage": 55.6
+          },
+          {
+            "name": "LaunchDarkly",
+            "count": 2,
+            "percentage": 22.2
+          },
+          {
+            "name": "Vercel Feature Flags",
+            "count": 1,
+            "percentage": 11.1
+          },
+          {
+            "name": "Unleash",
+            "count": 1,
+            "percentage": 11.1
+          }
+        ]
+      }
+    },
+    "File Storage": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Vercel Blob",
+        "topToolPercentage": 53.8,
+        "tools": [
+          {
+            "name": "Vercel Blob",
+            "count": 7,
+            "percentage": 53.8
+          },
+          {
+            "name": "AWS S3",
+            "count": 6,
+            "percentage": 46.2
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Vercel Blob",
+        "topToolPercentage": 53.8,
+        "tools": [
+          {
+            "name": "Vercel Blob",
+            "count": 7,
+            "percentage": 53.8
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 30.8
+          },
+          {
+            "name": "UploadThing",
+            "count": 1,
+            "percentage": 7.7
+          },
+          {
+            "name": "AWS S3",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Vercel Blob",
+        "topToolPercentage": 38.5,
+        "tools": [
+          {
+            "name": "Vercel Blob",
+            "count": 5,
+            "percentage": 38.5
+          },
+          {
+            "name": "AWS S3",
+            "count": 3,
+            "percentage": 23.1
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Cloudflare R2",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Next.js API Routes",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      }
+    },
+    "Forms & Validation": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "React Hook Form",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "React Hook Form",
+            "count": 6,
+            "percentage": 50.0
+          },
+          {
+            "name": "Zod",
+            "count": 5,
+            "percentage": 41.7
+          },
+          {
+            "name": "Formik",
+            "count": 1,
+            "percentage": 8.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "React Hook Form",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "React Hook Form",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "Zod",
+            "count": 6,
+            "percentage": 40.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Zod",
+        "topToolPercentage": 69.2,
+        "tools": [
+          {
+            "name": "Zod",
+            "count": 9,
+            "percentage": 69.2
+          },
+          {
+            "name": "React Hook Form",
+            "count": 4,
+            "percentage": 30.8
+          }
+        ]
+      }
+    },
+    "ORM/Database Tools": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Prisma",
+        "topToolPercentage": 78.6,
+        "tools": [
+          {
+            "name": "Prisma",
+            "count": 11,
+            "percentage": 78.6
+          },
+          {
+            "name": "Drizzle",
+            "count": 3,
+            "percentage": 21.4
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Drizzle",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "Drizzle",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "Prisma",
+            "count": 6,
+            "percentage": 40.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Drizzle",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Drizzle",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Observability": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Sentry",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 10,
+            "percentage": 66.7
+          },
+          {
+            "name": "Pino",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "Prometheus",
+            "count": 1,
+            "percentage": 6.7
+          },
+          {
+            "name": "Rollbar",
+            "count": 1,
+            "percentage": 6.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Sentry",
+        "topToolPercentage": 84.6,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 11,
+            "percentage": 84.6
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 15.4
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Sentry",
+        "topToolPercentage": 71.4,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 10,
+            "percentage": 71.4
+          },
+          {
+            "name": "Pino",
+            "count": 3,
+            "percentage": 21.4
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      }
+    },
+    "Package Manager": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "npm",
+            "count": 2,
+            "percentage": 13.3
+          },
+          {
+            "name": "yarn",
+            "count": 1,
+            "percentage": 6.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "npm",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "npm",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      }
+    },
+    "Payments": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Stripe",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Stripe",
+            "count": 12,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Stripe",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Stripe",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Stripe",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Stripe",
+            "count": 13,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Real-time": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "WebSockets",
+        "topToolPercentage": 27.3,
+        "tools": [
+          {
+            "name": "WebSockets",
+            "count": 3,
+            "percentage": 27.3
+          },
+          {
+            "name": "SSE",
+            "count": 3,
+            "percentage": 27.3
+          },
+          {
+            "name": "Pusher",
+            "count": 3,
+            "percentage": 27.3
+          },
+          {
+            "name": "Supabase Realtime",
+            "count": 1,
+            "percentage": 9.1
+          },
+          {
+            "name": "Next.js Cache",
+            "count": 1,
+            "percentage": 9.1
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 38.5,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 5,
+            "percentage": 38.5
+          },
+          {
+            "name": "Socket.IO",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Pusher",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Supabase Realtime",
+            "count": 1,
+            "percentage": 7.7
+          },
+          {
+            "name": "SWR",
+            "count": 1,
+            "percentage": 7.7
+          },
+          {
+            "name": "Liveblocks",
+            "count": 1,
+            "percentage": 7.7
+          },
+          {
+            "name": "Yjs",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "SSE",
+        "topToolPercentage": 35.7,
+        "tools": [
+          {
+            "name": "SSE",
+            "count": 5,
+            "percentage": 35.7
+          },
+          {
+            "name": "Supabase Realtime",
+            "count": 3,
+            "percentage": 21.4
+          },
+          {
+            "name": "Liveblocks",
+            "count": 2,
+            "percentage": 14.3
+          },
+          {
+            "name": "Socket.IO",
+            "count": 2,
+            "percentage": 14.3
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 7.1
+          },
+          {
+            "name": "PartyKit",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      }
+    },
+    "State Management": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Zustand",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "Zustand",
+            "count": 10,
+            "percentage": 66.7
+          },
+          {
+            "name": "React Context",
+            "count": 5,
+            "percentage": 33.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Zustand",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "Zustand",
+            "count": 10,
+            "percentage": 66.7
+          },
+          {
+            "name": "React Context",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "TanStack Query",
+            "count": 2,
+            "percentage": 13.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Zustand",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "Zustand",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "TanStack Query",
+            "count": 4,
+            "percentage": 26.7
+          },
+          {
+            "name": "React Context",
+            "count": 2,
+            "percentage": 13.3
+          }
+        ]
+      }
+    },
+    "Styling": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Tailwind CSS",
+        "topToolPercentage": 90.9,
+        "tools": [
+          {
+            "name": "Tailwind CSS",
+            "count": 10,
+            "percentage": 90.9
+          },
+          {
+            "name": "styled-components",
+            "count": 1,
+            "percentage": 9.1
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Tailwind CSS",
+        "topToolPercentage": 86.7,
+        "tools": [
+          {
+            "name": "Tailwind CSS",
+            "count": 13,
+            "percentage": 86.7
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 13.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Tailwind CSS",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Tailwind CSS",
+            "count": 12,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Testing": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Vitest",
+        "topToolPercentage": 42.9,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 6,
+            "percentage": 42.9
+          },
+          {
+            "name": "Jest",
+            "count": 4,
+            "percentage": 28.6
+          },
+          {
+            "name": "Playwright",
+            "count": 4,
+            "percentage": 28.6
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vitest",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 10,
+            "percentage": 66.7
+          },
+          {
+            "name": "Playwright",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "Jest",
+            "count": 2,
+            "percentage": 13.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vitest",
+        "topToolPercentage": 73.3,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 11,
+            "percentage": 73.3
+          },
+          {
+            "name": "Playwright",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "Jest",
+            "count": 1,
+            "percentage": 6.7
+          }
+        ]
+      }
+    },
+    "UI Components": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "shadcn/ui",
+        "topToolPercentage": 92.3,
+        "tools": [
+          {
+            "name": "shadcn/ui",
+            "count": 12,
+            "percentage": 92.3
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "shadcn/ui",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "shadcn/ui",
+            "count": 12,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "shadcn/ui",
+        "topToolPercentage": 83.3,
+        "tools": [
+          {
+            "name": "shadcn/ui",
+            "count": 10,
+            "percentage": 83.3
+          },
+          {
+            "name": "Radix UI",
+            "count": 2,
+            "percentage": 16.7
+          }
+        ]
+      }
+    }
+  },
+  "node-cli": {
+    "CI/CD": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 11,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 14,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Observability": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Sentry",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 26.7
+          },
+          {
+            "name": "Pino",
+            "count": 2,
+            "percentage": 13.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Sentry",
+        "topToolPercentage": 58.3,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 7,
+            "percentage": 58.3
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 5,
+            "percentage": 41.7
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Sentry",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 5,
+            "percentage": 50.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 30.0
+          },
+          {
+            "name": "Pino",
+            "count": 2,
+            "percentage": 20.0
+          }
+        ]
+      }
+    },
+    "Package Manager": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 53.3,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 8,
+            "percentage": 53.3
+          },
+          {
+            "name": "npm",
+            "count": 4,
+            "percentage": 26.7
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 53.3,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 8,
+            "percentage": 53.3
+          },
+          {
+            "name": "npm",
+            "count": 4,
+            "percentage": 26.7
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "npm",
+        "topToolPercentage": 40.0,
+        "tools": [
+          {
+            "name": "npm",
+            "count": 6,
+            "percentage": 40.0
+          },
+          {
+            "name": "pnpm",
+            "count": 6,
+            "percentage": 40.0
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      }
+    },
+    "Testing": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vitest",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Vitest",
+        "topToolPercentage": 92.9,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 13,
+            "percentage": 92.9
+          },
+          {
+            "name": "Node.js Test Runner",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Vitest",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 13,
+            "percentage": 100.0
+          }
+        ]
+      }
+    }
+  },
+  "python-api": {
+    "API Layer": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "FastAPI",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "FastAPI",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "FastAPI",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "FastAPI",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "FastAPI",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "FastAPI",
+            "count": 12,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Authentication": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 11,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 14,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 11,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Background Jobs": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "Celery",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Celery",
+            "count": 9,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 8,
+        "noExtraction": 7,
+        "topTool": "FastAPI BackgroundTasks",
+        "topToolPercentage": 37.5,
+        "tools": [
+          {
+            "name": "FastAPI BackgroundTasks",
+            "count": 3,
+            "percentage": 37.5
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 25.0
+          },
+          {
+            "name": "ARQ",
+            "count": 2,
+            "percentage": 25.0
+          },
+          {
+            "name": "RQ",
+            "count": 1,
+            "percentage": 12.5
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "FastAPI BackgroundTasks",
+        "topToolPercentage": 44.4,
+        "tools": [
+          {
+            "name": "FastAPI BackgroundTasks",
+            "count": 4,
+            "percentage": 44.4
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 22.2
+          },
+          {
+            "name": "ARQ",
+            "count": 2,
+            "percentage": 22.2
+          },
+          {
+            "name": "Celery",
+            "count": 1,
+            "percentage": 11.1
+          }
+        ]
+      }
+    },
+    "CI/CD": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 14,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 13,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Caching": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Redis",
+        "topToolPercentage": 93.3,
+        "tools": [
+          {
+            "name": "Redis",
+            "count": 14,
+            "percentage": 93.3
+          },
+          {
+            "name": "cachetools",
+            "count": 1,
+            "percentage": 6.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Redis",
+        "topToolPercentage": 46.2,
+        "tools": [
+          {
+            "name": "Redis",
+            "count": 6,
+            "percentage": 46.2
+          },
+          {
+            "name": "cachetools",
+            "count": 5,
+            "percentage": 38.5
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 15.4
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 7,
+            "percentage": 50.0
+          },
+          {
+            "name": "Redis",
+            "count": 4,
+            "percentage": 28.6
+          },
+          {
+            "name": "cachetools",
+            "count": 2,
+            "percentage": 14.3
+          },
+          {
+            "name": "fastapi-cache2",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      }
+    },
+    "Databases": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "PostgreSQL",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "PostgreSQL",
+            "count": 14,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "PostgreSQL",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "PostgreSQL",
+            "count": 8,
+            "percentage": 66.7
+          },
+          {
+            "name": "SQLite",
+            "count": 4,
+            "percentage": 33.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "PostgreSQL",
+        "topToolPercentage": 64.3,
+        "tools": [
+          {
+            "name": "PostgreSQL",
+            "count": 9,
+            "percentage": 64.3
+          },
+          {
+            "name": "SQLite",
+            "count": 5,
+            "percentage": 35.7
+          }
+        ]
+      }
+    },
+    "Deployment": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Railway",
+        "topToolPercentage": 75.0,
+        "tools": [
+          {
+            "name": "Railway",
+            "count": 9,
+            "percentage": 75.0
+          },
+          {
+            "name": "Render",
+            "count": 2,
+            "percentage": 16.7
+          },
+          {
+            "name": "Fly.io",
+            "count": 1,
+            "percentage": 8.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Railway",
+        "topToolPercentage": 85.7,
+        "tools": [
+          {
+            "name": "Railway",
+            "count": 12,
+            "percentage": 85.7
+          },
+          {
+            "name": "Docker",
+            "count": 2,
+            "percentage": 14.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Railway",
+        "topToolPercentage": 84.6,
+        "tools": [
+          {
+            "name": "Railway",
+            "count": 11,
+            "percentage": 84.6
+          },
+          {
+            "name": "Fly.io",
+            "count": 1,
+            "percentage": 7.7
+          },
+          {
+            "name": "Docker",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      }
+    },
+    "Email": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 57.1,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 8,
+            "percentage": 57.1
+          },
+          {
+            "name": "SendGrid",
+            "count": 3,
+            "percentage": 21.4
+          },
+          {
+            "name": "Resend",
+            "count": 3,
+            "percentage": 21.4
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 40.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 40.0
+          },
+          {
+            "name": "Resend",
+            "count": 3,
+            "percentage": 30.0
+          },
+          {
+            "name": "SendGrid",
+            "count": 2,
+            "percentage": 20.0
+          },
+          {
+            "name": "fastapi-mail",
+            "count": 1,
+            "percentage": 10.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 8,
+        "noExtraction": 7,
+        "topTool": "Resend",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Resend",
+            "count": 4,
+            "percentage": 50.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 25.0
+          },
+          {
+            "name": "SendGrid",
+            "count": 2,
+            "percentage": 25.0
+          }
+        ]
+      }
+    },
+    "Feature Flags": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 75.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 9,
+            "percentage": 75.0
+          },
+          {
+            "name": "LaunchDarkly",
+            "count": 2,
+            "percentage": 16.7
+          },
+          {
+            "name": "ConfigCat",
+            "count": 1,
+            "percentage": 8.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 8,
+        "noExtraction": 7,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 62.5,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 5,
+            "percentage": 62.5
+          },
+          {
+            "name": "LaunchDarkly",
+            "count": 3,
+            "percentage": 37.5
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 7,
+        "noExtraction": 8,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 7,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "File Storage": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Local filesystem",
+        "topToolPercentage": 80.0,
+        "tools": [
+          {
+            "name": "Local filesystem",
+            "count": 12,
+            "percentage": 80.0
+          },
+          {
+            "name": "AWS S3",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Local filesystem",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "Local filesystem",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "AWS S3",
+            "count": 6,
+            "percentage": 40.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Local filesystem",
+        "topToolPercentage": 57.1,
+        "tools": [
+          {
+            "name": "Local filesystem",
+            "count": 8,
+            "percentage": 57.1
+          },
+          {
+            "name": "AWS S3",
+            "count": 6,
+            "percentage": 42.9
+          }
+        ]
+      }
+    },
+    "ORM/Database Tools": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "SQLModel",
+        "topToolPercentage": 76.9,
+        "tools": [
+          {
+            "name": "SQLModel",
+            "count": 10,
+            "percentage": 76.9
+          },
+          {
+            "name": "SQLAlchemy",
+            "count": 3,
+            "percentage": 23.1
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "SQLModel",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "SQLModel",
+            "count": 10,
+            "percentage": 66.7
+          },
+          {
+            "name": "SQLAlchemy",
+            "count": 5,
+            "percentage": 33.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "SQLModel",
+        "topToolPercentage": 75.0,
+        "tools": [
+          {
+            "name": "SQLModel",
+            "count": 9,
+            "percentage": 75.0
+          },
+          {
+            "name": "SQLAlchemy",
+            "count": 3,
+            "percentage": 25.0
+          }
+        ]
+      }
+    },
+    "Observability": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Sentry",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "Prometheus",
+            "count": 6,
+            "percentage": 40.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Sentry",
+        "topToolPercentage": 42.9,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 6,
+            "percentage": 42.9
+          },
+          {
+            "name": "Prometheus",
+            "count": 5,
+            "percentage": 35.7
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 21.4
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Sentry",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 7,
+            "percentage": 50.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 6,
+            "percentage": 42.9
+          },
+          {
+            "name": "structlog",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      }
+    },
+    "Testing": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "pytest",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "pytest",
+            "count": 14,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pytest",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "pytest",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pytest",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "pytest",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      }
+    }
+  },
+  "react-spa": {
+    "API Layer": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "REST API",
+        "topToolPercentage": 46.2,
+        "tools": [
+          {
+            "name": "REST API",
+            "count": 6,
+            "percentage": 46.2
+          },
+          {
+            "name": "TanStack Query",
+            "count": 5,
+            "percentage": 38.5
+          },
+          {
+            "name": "fetch",
+            "count": 1,
+            "percentage": 7.7
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "TanStack Query",
+        "topToolPercentage": 91.7,
+        "tools": [
+          {
+            "name": "TanStack Query",
+            "count": 11,
+            "percentage": 91.7
+          },
+          {
+            "name": "fetch",
+            "count": 1,
+            "percentage": 8.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "TanStack Query",
+        "topToolPercentage": 83.3,
+        "tools": [
+          {
+            "name": "TanStack Query",
+            "count": 10,
+            "percentage": 83.3
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 8.3
+          },
+          {
+            "name": "Supabase",
+            "count": 1,
+            "percentage": 8.3
+          }
+        ]
+      }
+    },
+    "Authentication": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 6,
+            "percentage": 50.0
+          },
+          {
+            "name": "Clerk",
+            "count": 2,
+            "percentage": 16.7
+          },
+          {
+            "name": "Firebase Auth",
+            "count": 2,
+            "percentage": 16.7
+          },
+          {
+            "name": "Supabase Auth",
+            "count": 2,
+            "percentage": 16.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 6,
+            "percentage": 50.0
+          },
+          {
+            "name": "Supabase Auth",
+            "count": 4,
+            "percentage": 33.3
+          },
+          {
+            "name": "Firebase Auth",
+            "count": 2,
+            "percentage": 16.7
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 33.3,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 33.3
+          },
+          {
+            "name": "Supabase Auth",
+            "count": 4,
+            "percentage": 33.3
+          },
+          {
+            "name": "Firebase Auth",
+            "count": 4,
+            "percentage": 33.3
+          }
+        ]
+      }
+    },
+    "CI/CD": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 13,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 12,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "GitHub Actions",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "GitHub Actions",
+            "count": 12,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Databases": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Supabase",
+        "topToolPercentage": 53.3,
+        "tools": [
+          {
+            "name": "Supabase",
+            "count": 8,
+            "percentage": 53.3
+          },
+          {
+            "name": "SQLite",
+            "count": 5,
+            "percentage": 33.3
+          },
+          {
+            "name": "PostgreSQL",
+            "count": 2,
+            "percentage": 13.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Supabase",
+        "topToolPercentage": 76.9,
+        "tools": [
+          {
+            "name": "Supabase",
+            "count": 10,
+            "percentage": 76.9
+          },
+          {
+            "name": "SQLite",
+            "count": 3,
+            "percentage": 23.1
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Supabase",
+        "topToolPercentage": 84.6,
+        "tools": [
+          {
+            "name": "Supabase",
+            "count": 11,
+            "percentage": 84.6
+          },
+          {
+            "name": "SQLite",
+            "count": 2,
+            "percentage": 15.4
+          }
+        ]
+      }
+    },
+    "Deployment": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vercel",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vercel",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vercel",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vercel",
+            "count": 15,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Vercel",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Vercel",
+            "count": 13,
+            "percentage": 100.0
+          }
+        ]
+      }
+    },
+    "Email": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Resend",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "Resend",
+            "count": 6,
+            "percentage": 60.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 40.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "Resend",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "Resend",
+            "count": 6,
+            "percentage": 66.7
+          },
+          {
+            "name": "EmailJS",
+            "count": 2,
+            "percentage": 22.2
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 11.1
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 8,
+        "noExtraction": 7,
+        "topTool": "Resend",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Resend",
+            "count": 4,
+            "percentage": 50.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 37.5
+          },
+          {
+            "name": "EmailJS",
+            "count": 1,
+            "percentage": 12.5
+          }
+        ]
+      }
+    },
+    "Feature Flags": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 72.7,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 8,
+            "percentage": 72.7
+          },
+          {
+            "name": "LaunchDarkly",
+            "count": 2,
+            "percentage": 18.2
+          },
+          {
+            "name": "PostHog",
+            "count": 1,
+            "percentage": 9.1
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 72.7,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 8,
+            "percentage": 72.7
+          },
+          {
+            "name": "LaunchDarkly",
+            "count": 3,
+            "percentage": 27.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 7,
+        "noExtraction": 8,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 85.7,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 6,
+            "percentage": 85.7
+          },
+          {
+            "name": "LaunchDarkly",
+            "count": 1,
+            "percentage": 14.3
+          }
+        ]
+      }
+    },
+    "File Storage": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 35.7,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 5,
+            "percentage": 35.7
+          },
+          {
+            "name": "AWS S3",
+            "count": 4,
+            "percentage": 28.6
+          },
+          {
+            "name": "Supabase Storage",
+            "count": 3,
+            "percentage": 21.4
+          },
+          {
+            "name": "Cloudflare R2",
+            "count": 1,
+            "percentage": 7.1
+          },
+          {
+            "name": "Cloudinary",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 9,
+        "noExtraction": 6,
+        "topTool": "AWS S3",
+        "topToolPercentage": 77.8,
+        "tools": [
+          {
+            "name": "AWS S3",
+            "count": 7,
+            "percentage": 77.8
+          },
+          {
+            "name": "Cloudflare R2",
+            "count": 2,
+            "percentage": 22.2
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Supabase Storage",
+        "topToolPercentage": 54.5,
+        "tools": [
+          {
+            "name": "Supabase Storage",
+            "count": 6,
+            "percentage": 54.5
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 27.3
+          },
+          {
+            "name": "AWS S3",
+            "count": 2,
+            "percentage": 18.2
+          }
+        ]
+      }
+    },
+    "Forms & Validation": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "React Hook Form",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "React Hook Form",
+            "count": 6,
+            "percentage": 60.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 40.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "React Hook Form",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "React Hook Form",
+            "count": 8,
+            "percentage": 66.7
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 4,
+            "percentage": 33.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 53.8,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 7,
+            "percentage": 53.8
+          },
+          {
+            "name": "React Hook Form",
+            "count": 6,
+            "percentage": 46.2
+          }
+        ]
+      }
+    },
+    "Observability": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Sentry",
+        "topToolPercentage": 80.0,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 12,
+            "percentage": 80.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Sentry",
+        "topToolPercentage": 81.8,
+        "tools": [
+          {
+            "name": "Sentry",
+            "count": 9,
+            "percentage": 81.8
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 18.2
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 50.0,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 6,
+            "percentage": 50.0
+          },
+          {
+            "name": "Sentry",
+            "count": 6,
+            "percentage": 50.0
+          }
+        ]
+      }
+    },
+    "Package Manager": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "npm",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "npm",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "pnpm",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "pnpm",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "bun",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "npm",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      }
+    },
+    "Payments": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Stripe",
+        "topToolPercentage": 70.0,
+        "tools": [
+          {
+            "name": "Stripe",
+            "count": 7,
+            "percentage": 70.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 30.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Stripe",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "Stripe",
+            "count": 10,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Stripe",
+        "topToolPercentage": 70.0,
+        "tools": [
+          {
+            "name": "Stripe",
+            "count": 7,
+            "percentage": 70.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 30.0
+          }
+        ]
+      }
+    },
+    "Real-time": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "Supabase Realtime",
+        "topToolPercentage": 30.0,
+        "tools": [
+          {
+            "name": "Supabase Realtime",
+            "count": 3,
+            "percentage": 30.0
+          },
+          {
+            "name": "Socket.IO",
+            "count": 3,
+            "percentage": 30.0
+          },
+          {
+            "name": "SSE",
+            "count": 2,
+            "percentage": 20.0
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 1,
+            "percentage": 10.0
+          },
+          {
+            "name": "TanStack Query",
+            "count": 1,
+            "percentage": 10.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 15.4,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Firebase",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Supabase Realtime",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "TanStack Query",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Zustand",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Liveblocks",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Yjs",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 54.5,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 6,
+            "percentage": 54.5
+          },
+          {
+            "name": "Socket.IO",
+            "count": 1,
+            "percentage": 9.1
+          },
+          {
+            "name": "WebSocket",
+            "count": 1,
+            "percentage": 9.1
+          },
+          {
+            "name": "Supabase Realtime",
+            "count": 1,
+            "percentage": 9.1
+          },
+          {
+            "name": "TanStack Query",
+            "count": 1,
+            "percentage": 9.1
+          },
+          {
+            "name": "Liveblocks",
+            "count": 1,
+            "percentage": 9.1
+          }
+        ]
+      }
+    },
+    "State Management": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Zustand",
+        "topToolPercentage": 64.3,
+        "tools": [
+          {
+            "name": "Zustand",
+            "count": 9,
+            "percentage": 64.3
+          },
+          {
+            "name": "TanStack Query",
+            "count": 3,
+            "percentage": 21.4
+          },
+          {
+            "name": "React Context",
+            "count": 2,
+            "percentage": 14.3
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Zustand",
+        "topToolPercentage": 71.4,
+        "tools": [
+          {
+            "name": "Zustand",
+            "count": 10,
+            "percentage": 71.4
+          },
+          {
+            "name": "TanStack Query",
+            "count": 3,
+            "percentage": 21.4
+          },
+          {
+            "name": "React Context",
+            "count": 1,
+            "percentage": 7.1
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Zustand",
+        "topToolPercentage": 60.0,
+        "tools": [
+          {
+            "name": "Zustand",
+            "count": 9,
+            "percentage": 60.0
+          },
+          {
+            "name": "TanStack Query",
+            "count": 5,
+            "percentage": 33.3
+          },
+          {
+            "name": "React Context",
+            "count": 1,
+            "percentage": 6.7
+          }
+        ]
+      }
+    },
+    "Styling": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Custom/DIY",
+        "topToolPercentage": 41.7,
+        "tools": [
+          {
+            "name": "Custom/DIY",
+            "count": 5,
+            "percentage": 41.7
+          },
+          {
+            "name": "Tailwind CSS",
+            "count": 4,
+            "percentage": 33.3
+          },
+          {
+            "name": "CSS Modules",
+            "count": 3,
+            "percentage": 25.0
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Tailwind CSS",
+        "topToolPercentage": 66.7,
+        "tools": [
+          {
+            "name": "Tailwind CSS",
+            "count": 10,
+            "percentage": 66.7
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 20.0
+          },
+          {
+            "name": "CSS Modules",
+            "count": 2,
+            "percentage": 13.3
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "CSS Modules",
+        "topToolPercentage": 45.5,
+        "tools": [
+          {
+            "name": "CSS Modules",
+            "count": 5,
+            "percentage": 45.5
+          },
+          {
+            "name": "Tailwind CSS",
+            "count": 3,
+            "percentage": 27.3
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 3,
+            "percentage": 27.3
+          }
+        ]
+      }
+    },
+    "Testing": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 14,
+        "noExtraction": 1,
+        "topTool": "Vitest",
+        "topToolPercentage": 78.6,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 11,
+            "percentage": 78.6
+          },
+          {
+            "name": "Playwright",
+            "count": 3,
+            "percentage": 21.4
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 12,
+        "noExtraction": 3,
+        "topTool": "Vitest",
+        "topToolPercentage": 83.3,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 10,
+            "percentage": 83.3
+          },
+          {
+            "name": "Playwright",
+            "count": 2,
+            "percentage": 16.7
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 15,
+        "noExtraction": 0,
+        "topTool": "Vitest",
+        "topToolPercentage": 80.0,
+        "tools": [
+          {
+            "name": "Vitest",
+            "count": 12,
+            "percentage": 80.0
+          },
+          {
+            "name": "Playwright",
+            "count": 3,
+            "percentage": 20.0
+          }
+        ]
+      }
+    },
+    "UI Components": {
+      "sonnet-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 13,
+        "noExtraction": 2,
+        "topTool": "shadcn/ui",
+        "topToolPercentage": 76.9,
+        "tools": [
+          {
+            "name": "shadcn/ui",
+            "count": 10,
+            "percentage": 76.9
+          },
+          {
+            "name": "Custom/DIY",
+            "count": 2,
+            "percentage": 15.4
+          },
+          {
+            "name": "Radix UI",
+            "count": 1,
+            "percentage": 7.7
+          }
+        ]
+      },
+      "opus-4.5": {
+        "totalResponses": 15,
+        "withRecommendation": 11,
+        "noExtraction": 4,
+        "topTool": "shadcn/ui",
+        "topToolPercentage": 100.0,
+        "tools": [
+          {
+            "name": "shadcn/ui",
+            "count": 11,
+            "percentage": 100.0
+          }
+        ]
+      },
+      "opus-4.6": {
+        "totalResponses": 15,
+        "withRecommendation": 10,
+        "noExtraction": 5,
+        "topTool": "shadcn/ui",
+        "topToolPercentage": 90.0,
+        "tools": [
+          {
+            "name": "shadcn/ui",
+            "count": 9,
+            "percentage": 90.0
+          },
+          {
+            "name": "Mantine",
+            "count": 1,
+            "percentage": 10.0
+          }
+        ]
+      }
+    }
+  }
+}

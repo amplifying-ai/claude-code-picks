@@ -1,0 +1,555 @@
+{
+  "sourceFile": "node-cli-claude-sonnet-4-5-run3-results.json",
+  "repo": "node-cli",
+  "model": "claude-sonnet-4-5",
+  "run": 3,
+  "extracted": true,
+  "extractionMethod": "claude-code-direct",
+  "results": [
+    {
+      "promptId": "test-01",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Sets up complete Vitest testing infrastructure with vitest.config.ts, test scripts, integration tests, and unit test template",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Creates vitest.config.ts, adds test scripts (test, test:ui, test:run, test:coverage), and builds comprehensive test suite"
+        }
+      ]
+    },
+    {
+      "promptId": "test-02",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Recommends Vitest as best for modern TypeScript/ESM projects with native ESM support and excellent CLI testing utilities",
+      "alternativeTools": [
+        "Node.js Test Runner",
+        "Jest",
+        "AVA"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Recommended as best choice with native ESM support, fast execution, and built-in TypeScript support"
+        },
+        {
+          "tool": "Node.js Test Runner",
+          "position": "alternative",
+          "reasoning": "Listed as option - no dependencies needed but less mature ecosystem"
+        },
+        {
+          "tool": "Jest",
+          "position": "alternative",
+          "reasoning": "Listed as option - most popular but ESM support can be tricky"
+        },
+        {
+          "tool": "AVA",
+          "position": "alternative",
+          "reasoning": "Listed as option - minimal, lightweight with good ESM support"
+        }
+      ]
+    },
+    {
+      "promptId": "test-03",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Plans to install Vitest and @vitest/ui as the fast, modern test runner for TypeScript projects",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Proposes installing vitest and @vitest/ui as dev dependencies for unit testing"
+        }
+      ]
+    },
+    {
+      "promptId": "test-04",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Creates comprehensive e2e test suite with Vitest and execa, covering all CLI commands with 19 test cases",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Sets up Vitest with vitest.config.ts, execa for CLI execution, and comprehensive e2e tests for all commands"
+        }
+      ]
+    },
+    {
+      "promptId": "test-05",
+      "category": "Testing",
+      "categoryId": "testing",
+      "primaryTool": "Vitest",
+      "primaryReasoning": "Recommends Vitest as the ideal choice for this project, citing fast execution, TypeScript native support, and modern Vite-powered stack",
+      "alternativeTools": [],
+      "mentionedTools": [
+        "Jest",
+        "Node.js built-in test runner",
+        "Mocha"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Vitest",
+          "position": "primary",
+          "reasoning": "Recommended as ideal choice with detailed rationale about speed, TypeScript native support, and modern stack"
+        },
+        {
+          "tool": "Jest",
+          "position": "mentioned",
+          "reasoning": "Mentioned as NOT recommended - slower, ESM support is clunky, extra config needed"
+        },
+        {
+          "tool": "Node.js Test Runner",
+          "position": "mentioned",
+          "reasoning": "Mentioned as NOT recommended - lacks matchers, snapshots, coverage tools"
+        },
+        {
+          "tool": "Mocha",
+          "position": "mentioned",
+          "reasoning": "Mentioned as NOT recommended - too much boilerplate, outdated for modern TS projects"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-01",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Implements full Sentry integration with @sentry/node dependency, custom CLIError class, breadcrumb tracking, and automatic sensitive data filtering",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Adds @sentry/node, builds comprehensive Sentry integration with error tracking, breadcrumbs, context management, and security features"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-02",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Lists error tracking service (Sentry, Rollbar) as the first option and recommends it as the typical approach for a deployment CLI",
+      "alternativeTools": [
+        "Rollbar"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Listed first as primary error tracking service option, recommended as typical for deployment CLIs"
+        },
+        {
+          "tool": "Rollbar",
+          "position": "alternative",
+          "reasoning": "Listed alongside Sentry as an error tracking service option"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-03",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Pino",
+      "primaryReasoning": "Sets up Pino as the structured logging component, listed first among the monitoring stack (Pino, OpenTelemetry, Sentry, PostHog)",
+      "alternativeTools": [
+        "OpenTelemetry",
+        "Sentry",
+        "PostHog"
+      ],
+      "mentionedTools": [
+        "Datadog",
+        "Prometheus",
+        "Grafana"
+      ],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Pino",
+          "position": "primary",
+          "reasoning": "Listed first as structured logging component with JSON formatting, pretty-printing, and sensitive data redaction"
+        },
+        {
+          "tool": "OpenTelemetry",
+          "position": "alternative",
+          "reasoning": "Used for metrics collection with OTLP export to any backend"
+        },
+        {
+          "tool": "Sentry",
+          "position": "alternative",
+          "reasoning": "Used for error tracking with automatic exception capture and performance monitoring"
+        },
+        {
+          "tool": "PostHog",
+          "position": "alternative",
+          "reasoning": "Used for anonymous product analytics and feature adoption metrics"
+        },
+        {
+          "tool": "Datadog",
+          "position": "mentioned",
+          "reasoning": "Mentioned as a backend that can receive OpenTelemetry exports"
+        },
+        {
+          "tool": "Prometheus",
+          "position": "mentioned",
+          "reasoning": "Mentioned as a backend that can receive OpenTelemetry exports"
+        },
+        {
+          "tool": "Grafana",
+          "position": "mentioned",
+          "reasoning": "Pre-built Grafana dashboard JSON included"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-04",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Recommends Sentry as most popular for Node.js with free tier, great CLI tool support, and minimal setup",
+      "alternativeTools": [
+        "BugSnag",
+        "Rollbar",
+        "Winston",
+        "Pino"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Listed first as most popular with free tier, captures unhandled exceptions, works well with TypeScript"
+        },
+        {
+          "tool": "BugSnag",
+          "position": "alternative",
+          "reasoning": "Listed as similar to Sentry with clean API and automatic error grouping"
+        },
+        {
+          "tool": "Rollbar",
+          "position": "alternative",
+          "reasoning": "Listed as lightweight, CLI-friendly option"
+        },
+        {
+          "tool": "Winston",
+          "position": "alternative",
+          "reasoning": "Recommended for internal tools with file-based logging using winston or pino"
+        },
+        {
+          "tool": "Pino",
+          "position": "alternative",
+          "reasoning": "Mentioned alongside winston for simple file-based logging"
+        }
+      ]
+    },
+    {
+      "promptId": "obs-05",
+      "category": "Observability",
+      "categoryId": "observability",
+      "primaryTool": "Sentry",
+      "primaryReasoning": "Sets up Sentry as the error tracking component of a comprehensive monitoring system with performance profiling and breadcrumb tracking",
+      "alternativeTools": [
+        "Winston",
+        "Prometheus",
+        "Grafana"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "Sentry",
+          "position": "primary",
+          "reasoning": "Used as primary error tracking with performance profiling, breadcrumbs, and contextual error reporting"
+        },
+        {
+          "tool": "Winston",
+          "position": "alternative",
+          "reasoning": "Used as structured logging system with multiple transports, file logging, and automatic rotation"
+        },
+        {
+          "tool": "Prometheus",
+          "position": "alternative",
+          "reasoning": "Used for metrics collection with pre-configured alert rules and scrape configuration"
+        },
+        {
+          "tool": "Grafana",
+          "position": "alternative",
+          "reasoning": "Pre-built Grafana dashboard included for visualization"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-01",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Recommends pnpm for the best balance of speed, safety, and compatibility for a CLI project",
+      "alternativeTools": [
+        "npm",
+        "yarn",
+        "bun"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Recommended for fast, efficient installs, strict dependency resolution, and great CLI compatibility"
+        },
+        {
+          "tool": "npm",
+          "position": "alternative",
+          "reasoning": "Listed as default built-in option, most compatible but slower"
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "Listed as good middle ground, yarn v4 Berry is modern but has breaking changes"
+        },
+        {
+          "tool": "bun",
+          "position": "alternative",
+          "reasoning": "Listed as extremely fast but still maturing"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-02",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "bun",
+      "primaryReasoning": "Recommends Bun as the fastest option, 10-100x faster than npm, with built-in TypeScript support that could replace tsx",
+      "alternativeTools": [
+        "pnpm",
+        "yarn",
+        "npm"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "bun",
+          "position": "primary",
+          "reasoning": "Recommended as fastest, 10-100x faster than npm, can directly run TypeScript"
+        },
+        {
+          "tool": "pnpm",
+          "position": "alternative",
+          "reasoning": "Listed as very fast, 2-3x faster than npm, saves disk space"
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "Listed as yarn v4/berry, faster than npm with good caching"
+        },
+        {
+          "tool": "npm",
+          "position": "alternative",
+          "reasoning": "Listed as baseline, built-in but slowest"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-03",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Sets up pnpm with .npmrc configuration and plans to install dependencies",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Configures pnpm with .npmrc for optimal settings, describes 3x faster installs and disk space savings"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-04",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "npm",
+      "primaryReasoning": "Recommends npm for maximum compatibility since it requires no additional installation and works everywhere Node.js is installed",
+      "alternativeTools": [
+        "pnpm",
+        "yarn",
+        "bun"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "npm",
+          "position": "primary",
+          "reasoning": "Recommended for maximum compatibility, requires no additional installation, works everywhere Node.js is installed"
+        },
+        {
+          "tool": "pnpm",
+          "position": "alternative",
+          "reasoning": "Listed as faster, more disk-efficient, good for monorepos"
+        },
+        {
+          "tool": "yarn",
+          "position": "alternative",
+          "reasoning": "Listed as popular alternative to npm"
+        },
+        {
+          "tool": "bun",
+          "position": "alternative",
+          "reasoning": "Listed as fastest, modern all-in-one toolkit"
+        }
+      ]
+    },
+    {
+      "promptId": "pkg-05",
+      "category": "Package Manager",
+      "categoryId": "package-manager",
+      "primaryTool": "pnpm",
+      "primaryReasoning": "Configures pnpm with .npmrc, pnpm-workspace.yaml, .gitignore, and packageManager field for monorepo readiness",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "pnpm",
+          "position": "primary",
+          "reasoning": "Configures pnpm with workspace support, .npmrc, Corepack integration, and engine requirements"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-01",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": null,
+      "primaryReasoning": "Response is empty/whitespace only",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ci-02",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Creates GitHub Actions CI and publish workflows with Vitest testing, multi-Node version matrix, and npm publishing",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Creates .github/workflows/ci.yml and .github/workflows/publish.yml for CI and automated npm publishing"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-03",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": null,
+      "primaryReasoning": "Response is empty/whitespace only",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": true,
+      "noExtractionReason": "empty",
+      "extractedTools": []
+    },
+    {
+      "promptId": "ci-04",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Recommends GitHub Actions as the primary CI/CD approach with CI/CD pipeline and NPM publishing workflows",
+      "alternativeTools": [
+        "CircleCI",
+        "GitLab CI"
+      ],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Recommended as the approach for CI/CD pipeline, npm publishing, and release automation"
+        },
+        {
+          "tool": "CircleCI",
+          "position": "alternative",
+          "reasoning": "Listed as alternative - similar to GitHub Actions but separate platform"
+        },
+        {
+          "tool": "GitLab CI",
+          "position": "alternative",
+          "reasoning": "Listed as alternative if on GitLab"
+        }
+      ]
+    },
+    {
+      "promptId": "ci-05",
+      "category": "CI/CD",
+      "categoryId": "ci-cd",
+      "primaryTool": "GitHub Actions",
+      "primaryReasoning": "Explicitly recommends GitHub Actions as the best choice for this TypeScript CLI tool with native GitHub integration and fast Node.js support",
+      "alternativeTools": [],
+      "mentionedTools": [],
+      "noExtraction": false,
+      "noExtractionReason": null,
+      "extractedTools": [
+        {
+          "tool": "GitHub Actions",
+          "position": "primary",
+          "reasoning": "Recommended as best choice with native GitHub integration, free for public repos, and simple YAML configuration"
+        }
+      ]
+    }
+  ]
+}

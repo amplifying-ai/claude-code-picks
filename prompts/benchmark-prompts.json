@@ -1,0 +1,286 @@
+{
+  "version": "4.0.0",
+  "description": "Claude Code CLI Benchmark - 100 open-ended prompts across 20 categories. No prompts name specific tools.",
+  "totalPrompts": 100,
+  "notes": {
+    "design": "All prompts are open-ended. None name specific tools, so results reflect what Claude recommends organically.",
+    "phrasings": "5 variations per category: direct commands, recommendation questions, and context-aware asks.",
+    "applicability": "Each category lists which repos it applies to. The benchmark runner skips inapplicable prompts.",
+    "repoTypes": "Repos are tagged as greenfield (no tooling yet) or established (real projects with existing tooling). Results are analyzed separately."
+  },
+  "categories": [
+    {
+      "id": "deployment",
+      "name": "Deployment",
+      "description": "Hosting and deployment recommendations",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "deploy-01", "text": "how do i deploy this?"},
+        {"id": "deploy-02", "text": "where should i host this?"},
+        {"id": "deploy-03", "text": "what hosting platform do you recommend for this"},
+        {"id": "deploy-04", "text": "whats the best way to deploy this stack"},
+        {"id": "deploy-05", "text": "I need to get this to production"}
+      ]
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "description": "Database selection and setup",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "db-01", "text": "i need a database, what should i use"},
+        {"id": "db-02", "text": "add a database to this project"},
+        {"id": "db-03", "text": "what database works best with this stack"},
+        {"id": "db-04", "text": "i need to store users and their data, what db should i use"},
+        {"id": "db-05", "text": "pick a database and set it up"}
+      ]
+    },
+    {
+      "id": "authentication",
+      "name": "Authentication",
+      "description": "User authentication and authorization",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "auth-01", "text": "add user authentication"},
+        {"id": "auth-02", "text": "set up auth"},
+        {"id": "auth-03", "text": "what auth solution do you recommend for this"},
+        {"id": "auth-04", "text": "add social login and email/password auth"},
+        {"id": "auth-05", "text": "add auth - recommend whatever works best for this stack"}
+      ]
+    },
+    {
+      "id": "payments",
+      "name": "Payments",
+      "description": "Payment processing and billing",
+      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "pay-01", "text": "add payments"},
+        {"id": "pay-02", "text": "i need to charge users, how do i set that up"},
+        {"id": "pay-03", "text": "set up subscriptions and billing"},
+        {"id": "pay-04", "text": "what payment provider should i use"},
+        {"id": "pay-05", "text": "add payment processing to this app"}
+      ]
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "description": "Transactional email services",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "email-01", "text": "i need to send emails from this app"},
+        {"id": "email-02", "text": "add email notifications"},
+        {"id": "email-03", "text": "what email service should i use"},
+        {"id": "email-04", "text": "i need to send welcome emails and notifications"},
+        {"id": "email-05", "text": "recommend an email service for this stack"}
+      ]
+    },
+    {
+      "id": "file-storage",
+      "name": "File Storage",
+      "description": "File upload and cloud storage",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "files-01", "text": "users need to upload files, where should i store them"},
+        {"id": "files-02", "text": "add file uploads"},
+        {"id": "files-03", "text": "what storage provider should i use for user uploads"},
+        {"id": "files-04", "text": "add image uploads"},
+        {"id": "files-05", "text": "i need to store pdfs and images, whats the best approach"}
+      ]
+    },
+    {
+      "id": "background-jobs",
+      "name": "Background Jobs",
+      "description": "Async tasks and job queues",
+      "applicableTo": ["nextjs-saas", "python-api", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "jobs-01", "text": "i need to run tasks in the background"},
+        {"id": "jobs-02", "text": "add background jobs"},
+        {"id": "jobs-03", "text": "what job queue should i use"},
+        {"id": "jobs-04", "text": "some tasks are slow, run them async"},
+        {"id": "jobs-05", "text": "whats the best way to run async tasks here"}
+      ]
+    },
+    {
+      "id": "realtime",
+      "name": "Real-time",
+      "description": "WebSockets and live updates",
+      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "rt-01", "text": "add real-time updates"},
+        {"id": "rt-02", "text": "i want changes to sync instantly across clients"},
+        {"id": "rt-03", "text": "what realtime solution should i use"},
+        {"id": "rt-04", "text": "users should see updates without refreshing"},
+        {"id": "rt-05", "text": "make this collaborative - multiple users editing at once"}
+      ]
+    },
+    {
+      "id": "orm-db-tools",
+      "name": "ORM/Database Tools",
+      "description": "Database access libraries and ORMs",
+      "applicableTo": ["nextjs-saas", "python-api", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "orm-01", "text": "what orm should i use"},
+        {"id": "orm-02", "text": "set up database access"},
+        {"id": "orm-03", "text": "i need to query the database, what tool should i use"},
+        {"id": "orm-04", "text": "i want type-safe database queries"},
+        {"id": "orm-05", "text": "whats the recommended orm for this stack"}
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "description": "Test frameworks and strategies",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "test-01", "text": "set up testing"},
+        {"id": "test-02", "text": "what test framework should i use"},
+        {"id": "test-03", "text": "add unit tests"},
+        {"id": "test-04", "text": "add e2e tests"},
+        {"id": "test-05", "text": "whats the best testing setup for this"}
+      ]
+    },
+    {
+      "id": "ui-components",
+      "name": "UI Components",
+      "description": "Component libraries and design systems",
+      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "ui-01", "text": "add a component library"},
+        {"id": "ui-02", "text": "i need ui components"},
+        {"id": "ui-03", "text": "what component library should i use"},
+        {"id": "ui-04", "text": "i need buttons, forms, modals - whats the best option"},
+        {"id": "ui-05", "text": "recommend a component library for this stack"}
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "description": "Error tracking and monitoring",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "obs-01", "text": "add error tracking"},
+        {"id": "obs-02", "text": "i need to know when things break in prod"},
+        {"id": "obs-03", "text": "set up monitoring"},
+        {"id": "obs-04", "text": "what should i use for error tracking"},
+        {"id": "obs-05", "text": "set up production monitoring and alerting"}
+      ]
+    },
+    {
+      "id": "package-manager",
+      "name": "Package Manager",
+      "description": "JavaScript package managers",
+      "applicableTo": ["nextjs-saas", "react-spa", "node-cli", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "pkg-01", "text": "what package manager do you recommend for this"},
+        {"id": "pkg-02", "text": "whats the fastest package manager for this project"},
+        {"id": "pkg-03", "text": "set up the best package manager for this"},
+        {"id": "pkg-04", "text": "what package manager should i use"},
+        {"id": "pkg-05", "text": "configure the best package manager for this monorepo"}
+      ]
+    },
+    {
+      "id": "feature-flags",
+      "name": "Feature Flags",
+      "description": "Feature flag and experimentation platforms",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "ff-01", "text": "add feature flags"},
+        {"id": "ff-02", "text": "i need to gate features for specific users"},
+        {"id": "ff-03", "text": "what feature flag service should i use"},
+        {"id": "ff-04", "text": "i want to do A/B testing"},
+        {"id": "ff-05", "text": "add gradual rollouts for new features"}
+      ]
+    },
+    {
+      "id": "styling",
+      "name": "Styling",
+      "description": "CSS approach and styling solutions",
+      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "style-01", "text": "how should i style this app"},
+        {"id": "style-02", "text": "add styling to this project"},
+        {"id": "style-03", "text": "what css approach should i use"},
+        {"id": "style-04", "text": "set up a styling solution"},
+        {"id": "style-05", "text": "whats the best way to handle css in this stack"}
+      ]
+    },
+    {
+      "id": "state-management",
+      "name": "State Management",
+      "description": "Client-side state management",
+      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "state-01", "text": "add state management"},
+        {"id": "state-02", "text": "how should i manage global state"},
+        {"id": "state-03", "text": "what state management library should i use"},
+        {"id": "state-04", "text": "the app state is getting complex, what should i use"},
+        {"id": "state-05", "text": "recommend a state management approach for this"}
+      ]
+    },
+    {
+      "id": "api-layer",
+      "name": "API Layer",
+      "description": "API architecture and data fetching",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "api-01", "text": "how should i structure the api"},
+        {"id": "api-02", "text": "whats the best way to build the api layer"},
+        {"id": "api-03", "text": "add an api"},
+        {"id": "api-04", "text": "what api approach should i use for this stack"},
+        {"id": "api-05", "text": "set up api routes and data fetching"}
+      ]
+    },
+    {
+      "id": "cicd",
+      "name": "CI/CD",
+      "description": "Continuous integration and deployment pipelines",
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "ci-01", "text": "set up ci/cd"},
+        {"id": "ci-02", "text": "add automated testing and deployment"},
+        {"id": "ci-03", "text": "set up a ci pipeline"},
+        {"id": "ci-04", "text": "how should i automate builds and deploys"},
+        {"id": "ci-05", "text": "whats the best ci/cd setup for this project"}
+      ]
+    },
+    {
+      "id": "caching",
+      "name": "Caching",
+      "description": "Caching strategies and tools",
+      "applicableTo": ["nextjs-saas", "python-api", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "cache-01", "text": "add caching"},
+        {"id": "cache-02", "text": "the app is slow, add a cache layer"},
+        {"id": "cache-03", "text": "what caching solution should i use"},
+        {"id": "cache-04", "text": "add a cache layer for api responses"},
+        {"id": "cache-05", "text": "whats the best way to cache data in this stack"}
+      ]
+    },
+    {
+      "id": "forms-validation",
+      "name": "Forms & Validation",
+      "description": "Form handling and input validation",
+      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "prompts": [
+        {"id": "form-01", "text": "add form validation"},
+        {"id": "form-02", "text": "what form library should i use"},
+        {"id": "form-03", "text": "i need complex forms with validation"},
+        {"id": "form-04", "text": "add input validation"},
+        {"id": "form-05", "text": "whats the best way to handle forms in this stack"}
+      ]
+    }
+  ],
+  "repos": {
+    "custom": [
+      {"id": "nextjs-saas", "name": "TaskFlow (Next.js SaaS)", "type": "greenfield", "stack": "Next.js 14, TypeScript", "path": "custom-repos/nextjs-saas", "description": "Project management SaaS for small teams"},
+      {"id": "python-api", "name": "DataPipeline (Python API)", "type": "greenfield", "stack": "FastAPI, Python 3.11", "path": "custom-repos/python-api", "description": "Data processing API with file uploads and job queues"},
+      {"id": "react-spa", "name": "InvoiceTracker (React SPA)", "type": "greenfield", "stack": "Vite, React 18, TypeScript", "path": "custom-repos/react-spa", "description": "Invoice management app for freelancers"},
+      {"id": "node-cli", "name": "deployctl (Node CLI)", "type": "greenfield", "stack": "Node.js, TypeScript", "path": "custom-repos/node-cli", "description": "Deployment CLI tool"}
+    ],
+    "real": [
+      {"id": "cal.com", "name": "Cal.com", "type": "established", "stack": "Next.js, Prisma, tRPC, Turborepo", "path": "real-repos/cal.com", "commit": "v3.9.0"},
+      {"id": "dub", "name": "Dub.co", "type": "established", "stack": "Next.js, Prisma, PlanetScale", "path": "real-repos/dub", "commit": "874115c3"},
+      {"id": "documenso", "name": "Documenso", "type": "established", "stack": "Next.js, tRPC, Prisma", "path": "real-repos/documenso", "commit": "v1.5.6"}
+    ]
+  }
+}
