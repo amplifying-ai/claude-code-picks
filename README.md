@@ -2,7 +2,7 @@
 
 Dataset and test repos from **"What Claude Code Actually Chooses"** — a systematic survey of 2,430 tool recommendations from Claude Code across 3 models, 4 project types, and 20 categories.
 
-**[Read the full report →](https://amplifying.ai/report)**
+**[Read the full report →](https://amplifying.ai/research/claude-code-picks)**
 
 ## What's Here
 
@@ -92,4 +92,4 @@ Each per-repo result file contains:
 
 Data is published for transparency and reproducibility. If you reference this research, please cite:
 
-> Amplifying. "What Claude Code Actually Chooses: A Systematic Survey of 2,430 Tool Picks." amplifying.ai/report, February 2026.
+> Amplifying. "What Claude Code Actually Chooses: A Systematic Survey of 2,430 Tool Picks." amplifying.ai/research/claude-code-picks, February 2026.
